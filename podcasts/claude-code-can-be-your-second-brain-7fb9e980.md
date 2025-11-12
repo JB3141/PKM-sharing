@@ -6,7 +6,7 @@ num_highlights: 3
 source_url: https://share.snipd.com/episode/8d1d8403-6efa-4ed8-9a72-21e6669acfd2
 readwise_url: https://readwise.io/bookreview/56073287
 cover_image_url: https://wsrv.nl/?url=https%3A%2F%2Fimg.transistor.fm%2FTLgt3Fme7fLLgRCi6oB5nRV1XKZ2Lfw0NBTu-oQpVoE%2Frs%3Afill%3A0%3A0%3A1%2Fw%3A1400%2Fh%3A1400%2Fq%3A60%2Fmb%3A500000%2FaHR0cHM6Ly9pbWct%2FdXBsb2FkLXByb2R1%2FY3Rpb24udHJhbnNp%2Fc3Rvci5mbS83NmM1%2FMjk5ZTcyNGI1OWIz%2FMjY4MTYyZjI0NjVi%2FMTgzNS5wbmc.jpg&w=512&h=512
-imported_date: 2025-11-12T19:51:11.506122+00:00
+imported_date: 2025-11-12T19:57:04.991032+00:00
 ---
 
 ## Highlights

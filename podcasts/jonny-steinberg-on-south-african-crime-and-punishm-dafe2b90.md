@@ -6,7 +6,7 @@ num_highlights: 3
 source_url: https://share.snipd.com/episode/e35d6ca9-1e94-4d45-bbf6-378cc0f5612c
 readwise_url: https://readwise.io/bookreview/56073286
 cover_image_url: https://wsrv.nl/?url=https%3A%2F%2Fstatic.libsyn.com%2Fp%2Fassets%2F7%2F1%2F7%2Fb%2F717bd07f94e956cea04421dee9605cbd%2FCWT_-_Podcast_Art_-_3000x3000.jpg&w=512&h=512
-imported_date: 2025-11-12T19:51:11.506268+00:00
+imported_date: 2025-11-12T19:57:04.991603+00:00
 ---
 
 ## Highlights

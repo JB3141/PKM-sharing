@@ -293,6 +293,13 @@ def format_highlights(highlights):
 
 def sync_podcast(podcast, url_map, logger):
     """Sync a single podcast with all its highlights."""
+    # Only sync podcasts from Snipd (not supplemental books or other sources)
+    source = podcast.get("source", "")
+    if source != "snipd":
+        title = podcast.get("title", "Untitled")
+        logger.log(f"Skipping non-Snipd source '{source}': {title}", "INFO")
+        return False
+
     readwise_url = podcast.get("readwise_url", "")
     source_url = podcast.get("source_url", "")
 
