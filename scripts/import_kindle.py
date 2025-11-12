@@ -52,13 +52,13 @@ def parse_clippings(file_path):
             continue
 
         raw_title_author = match.group(1)
-        author = match.group(2).strip()
+        author = match.group(2).strip().lstrip('\ufeff\u200b\u200c\u200d')
 
         # Remove " - Author" prefix from title if present
         if ' - ' in raw_title_author:
-            title = raw_title_author.split(' - ')[0].strip()
+            title = raw_title_author.split(' - ')[0].strip().lstrip('\ufeff\u200b\u200c\u200d')
         else:
-            title = raw_title_author.strip()
+            title = raw_title_author.strip().lstrip('\ufeff\u200b\u200c\u200d')
 
         # Parse metadata line
         meta_line = lines[1].strip() if len(lines) > 1 else ""
@@ -181,6 +181,8 @@ total_notes: {len(notes)}
 
 def sanitize_filename(name):
     """Convert book title to safe filename"""
+    # Strip BOM and other invisible Unicode characters
+    name = name.lstrip('\ufeff\u200b\u200c\u200d')
     # Remove or replace unsafe characters
     name = re.sub(r'[<>:"/\\|?*]', '', name)
     # Replace spaces and multiple underscores

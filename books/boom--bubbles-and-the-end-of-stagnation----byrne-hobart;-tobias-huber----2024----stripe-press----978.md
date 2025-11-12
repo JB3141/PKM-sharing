@@ -3,7 +3,7 @@ title: "Boom- Bubbles and the End of Stagnation -- Byrne Hobart; Tobias Huber --
 author: "Byrne Hobart"
 source: kindle
 date_imported: 2025-11-04
-total_highlights: 2
+total_highlights: 3
 total_notes: 0
 ---
 
@@ -17,6 +17,12 @@ total_notes: 0
 
 **Location 1354-1354 | Page 84** | Saturday, January 18, 2025 1:11:50 PM
 > A bubble can be a collective delusion, but it can also be an expression of collective vision.
+
+---
+
+**Location 170-171 | Page 16** | Sunday, January 5, 2025 9:29:11 PM
+> A bubble is therefore not simply a collective delusion but an expression of a future that is radically different from now.
+
 
 ---
 

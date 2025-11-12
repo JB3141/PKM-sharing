@@ -3,7 +3,7 @@ title: "The Habsburg Empire- A New History A New History -- Judson, Pieter M_ --
 author: "Pieter M. Judson"
 source: kindle
 date_imported: 2025-11-04
-total_highlights: 15
+total_highlights: 29
 total_notes: 0
 ---
 
@@ -56,6 +56,51 @@ total_notes: 0
 
 **Location 993-998** | Sunday, November 2, 2025 10:32:34 PM
 > This was powerfully illustrated by the text of his 1782 law that regulated the legal status of Jews in Lower Austria and Vienna: One of [our] principal concerns [is] that all our subjects, without distinction of nation and religion … should take their share in the public prosperity that we desire to increase by our solicitude, should enjoy a legally guaranteed freedom, and [should] encounter no hindrance when seeking in every honorable way to make their living and to contribute by their industry to the general prosperity.
+
+---
+
+**Location 1430-1432** | Friday, November 7, 2025 8:13:07 PM
+> Every human being has innate rights, which are already obvious according to reason, and is therefore to be regarded as a person. Slavery and servitude, or the use of power to achieve them is not allowed in these territories.52
+
+**Location 1428-1429** | Friday, November 7, 2025 8:13:25 PM
+> Paragraph 16 of the AGBG proclaimed that as citizens of this state Austrians enjoyed innate rights according to the dictates of natural law.
+
+**Location 1474-1480** | Friday, November 7, 2025 8:15:15 PM
+> After the death of Maria Theresa, Joseph avoided subjecting himself to coronation or installment ceremonies in any of his territories, thereby evading a commitment to work with their diets.57 A coronation diet in Hungary, for example, would have forced Joseph to hear Hungarian demands for a redress of grievances. Given that Maria Theresa had not summoned that diet since 1764, by 1780 the list of potential grievances was daunting. Better not to have the diet meet at all. Since Joseph never convoked the diet, Hungary’s sixty-three county assemblies gradually and informally took over from it, formulating grievances and organizing opposition to the king. In 1785–1786 he therefore eliminated their right to meet without his explicit permission, as well as making county governments answerable to a new set of royal commissioners whom he himself appointed.
+
+**Location 1592-1595** | Friday, November 7, 2025 8:32:09 PM
+> In order to salvage the monarchy from the dramas of his brother’s turbulent reign, Leopold made several tactical retreats, listened politely to endless litanies of complaints, and forced himself to express sympathy for aristocrats and their provincial concerns. To establish some measure of trust, he immediately agreed to coronations in both Hungary and Bohemia, something Joseph had always refused to do.
+
+**Location 1928-1929** | Saturday, November 8, 2025 2:18:17 PM
+> This chapter argues, however, that Austrian society itself took up the challenges of creating social and economic change where enlightened despotism had left off.
+
+**Location 1951-1953** | Saturday, November 8, 2025 2:18:50 PM
+> This emphasis on the unity of common institutions and procedures in turn made administrators throughout the empire extremely sensitive to issues of formal legality.
+
+**Location 1953-1954** | Saturday, November 8, 2025 2:18:59 PM
+> Austria fostered, as one historian has called it, “a legal system that was scrupulous in the extreme in upholding the rule of law.”
+
+**Location 2835-2842** | Saturday, November 8, 2025 7:51:54 PM
+> In 1848 the question of the ideal role for empire—or even the very idea of empire—lay at the heart of each of these three revolutions. Most revolutionaries rejected neither the Austrian Empire nor even the rule of the Habsburgs (except notably in parts of the Italian peninsula and Hungary). On the contrary, they fought for the right to reshape the structure and the purpose of the existing empire. Bohemian historian and Czech nationalist activist František Palacký (1798–1876) was hardly alone when he famously opined that “had the Austrian State not existed for ages, it would [assuredly] have been in the interests of Europe, and indeed of humanity to endeavor to create it as soon as possible.”1 In 1848 those people who believed that they benefited from the empire’s very existence hastened to make known their desires about whom it should serve and how.
+
+**Location 2856-2857** | Saturday, November 8, 2025 7:59:09 PM
+> These bloody massacres offered a gruesome reminder of peasant anger, and more importantly, they demonstrated that imperial authority played a critical symbolic function for peasants during a time of revolutionary upheaval.
+
+**Location 2884-2886** | Saturday, November 8, 2025 7:59:40 PM
+> And, as the preserver of Europe’s social and political status quo, Metternich could hardly admit that peasant violence—even in service of the empire—was in any way justifiable.
+
+**Location 5037-5046** | Sunday, November 9, 2025 4:37:29 AM
+> Other elements of changing cityscapes also served as symbols to popularize liberal narratives of local history. In 1861 the liberal town council in the Tyrolean town of Bozen / Bolzano organized a “Shooting Competition of Light” for local sharpshooters [Schützen] in order to celebrate both the new law tolerating Protestantism and the introduction of a system of gas lighting in the town. The Tyrolean liberals linked a powerful symbol of regional identification from the days of the Napoleonic Wars and the recent mobilization against Italy—the heroic Tyrolean sharpshooter battling foreign invasion—to its new system of street lights to galvanize popular support for their program. Texts produced for the festivities repeatedly connected the symbolism of light to the liberal concept of enlightenment. A parade through the town showed off individual figures representing science and knowledge surrounding a large golden candelabra. The town’s liberal mayor made sure his audience grasped the symbolic point: “The light on our streets, which from now on will turn night almost into day … calls to mind … the emancipation of conscience from every kind of unworthy confinement.”
+
+**Location 5983-5985** | Sunday, November 9, 2025 12:41:16 PM
+> Well before the turn of the century Galicians could regularly board a train in their capital city of Lemberg / Lwów / Lviv and arrive in Vienna only fourteen hours later—a 500-mile trip that today takes many more hours.
+
+**Location 7903-7905** | Sunday, November 9, 2025 8:34:03 PM
+> Their empire was the first of the great continental empires to vanish from the map of Europe, its territory taken over by three new states (Czechoslovakia, Poland, Yugoslavia) and four existing states (Austria, Hungary, Italy, and Romania),
+
+**Location 8004-8006** | Sunday, November 9, 2025 8:35:11 PM
+> “In theory there is an abyss between nationalism and imperialism,” wrote Hannah Arendt in The Origins of Totalitarianism; “in practice it can and has been bridged.”
+
 
 ---
 
