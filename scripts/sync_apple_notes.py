@@ -94,7 +94,8 @@ end tell
 def write_note_content(new_content):
     """Write content back to Apple Notes using AppleScript."""
     # Escape quotes and backslashes in content
-    escaped_content = new_content.replace('\\', '\\\\').replace('"', '\\"')
+    # Replace newlines with <br> for HTML
+    escaped_content = new_content.replace('\\', '\\\\').replace('"', '\\"').replace('\n', '<br>')
 
     applescript = f'''
 tell application "Notes"
@@ -104,7 +105,7 @@ tell application "Notes"
             repeat with n in notes of fold
                 if name of n is "{NOTE_NAME}" then
                     set noteFound to true
-                    set body of n to "{escaped_content}"
+                    set body of n to "<div>{escaped_content}</div>"
                     return "SUCCESS"
                 end if
             end repeat
@@ -143,9 +144,11 @@ def parse_note_content(content):
     content = content.strip()
 
     # Find separator positions
+    # Items to sync are BEFORE the top separator
+    # Synced history is AFTER the bottom separator
     if SEPARATOR_TOP in content:
         top_split = content.split(SEPARATOR_TOP, 1)
-        before_top = top_split[0].strip()
+        new_section = top_split[0].strip()  # Everything BEFORE top separator
         after_top = top_split[1] if len(top_split) > 1 else ""
     else:
         # No separators yet - treat everything as new
@@ -153,14 +156,12 @@ def parse_note_content(content):
 
     if SEPARATOR_BOTTOM in after_top:
         bottom_split = after_top.split(SEPARATOR_BOTTOM, 1)
-        new_section = bottom_split[0].strip()
         synced_section = bottom_split[1].strip() if len(bottom_split) > 1 else ""
     else:
         # No bottom separator yet
-        new_section = after_top.strip()
         synced_section = ""
 
-    return new_section, synced_section, before_top
+    return new_section, synced_section, ""
 
 
 def split_into_items(text):
@@ -206,9 +207,10 @@ imported_date: {datetime.now(timezone.utc).isoformat()}
 
 def reconstruct_note(new_items_text, synced_section):
     """Reconstruct note with items moved to synced section."""
-    # Empty new section, move everything to synced
+    # Clear top section, move synced items to bottom section
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 
+    # Add synced items to the history
     synced_with_new = f"""[Synced on {timestamp}]
 {new_items_text}
 
@@ -216,13 +218,14 @@ def reconstruct_note(new_items_text, synced_section):
 
 {synced_section}""".strip()
 
-    # Reconstruct full note
-    reconstructed = f"""{SEPARATOR_TOP}
+    # Reconstruct full note with empty top section
+    reconstructed = f"""
+{SEPARATOR_TOP}
 
 {SEPARATOR_BOTTOM}
 {synced_with_new}"""
 
-    return reconstructed
+    return reconstructed.strip()
 
 
 def main():
@@ -273,19 +276,12 @@ def main():
         else:
             print(f"  ⚠️  Failed to save item {i}")
 
-    # Update note - move synced items to bottom section
-    print("Updating Apple Notes...")
-    new_note_content = reconstruct_note(new_section, synced_section)
-
-    if write_note_content(new_note_content):
-        print(f"✓ Note updated - {saved_count} items moved to synced section")
-    else:
-        print("⚠️  Warning: Items saved to inbox/ but failed to update note")
-
     # Summary
     print("\n=== Sync Complete ===")
     print(f"Items synced: {saved_count}")
     print(f"Saved to: {INBOX_DIR}/")
+    print(f"\n💡 Tip: Manually delete the synced items from the top of your")
+    print(f"   'PKM Inbox' note (above the separator line)")
 
     # Notification
     send_notification(
