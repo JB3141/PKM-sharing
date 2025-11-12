@@ -1,6 +1,6 @@
 # Personal Knowledge Management System
 
-A comprehensive PKM system that syncs highlights and content from Readwise Reader, Snipd podcasts, and Kindle into organized markdown files.
+A comprehensive PKM system that syncs content from Readwise Reader, Snipd podcasts, YouTube, Raindrop.io bookmarks, Twitter, Apple Notes, voice memos, and Kindle into organized markdown files.
 
 ## Directory Structure
 
@@ -9,7 +9,10 @@ PKM/
 ├── articles/          # Full-text articles from Readwise Reader
 ├── podcasts/          # Podcast highlights from Snipd (via Readwise)
 ├── videos/            # YouTube videos with transcripts
+├── bookmarks/         # Bookmarks from Raindrop.io
+│   └── twitter/       # Twitter bookmarks
 ├── books/             # Kindle highlights from My Clippings.txt
+├── inbox/             # Quick capture from Apple Notes and voice memos
 ├── papers/            # Research papers (future)
 ├── library/           # eBooks and documents (future)
 ├── imports/           # Raw import files
@@ -89,6 +92,68 @@ Syncs videos from your YouTube playlist with:
 - Notes section
 - Voice notes placeholder
 
+### 5. Bookmarks (Raindrop.io)
+**Source:** Raindrop.io bookmark collection
+**Frequency:** Weekly sync
+**Command:** `python scripts/sync_raindrop.py`
+
+Syncs all your Raindrop bookmarks with:
+- Full URL and title
+- Tags and collections preserved
+- Excerpts and notes
+- Cover images
+- Created/updated timestamps
+- Perfect for travel planning with city/country tags
+
+**Setup:** Get test token from https://app.raindrop.io/settings/integrations → Create app → Copy test token → Save to `.metadata/raindrop-token.txt`
+
+### 6. Twitter Bookmarks
+**Source:** Twitter bookmarks via browser extension export
+**Frequency:** Weekly manual export
+**Command:** `python scripts/import_twitter_bookmarks.py path/to/bookmarks.json`
+
+Imports Twitter bookmarks with:
+- Tweet text and author
+- Links and media URLs
+- Timestamps and engagement stats
+- Saves to `bookmarks/twitter/`
+
+**Setup:** Install browser extension (Twitter Web Exporter, BookmarkSave, or similar) → Export bookmarks as JSON → Run import script
+
+### 7. Apple Notes Quick Capture
+**Source:** Single "PKM Inbox" note in Apple Notes
+**Frequency:** Weekly sync
+**Command:** `python scripts/sync_apple_notes.py`
+
+Captures quick thoughts from Apple Notes:
+- Add items above separator line
+- Synced items moved to archive section
+- Never lose data - maintains history
+- Works across all Apple devices
+
+**Setup:** Create note named "PKM Inbox" in Apple Notes with structure:
+```
+=== YOUR NOTE (add above this line) ===
+[Your items here, separated by ---]
+
+=== SYNCED (don't edit below) ===
+```
+
+### 8. Voice Memos
+**Source:** Voice recordings from iPhone Action Button
+**Frequency:** Weekly transcription
+**Command:** `python scripts/sync_voice_memos.py`
+
+Transcribes voice notes with Whisper API:
+- Action Button → Record → Auto-save to iCloud
+- Weekly batch transcription with cost estimate
+- Book context support for reading notes
+- Transcriptions saved to `inbox/`
+
+**Setup:** See [docs/VOICE_MEMOS_SETUP.md](docs/VOICE_MEMOS_SETUP.md) for iOS Shortcut and iCloud folder setup.
+
+**Cost:** ~$0.006/minute (~$0.30-0.60/week typical use)
+
 ## Quick Start
 
 ### Initial Setup
@@ -96,31 +161,59 @@ Syncs videos from your YouTube playlist with:
 # Install dependencies
 pip install -r requirements.txt
 
-# Add your Readwise API token
-echo 'your-token-here' > .metadata/readwise-token.txt
+# Add API tokens
+echo 'your-readwise-token' > .metadata/readwise-token.txt
+echo 'your-raindrop-token' > .metadata/raindrop-token.txt
+echo 'your-openai-key' > .metadata/openai-api-key.txt
+echo 'your-youtube-key' > .metadata/youtube-api-key.txt
+echo 'your-playlist-id' > .metadata/youtube-playlist-id.txt
 
 # Run initial syncs
 python scripts/sync_readwise.py
 python scripts/sync_podcasts.py
-python scripts/sync_youtube.py  # After YouTube API setup
+python scripts/sync_youtube.py
+python scripts/sync_raindrop.py
+
+# Set up Apple Notes
+# 1. Create "PKM Inbox" note in Apple Notes
+# 2. Add separator structure (see docs above)
+
+# Set up voice memos
+# See docs/VOICE_MEMOS_SETUP.md for iOS Shortcut setup
 ```
 
 ### Weekly Routine
+
+**Option A: Automated Sync (Recommended)**
 ```bash
-# 1. Sync articles, podcasts, and videos
+# One command to sync everything!
+open "pkmsync://sync"
+```
+This runs ALL syncs automatically: Readwise, podcasts, YouTube, Raindrop, Apple Notes, and voice memos.
+
+**Option B: Manual Sync**
+```bash
+# 1. Sync digital sources
 python scripts/sync_readwise.py
 python scripts/sync_podcasts.py
 python scripts/sync_youtube.py
+python scripts/sync_raindrop.py
+python scripts/sync_apple_notes.py
+python scripts/sync_voice_memos.py  # Transcribes voice notes with cost confirmation
 
-# 2. Connect Kindle and copy clippings
+# 2. Import Twitter bookmarks (if you have new export)
+python scripts/import_twitter_bookmarks.py ~/Downloads/twitter-bookmarks.json
+
+# 3. Connect Kindle and copy clippings (if available)
 cp /Volumes/Kindle/documents/My\ Clippings.txt imports/kindle/My\ Clippings.txt
-
-# 3. Import Kindle highlights
 python scripts/import_kindle.py
 
-# 4. Commit changes
+# 4. Process inbox items
+python scripts/process_inbox.py
+
+# 5. Commit changes
 git add .
-git commit -m "Weekly sync: articles, podcasts, videos, kindle highlights"
+git commit -m "Weekly sync: all sources"
 git push
 ```
 
@@ -132,7 +225,7 @@ open "pkmsync://sync"
 ```
 
 This opens iTerm2 and runs Claude Code to sync all sources (Readwise, podcasts,
-YouTube) automatically. Perfect for:
+YouTube, Raindrop, Apple Notes, voice memos) automatically. Perfect for:
 - Browser bookmarks
 - Alfred/Raycast shortcuts
 - Siri Shortcuts
@@ -155,7 +248,13 @@ Located in `.metadata/` (git-tracked for sync state):
 - `sync-state.json` - Last sync timestamp for articles
 - `podcast-url-to-filename.json` - Podcast URL → filename mapping
 - `podcast-sync-state.json` - Last sync timestamp for podcasts
+- `raindrop-url-to-filename.json` - Raindrop bookmark → filename mapping
+- `raindrop-sync-state.json` - Last sync timestamp for Raindrop
+- `twitter-id-to-filename.json` - Tweet ID → filename mapping
+- `apple-notes-sync-state.json` - Apple Notes sync state
+- `transcription-log.json` - Voice memo transcription costs
 - `sync-logs/` - Timestamped logs of all sync operations
+- `voice-archive/` - Archived audio files after transcription
 
 ## Future Features
 

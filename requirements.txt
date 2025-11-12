@@ -17,3 +17,6 @@ html2text>=2020.1.16
 # For YouTube sync (REQUIRED for video collection)
 google-api-python-client>=2.108.0
 youtube-transcript-api>=0.6.0
+
+# For voice memo transcription (REQUIRED for voice memos)
+openai>=1.3.0

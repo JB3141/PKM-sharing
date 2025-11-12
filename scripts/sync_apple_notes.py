@@ -1,0 +1,299 @@
+#!/usr/bin/env python3
+"""
+Sync items from Apple Notes "PKM Inbox" to PKM system.
+
+Reads the "PKM Inbox" note, extracts items above the separator line,
+saves them to inbox/, and moves synced items below the separator.
+
+Note Structure:
+    === YOUR NOTE (add above this line) ===
+    [Your new items here, separated by ---]
+
+    === SYNCED (don't edit below) ===
+    [Previously synced items for reference]
+
+Usage:
+    python scripts/sync_apple_notes.py
+"""
+
+import os
+import sys
+import subprocess
+from datetime import datetime, timezone
+from pathlib import Path
+import hashlib
+
+# Paths
+PKM_ROOT = Path(__file__).parent.parent
+INBOX_DIR = PKM_ROOT / "inbox"
+METADATA_DIR = PKM_ROOT / ".metadata"
+NOTES_STATE_FILE = METADATA_DIR / "apple-notes-sync-state.json"
+
+# Ensure directories exist
+INBOX_DIR.mkdir(exist_ok=True)
+
+# Note name
+NOTE_NAME = "PKM Inbox"
+SEPARATOR_TOP = "=== YOUR NOTE (add above this line) ==="
+SEPARATOR_BOTTOM = "=== SYNCED (don't edit below) ==="
+
+
+def send_notification(title, message, success=True):
+    """Send macOS notification."""
+    sound = "Glass" if success else "Basso"
+    try:
+        subprocess.run([
+            "osascript", "-e",
+            f'display notification "{message}" with title "{title}" sound name "{sound}"'
+        ], check=True, capture_output=True)
+    except Exception as e:
+        print(f"Failed to send notification: {e}")
+
+
+def read_note_content():
+    """Read content from Apple Notes using AppleScript."""
+    applescript = f'''
+tell application "Notes"
+    set noteFound to false
+    repeat with acc in accounts
+        repeat with fold in folders of acc
+            repeat with n in notes of fold
+                if name of n is "{NOTE_NAME}" then
+                    set noteFound to true
+                    return body of n
+                end if
+            end repeat
+        end repeat
+    end repeat
+
+    if not noteFound then
+        return "NOTE_NOT_FOUND"
+    end if
+end tell
+'''
+
+    try:
+        result = subprocess.run(
+            ["osascript", "-e", applescript],
+            capture_output=True,
+            text=True,
+            check=True
+        )
+        content = result.stdout.strip()
+
+        if content == "NOTE_NOT_FOUND":
+            return None
+
+        return content
+    except subprocess.CalledProcessError as e:
+        print(f"Error reading note: {e}")
+        print(f"Output: {e.output}")
+        return None
+
+
+def write_note_content(new_content):
+    """Write content back to Apple Notes using AppleScript."""
+    # Escape quotes and backslashes in content
+    escaped_content = new_content.replace('\\', '\\\\').replace('"', '\\"')
+
+    applescript = f'''
+tell application "Notes"
+    set noteFound to false
+    repeat with acc in accounts
+        repeat with fold in folders of acc
+            repeat with n in notes of fold
+                if name of n is "{NOTE_NAME}" then
+                    set noteFound to true
+                    set body of n to "{escaped_content}"
+                    return "SUCCESS"
+                end if
+            end repeat
+        end repeat
+    end repeat
+
+    if not noteFound then
+        return "NOTE_NOT_FOUND"
+    end if
+end tell
+'''
+
+    try:
+        result = subprocess.run(
+            ["osascript", "-e", applescript],
+            capture_output=True,
+            text=True,
+            check=True
+        )
+        return result.stdout.strip() == "SUCCESS"
+    except subprocess.CalledProcessError as e:
+        print(f"Error writing note: {e}")
+        return False
+
+
+def parse_note_content(content):
+    """Parse note content into new items and synced items."""
+    # Strip HTML tags that Apple Notes might add
+    import re
+    # Simple HTML stripping - Apple Notes uses basic HTML
+    content = re.sub(r'<div[^>]*>', '\n', content)
+    content = re.sub(r'</div>', '', content)
+    content = re.sub(r'<br\s*/?>', '\n', content)
+    content = re.sub(r'<[^>]+>', '', content)
+    content = content.replace('&nbsp;', ' ')
+    content = content.strip()
+
+    # Find separator positions
+    if SEPARATOR_TOP in content:
+        top_split = content.split(SEPARATOR_TOP, 1)
+        before_top = top_split[0].strip()
+        after_top = top_split[1] if len(top_split) > 1 else ""
+    else:
+        # No separators yet - treat everything as new
+        return content, "", ""
+
+    if SEPARATOR_BOTTOM in after_top:
+        bottom_split = after_top.split(SEPARATOR_BOTTOM, 1)
+        new_section = bottom_split[0].strip()
+        synced_section = bottom_split[1].strip() if len(bottom_split) > 1 else ""
+    else:
+        # No bottom separator yet
+        new_section = after_top.strip()
+        synced_section = ""
+
+    return new_section, synced_section, before_top
+
+
+def split_into_items(text):
+    """Split text into individual items using --- separator."""
+    if not text:
+        return []
+
+    # Split by triple dash
+    items = text.split('\n---\n')
+    # Filter out empty items
+    items = [item.strip() for item in items if item.strip()]
+
+    return items
+
+
+def save_item_to_inbox(item_text, index):
+    """Save a single item to inbox/ as markdown file."""
+    timestamp = datetime.now().strftime("%Y-%m-%d-%H%M%S")
+
+    # Generate a short hash from content for uniqueness
+    content_hash = hashlib.sha256(item_text.encode()).hexdigest()[:6]
+
+    filename = f"apple-notes-{timestamp}-{index}-{content_hash}.md"
+    filepath = INBOX_DIR / filename
+
+    # Create frontmatter
+    frontmatter = f"""---
+source: apple-notes
+imported_date: {datetime.now(timezone.utc).isoformat()}
+---
+
+"""
+
+    full_content = frontmatter + item_text + "\n"
+
+    try:
+        filepath.write_text(full_content)
+        return True
+    except Exception as e:
+        print(f"Error writing {filename}: {e}")
+        return False
+
+
+def reconstruct_note(new_items_text, synced_section):
+    """Reconstruct note with items moved to synced section."""
+    # Empty new section, move everything to synced
+    timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
+
+    synced_with_new = f"""[Synced on {timestamp}]
+{new_items_text}
+
+---
+
+{synced_section}""".strip()
+
+    # Reconstruct full note
+    reconstructed = f"""{SEPARATOR_TOP}
+
+{SEPARATOR_BOTTOM}
+{synced_with_new}"""
+
+    return reconstructed
+
+
+def main():
+    """Main sync function."""
+    print("=== Apple Notes Sync Started ===")
+
+    # Read note content
+    print(f"Reading '{NOTE_NAME}' note...")
+    content = read_note_content()
+
+    if content is None:
+        error_msg = f"Note '{NOTE_NAME}' not found. Please create it in Apple Notes."
+        print(f"Error: {error_msg}")
+        print("\nTo set up:")
+        print(f"1. Open Apple Notes")
+        print(f"2. Create a new note named '{NOTE_NAME}'")
+        print(f"3. Add this structure:")
+        print(f"   {SEPARATOR_TOP}")
+        print(f"   [Your items here]")
+        print(f"   {SEPARATOR_BOTTOM}")
+        send_notification("Apple Notes Sync Failed", error_msg, success=False)
+        sys.exit(1)
+
+    # Parse content
+    new_section, synced_section, before_top = parse_note_content(content)
+
+    if not new_section:
+        print("No new items to sync")
+        send_notification("Apple Notes Sync", "No new items", success=True)
+        return
+
+    # Split into individual items
+    items = split_into_items(new_section)
+
+    if not items:
+        print("No new items found (empty section)")
+        send_notification("Apple Notes Sync", "No new items", success=True)
+        return
+
+    print(f"Found {len(items)} item(s) to sync")
+
+    # Save each item
+    saved_count = 0
+    for i, item in enumerate(items, 1):
+        print(f"Saving item {i}/{len(items)}...")
+        if save_item_to_inbox(item, i):
+            saved_count += 1
+        else:
+            print(f"  ⚠️  Failed to save item {i}")
+
+    # Update note - move synced items to bottom section
+    print("Updating Apple Notes...")
+    new_note_content = reconstruct_note(new_section, synced_section)
+
+    if write_note_content(new_note_content):
+        print(f"✓ Note updated - {saved_count} items moved to synced section")
+    else:
+        print("⚠️  Warning: Items saved to inbox/ but failed to update note")
+
+    # Summary
+    print("\n=== Sync Complete ===")
+    print(f"Items synced: {saved_count}")
+    print(f"Saved to: {INBOX_DIR}/")
+
+    # Notification
+    send_notification(
+        "Apple Notes Sync Complete",
+        f"✓ Synced {saved_count} item(s) to inbox",
+        success=True
+    )
+
+
+if __name__ == "__main__":
+    main()

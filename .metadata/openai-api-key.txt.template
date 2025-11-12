@@ -1,0 +1,10 @@
+# Get your OpenAI API key:
+# 1. Go to https://platform.openai.com/api-keys
+# 2. Click "Create new secret key"
+# 3. Copy the key
+# 4. Save it here:
+#
+#    echo 'YOUR_KEY_HERE' > .metadata/openai-api-key.txt
+#
+# Whisper API pricing: $0.006/minute (~$0.36/hour)
+# Very cheap for typical use (a few minutes per week)
