@@ -9,3 +9,7 @@ python-telegram-bot>=20.0
 
 # For EPUB metadata extraction (OPTIONAL)
 ebooklib>=0.18
+
+# For Readwise Reader sync (REQUIRED for article collection)
+requests>=2.31.0
+html2text>=2020.1.16

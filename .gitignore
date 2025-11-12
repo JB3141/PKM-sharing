@@ -5,6 +5,8 @@ imports/snipd/exports/*.md
 
 # Config with secrets
 config.json
+.metadata/*-token.txt
+.metadata/sync-logs/
 
 # Logs
 logs/
@@ -18,6 +20,7 @@ __pycache__/
 .Python
 venv/
 env/
+.venv/
 
 # Current book tracker
 .current_book
