@@ -1,0 +1,11 @@
+# Dependencies for PKM system
+
+# For web server and reading sessions (REQUIRED)
+Flask>=2.3.0
+flask-cors>=4.0.0
+
+# For Telegram bot (OPTIONAL - alternative to web interface)
+python-telegram-bot>=20.0
+
+# For EPUB metadata extraction (OPTIONAL)
+ebooklib>=0.18

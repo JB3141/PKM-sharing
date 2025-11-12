@@ -1,0 +1,33 @@
+# Personal data (temporary/incoming)
+inbox/
+imports/kindle/*.txt
+imports/snipd/exports/*.md
+
+# Config with secrets
+config.json
+
+# Logs
+logs/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Current book tracker
+.current_book
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
