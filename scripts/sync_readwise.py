@@ -149,7 +149,7 @@ def html_to_markdown(html_content):
     h.ignore_links = False
     h.ignore_images = True  # Strip images for clean text
     h.ignore_emphasis = False
-    h.body_width = 0  # Don't wrap lines
+    h.body_width = 80  # Wrap lines at 80 characters for readability
     h.single_line_break = True
 
     markdown = h.handle(html_content).strip()

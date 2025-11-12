@@ -7,12 +7,18 @@ readwise_url: https://read.readwise.io/read/01jenyzedgk86abqbqkvf0fwx5
 published_date: 2024-12-01
 saved_date: 2024-12-09T15:00:34.864000+00:00
 read_date: 2024-12-09T21:01:58.762000+00:00
-imported_date: 2025-11-12T17:05:06.748581+00:00
+imported_date: 2025-11-12T17:12:32.265933+00:00
 summary: "In 2024, Tom Whitwell shares 52 interesting insights from his year, including a sabbatical and designing a modular synthesizer. He highlights unique facts, such as the introduction of neon green number plates in South Korea to curb tax evasion and the rise of a luggage forwarding service in Japan. The list also touches on cultural trends, like the popularity of ultrashort dramas in China and the impact of Ozempic on the second-hand clothing market."
 ---
 
-Rings for sale in the Grand Bazaar, Istanbul, November 2024 
-This year I took a sabbatical, [recorded a podcast](https://freakonomics.com/podcast/signs-of-progress-one-year-at-a-time/) with Freakonomics, designed and shipped a [tiny modular synthesiser](https://www.musicthing.co.uk/workshopsystem/), and learned many learnings.
+Rings for sale in the Grand Bazaar, Istanbul, November 2024
+
+This year I took a sabbatical, [recorded a
+podcast](https://freakonomics.com/podcast/signs-of-progress-one-year-at-a-time/)
+with Freakonomics, designed and shipped a [tiny modular
+synthesiser](https://www.musicthing.co.uk/workshopsystem/), and learned many
+learnings.
+
   1. To highlight tax evasion, South Korea introduced ugly neon green number plates for company cars worth more than $58,000. Luxury car sales fell 27%. [[Song Jung-a](https://www.ft.com/content/049e5cae-5588-4db7-8200-621721760df4?shareType=nongift)]
   2. If you run one specific, but illegal, database query on a set of widely used health data, you can access Tony Blair’s entire personal medical history. [[Ben Goldacre](https://youtu.be/_-eaV8SWdjQ?si=q0W8SMenNLbw8x3h&t=2824)]
   3. There are just 16 trademarked scents in the US, including Crayola crayons, Playdoh, an [ocean-scented soft play in Indiana](https://www.deepblueevansville.com/) and a type of gun cleaner that smells of ammonium and kerosene. [[Via Gabrielle E. Brill](https://scholarship.richmond.edu/cgi/viewcontent.cgi?article=3378&context=lawreview)]
@@ -66,5 +72,25 @@ This year I took a sabbatical, [recorded a podcast](https://freakonomics.com/pod
   51. South Korea has 1,012 robots per 10,000 employees, the highest in the world. This year China overtook Germany and Japan. With 470 robots per 10k employees, China’s robot density has doubled in four years. [[Michael Ouellette](https://www.engineering.com/robot-adoption-in-manufacturing-hits-new-record/)]
   52. Halal Beats is a British company that sells music made using only vocal sounds, without any instruments, for Muslim video makers and influencers who don’t want to use instrumental music in their content. [[Umar Valu](https://halalbeats.io/our-story/)]
 
-_Previous lists:_[_2014_](https://medium.com/@tomwhitwell/52-things-i-learned-in-2014-91fb546741cc) [_2015_](https://medium.com/fluxx-studio-notes/52-things-i-learned-in-2015-c5c74eed24e0) [_2016_](https://medium.com/fluxx-studio-notes/52-things-i-learned-in-2016-299fd1e6a62b) [_2017_](https://medium.com/fluxx-studio-notes/52-things-i-learned-in-2017-d9fb0040bdcb) [_2018_](https://medium.com/fluxx-studio-notes/52-things-i-learned-in-2018-b07fc110d8e1) [_2019_](https://medium.com/fluxx-studio-notes/52-things-i-learned-in-2019-8ee483e6c816) [_2020_](https://medium.com/fluxx-studio-notes/52-things-i-learned-in-2020-6a380692dbb8) [_2021_](https://medium.com/magnetic/52-things-i-learned-in-2021-8481c4e0d409) [_2022_](https://medium.com/magnetic/52-things-i-learned-in-2022-db5fcd4aea6e) [_2023_](https://medium.com/magnetic/52-things-i-learned-in-2023-a3bbb9f9323d)
-_Tom Whitwell designs open source music electronics as_[ _Music Thing Modular_](https://www.musicthing.co.uk/) _, is_[ _objectively interesting_](https://medium.com/do-book-company/dont-try-to-be-interesting-do-interesting-d9c8610cd63a) _, and helps companies solve big problems, tell stories and build better products. He’s previously worked worked with_[ _Magnetic_](https://wearemagnetic.com/) _, The Times, The Economist, Condé Nast, Mars, Innovate UK, National Grid, Energy Systems Catapult and Channel 4. Say hello:_[_tom.whitwell@gmail.com_](https://medium.com/@tomwhitwell/tom.whitwell@gmail.com?subject=From+52+Things+2024+)
+_Previous lists:_[_2014_](https://medium.com/@tomwhitwell/52-things-i-learned-
+in-2014-91fb546741cc) [_2015_](https://medium.com/fluxx-studio-notes/52-things-
+i-learned-in-2015-c5c74eed24e0) [_2016_](https://medium.com/fluxx-studio-
+notes/52-things-i-learned-in-2016-299fd1e6a62b)
+[_2017_](https://medium.com/fluxx-studio-notes/52-things-i-learned-
+in-2017-d9fb0040bdcb) [_2018_](https://medium.com/fluxx-studio-notes/52-things-
+i-learned-in-2018-b07fc110d8e1) [_2019_](https://medium.com/fluxx-studio-
+notes/52-things-i-learned-in-2019-8ee483e6c816)
+[_2020_](https://medium.com/fluxx-studio-notes/52-things-i-learned-
+in-2020-6a380692dbb8) [_2021_](https://medium.com/magnetic/52-things-i-learned-
+in-2021-8481c4e0d409) [_2022_](https://medium.com/magnetic/52-things-i-learned-
+in-2022-db5fcd4aea6e) [_2023_](https://medium.com/magnetic/52-things-i-learned-
+in-2023-a3bbb9f9323d)
+
+_Tom Whitwell designs open source music electronics as_[ _Music Thing
+Modular_](https://www.musicthing.co.uk/) _, is_[ _objectively
+interesting_](https://medium.com/do-book-company/dont-try-to-be-interesting-do-
+interesting-d9c8610cd63a) _, and helps companies solve big problems, tell
+stories and build better products. He’s previously worked worked with_[
+_Magnetic_](https://wearemagnetic.com/) _, The Times, The Economist, Condé Nast,
+Mars, Innovate UK, National Grid, Energy Systems Catapult and Channel 4. Say
+hello:_[_tom.whitwell@gmail.com_](https://medium.com/@tomwhitwell/tom.whitwell@gmail.com?subject=From+52+Things+2024+)
