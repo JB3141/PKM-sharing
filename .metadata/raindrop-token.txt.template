@@ -1,0 +1,10 @@
+# Get your Raindrop.io test token:
+# 1. Go to https://app.raindrop.io/settings/integrations
+# 2. Scroll to "For Developers" section
+# 3. Click "Create new app" (or use existing)
+# 4. Copy the "Test token"
+# 5. Save it here:
+#
+#    echo 'YOUR_TOKEN_HERE' > .metadata/raindrop-token.txt
+#
+# The test token is perfect for personal use - no OAuth needed!

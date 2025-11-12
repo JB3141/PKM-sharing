@@ -1,0 +1,333 @@
+#!/usr/bin/env python3
+"""
+Import Twitter/X bookmarks from browser extension JSON export.
+
+Parses tweet content, handles media, extracts links, and saves to bookmarks/twitter/
+
+Usage:
+    python scripts/import_twitter_bookmarks.py path/to/bookmarks.json
+
+Recommended browser extensions:
+    - Twitter Web Exporter (github.com/prinsss/twitter-web-exporter)
+    - BookmarkSave (Chrome extension)
+    - Export Twitter Bookmarks (Chrome extension)
+"""
+
+import os
+import sys
+import json
+import hashlib
+import re
+from datetime import datetime, timezone
+from pathlib import Path
+import subprocess
+
+# Paths
+PKM_ROOT = Path(__file__).parent.parent
+TWITTER_DIR = PKM_ROOT / "bookmarks" / "twitter"
+METADATA_DIR = PKM_ROOT / ".metadata"
+TWEET_ID_MAP_FILE = METADATA_DIR / "twitter-id-to-filename.json"
+
+# Ensure directories exist
+TWITTER_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def load_tweet_id_map():
+    """Load tweet ID to filename mapping."""
+    if TWEET_ID_MAP_FILE.exists():
+        return json.loads(TWEET_ID_MAP_FILE.read_text())
+    return {}
+
+
+def save_tweet_id_map(tweet_map):
+    """Save tweet ID to filename mapping."""
+    TWEET_ID_MAP_FILE.write_text(json.dumps(tweet_map, indent=2))
+
+
+def make_slug(text, max_length=50):
+    """Create URL-safe slug from text."""
+    # Lowercase and replace spaces with hyphens
+    slug = text.lower().strip()
+    # Remove non-alphanumeric chars (except hyphens)
+    slug = re.sub(r'[^a-z0-9-]+', '-', slug)
+    # Remove multiple consecutive hyphens
+    slug = re.sub(r'-+', '-', slug)
+    # Trim hyphens from ends
+    slug = slug.strip('-')
+    # Truncate to max length
+    return slug[:max_length]
+
+
+def generate_filename(tweet_text, tweet_id):
+    """Generate filename: text-slug-tweetid.md"""
+    # Use first 50 chars of tweet for slug
+    slug = make_slug(tweet_text[:50])
+    if not slug:
+        slug = "tweet"
+    return f"{slug}-{tweet_id}.md"
+
+
+def extract_tweet_data(tweet_obj):
+    """Extract relevant data from different JSON formats."""
+    # Different extensions use different formats, try to handle them all
+
+    # Try Twitter Web Exporter format
+    if "full_text" in tweet_obj:
+        return {
+            "id": tweet_obj.get("id_str") or str(tweet_obj.get("id", "")),
+            "text": tweet_obj.get("full_text", ""),
+            "author": tweet_obj.get("user", {}).get("screen_name", ""),
+            "author_name": tweet_obj.get("user", {}).get("name", ""),
+            "created_at": tweet_obj.get("created_at", ""),
+            "urls": [u.get("expanded_url", "") for u in tweet_obj.get("entities", {}).get("urls", [])],
+            "media": [m.get("media_url_https", "") for m in tweet_obj.get("entities", {}).get("media", [])],
+            "retweet_count": tweet_obj.get("retweet_count", 0),
+            "favorite_count": tweet_obj.get("favorite_count", 0),
+        }
+
+    # Try simpler format (some extensions)
+    elif "text" in tweet_obj:
+        return {
+            "id": tweet_obj.get("id") or tweet_obj.get("tweet_id", ""),
+            "text": tweet_obj.get("text", ""),
+            "author": tweet_obj.get("username", "") or tweet_obj.get("author", ""),
+            "author_name": tweet_obj.get("name", "") or tweet_obj.get("author_name", ""),
+            "created_at": tweet_obj.get("created_at", "") or tweet_obj.get("date", ""),
+            "urls": tweet_obj.get("urls", []),
+            "media": tweet_obj.get("media", []),
+            "retweet_count": tweet_obj.get("retweets", 0),
+            "favorite_count": tweet_obj.get("likes", 0),
+        }
+
+    # Generic fallback
+    else:
+        tweet_id = (tweet_obj.get("id_str") or tweet_obj.get("id") or
+                   tweet_obj.get("tweet_id") or "unknown")
+        return {
+            "id": str(tweet_id),
+            "text": str(tweet_obj.get("content", tweet_obj.get("tweet", ""))),
+            "author": str(tweet_obj.get("user", tweet_obj.get("username", "unknown"))),
+            "author_name": str(tweet_obj.get("name", "")),
+            "created_at": str(tweet_obj.get("timestamp", tweet_obj.get("date", ""))),
+            "urls": [],
+            "media": [],
+            "retweet_count": 0,
+            "favorite_count": 0,
+        }
+
+
+def parse_twitter_date(date_str):
+    """Parse Twitter date format to ISO format."""
+    if not date_str:
+        return None
+
+    try:
+        # Try Twitter's standard format: "Wed Oct 10 20:19:24 +0000 2018"
+        dt = datetime.strptime(date_str, "%a %b %d %H:%M:%S %z %Y")
+        return dt.isoformat()
+    except:
+        try:
+            # Try ISO format
+            dt = datetime.fromisoformat(date_str.replace('Z', '+00:00'))
+            return dt.isoformat()
+        except:
+            # Return as-is if can't parse
+            return date_str
+
+
+def create_tweet_frontmatter(tweet_data):
+    """Create YAML frontmatter from tweet data."""
+    tweet_id = tweet_data["id"]
+    author = tweet_data["author"]
+
+    fm = ["---"]
+    fm.append(f'title: "Tweet by @{author}"')
+    fm.append("type: bookmark")
+    fm.append("source: twitter")
+    fm.append(f"tweet_id: {tweet_id}")
+    fm.append(f"author: @{author}")
+
+    if tweet_data["author_name"]:
+        fm.append(f'author_name: "{tweet_data["author_name"].replace('"', '\\"')}"')
+
+    fm.append(f"tweet_url: https://twitter.com/{author}/status/{tweet_id}")
+
+    created_at = parse_twitter_date(tweet_data["created_at"])
+    if created_at:
+        fm.append(f"created: {created_at}")
+
+    fm.append(f"imported_date: {datetime.now(timezone.utc).isoformat()}")
+
+    if tweet_data["retweet_count"]:
+        fm.append(f"retweets: {tweet_data['retweet_count']}")
+
+    if tweet_data["favorite_count"]:
+        fm.append(f"likes: {tweet_data['favorite_count']}")
+
+    if tweet_data["urls"]:
+        fm.append("urls:")
+        for url in tweet_data["urls"]:
+            if url:
+                fm.append(f"  - {url}")
+
+    if tweet_data["media"]:
+        fm.append("media:")
+        for media_url in tweet_data["media"]:
+            if media_url:
+                fm.append(f"  - {media_url}")
+
+    fm.append("---")
+    fm.append("")
+
+    return "\n".join(fm)
+
+
+def import_tweet(tweet_obj, tweet_map):
+    """Import a single tweet."""
+    try:
+        tweet_data = extract_tweet_data(tweet_obj)
+        tweet_id = tweet_data["id"]
+
+        if not tweet_id or tweet_id == "unknown":
+            print(f"⚠️  Skipping tweet with no ID")
+            return False
+
+        # Check if already imported
+        if tweet_id in tweet_map:
+            existing_file = TWITTER_DIR / tweet_map[tweet_id]
+            if existing_file.exists():
+                print(f"Already imported: {tweet_id}")
+                return False
+
+        # Generate filename
+        filename = generate_filename(tweet_data["text"], tweet_id)
+        filepath = TWITTER_DIR / filename
+
+        # Create content
+        frontmatter = create_tweet_frontmatter(tweet_data)
+        tweet_text = tweet_data["text"]
+
+        # Build full content
+        content_parts = [frontmatter]
+        content_parts.append("## Tweet\n")
+        content_parts.append(f"{tweet_text}\n")
+
+        # Add linked content section if URLs present
+        if tweet_data["urls"]:
+            content_parts.append("\n## Linked Content\n")
+            for url in tweet_data["urls"]:
+                if url:
+                    content_parts.append(f"- {url}\n")
+
+        full_content = "\n".join(content_parts)
+
+        # Write file
+        filepath.write_text(full_content)
+        tweet_map[tweet_id] = filename
+        print(f"✓ Imported: @{tweet_data['author']} - {tweet_data['text'][:50]}...")
+        return True
+
+    except Exception as e:
+        print(f"❌ Error importing tweet: {e}")
+        return False
+
+
+def send_notification(title, message, success=True):
+    """Send macOS notification."""
+    sound = "Glass" if success else "Basso"
+    try:
+        subprocess.run([
+            "osascript", "-e",
+            f'display notification "{message}" with title "{title}" sound name "{sound}"'
+        ], check=True)
+    except Exception as e:
+        print(f"Failed to send notification: {e}")
+
+
+def main():
+    """Main import function."""
+    if len(sys.argv) < 2:
+        print("Usage: python scripts/import_twitter_bookmarks.py path/to/bookmarks.json")
+        print("\nFirst, export your Twitter bookmarks using a browser extension:")
+        print("  - Twitter Web Exporter: https://github.com/prinsss/twitter-web-exporter")
+        print("  - BookmarkSave (Chrome)")
+        print("  - Export Twitter Bookmarks (Chrome)")
+        sys.exit(1)
+
+    json_file = Path(sys.argv[1])
+
+    if not json_file.exists():
+        print(f"Error: File not found: {json_file}")
+        sys.exit(1)
+
+    print("=== Twitter Bookmarks Import ===")
+    print(f"Reading from: {json_file}")
+
+    try:
+        # Load JSON
+        with open(json_file, 'r', encoding='utf-8') as f:
+            data = json.load(f)
+
+        # Handle different JSON structures
+        if isinstance(data, list):
+            tweets = data
+        elif isinstance(data, dict):
+            # Try common keys
+            tweets = (data.get("bookmarks") or
+                     data.get("tweets") or
+                     data.get("data") or
+                     data.get("items") or
+                     [data])  # Single tweet object
+        else:
+            print(f"Error: Unexpected JSON structure")
+            sys.exit(1)
+
+        print(f"Found {len(tweets)} tweets to import")
+
+        # Load existing map
+        tweet_map = load_tweet_id_map()
+
+        # Import each tweet
+        imported_count = 0
+        skipped_count = 0
+
+        for tweet_obj in tweets:
+            if import_tweet(tweet_obj, tweet_map):
+                imported_count += 1
+            else:
+                skipped_count += 1
+
+        # Save map
+        save_tweet_id_map(tweet_map)
+
+        # Summary
+        print("\n=== Import Complete ===")
+        print(f"Imported: {imported_count} new tweets")
+        print(f"Skipped: {skipped_count} (already imported or errors)")
+        print(f"Total tweets in collection: {len(tweet_map)}")
+
+        # Notification
+        if imported_count > 0:
+            send_notification(
+                "Twitter Import Complete",
+                f"✓ Imported {imported_count} tweets",
+                success=True
+            )
+        else:
+            send_notification(
+                "Twitter Import",
+                "No new tweets to import",
+                success=True
+            )
+
+    except json.JSONDecodeError as e:
+        print(f"Error: Invalid JSON file: {e}")
+        sys.exit(1)
+    except Exception as e:
+        print(f"Error: {e}")
+        send_notification("Twitter Import Failed", str(e), success=False)
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()

@@ -142,14 +142,18 @@ Track completion of each phase. Update this file as work progresses.
     - Daily sync (Readwise, Kindle if present, Snipd)
     - Auto-commit to git after sync
     - Runs at 2am via launchd
-18. ❌ Build access aggregation script:
+18. ✅ Build access aggregation script:
     - Parse access.log weekly
     - Update frontmatter with access_count, last_accessed
+    - Created aggregate_access.py with full YAML parsing
+    - Modes: --dry-run, --stats, or full update
+    - Preserves multi-line frontmatter fields
+    - Tested and working on real files
 19. ❌ Write remaining docs:
     - `SYNC.md` - How syncing works
     - `ACCESS.md` - How to query from different tools
 
-**Status:** 2/5 complete
+**Status:** 3/5 complete
 
 ---
 
@@ -175,10 +179,10 @@ Track completion of each phase. Update this file as work progresses.
 - **Phase 3:** 0% complete (0/3 tasks) - SKIPPED
 - **Phase 4:** ✅ 100% complete (2/2 tasks)
 - **Phase 4.5:** ✅ 100% complete (3/3 tasks)
-- **Phase 5:** ⏳ 40% complete (2/5 tasks)
+- **Phase 5:** ⏳ 60% complete (3/5 tasks)
 - **Phase 6:** 0% complete (0/6 tasks)
 
-**Total:** 16/28 tasks complete (57%)
+**Total:** 17/28 tasks complete (61%)
 
 ---
 
@@ -267,7 +271,16 @@ Track completion of each phase. Update this file as work progresses.
   - Command aliases (q, r, c, ls for common operations)
   - All tests passing (search, read, stats, recent, top)
 - ✅ **Phase 5 Task 16 Complete!** PKM now fully usable from command line
-- 💡 Next: Auto-sync daemon (Task 17) or access aggregation (Task 18)
+- ✅ Built access aggregation script (Phase 5, Task 18):
+  - aggregate_access.py parses access.log
+  - Updates frontmatter with access_count and last_accessed
+  - Three modes: --dry-run, --stats, or full update
+  - Full YAML frontmatter parsing and serialization
+  - Preserves multi-line fields and formatting
+  - Tested on real files - successfully updated 1 file
+  - Run weekly to keep metadata current
+- ✅ **Phase 5 Task 18 Complete!** Files now track their own access stats
+- 💡 Next: Documentation (Task 19) or skip to Phase 6
 
 ---
 
