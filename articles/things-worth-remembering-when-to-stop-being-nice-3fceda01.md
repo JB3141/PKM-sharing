@@ -2,17 +2,18 @@
 title: "Things Worth Remembering: When to Stop Being Nice"
 type: article
 author: "Spencer Klavan"
-source_url: https://read.readwise.io/read/01jwqpdqnyta0dv46499y3j5zz
+source_url: https://www.thefp.com/p/things-worth-remembering-when-to?utm_campaign=email-post&r=22la0k&utm_source=substack&utm_medium=email
+readwise_url: https://read.readwise.io/read/01jwqpdqnyta0dv46499y3j5zz
 published_date: 2025-06-01
 saved_date: 2025-06-02T06:49:20.318000+00:00
-imported_date: 2025-11-12T16:42:39.907061+00:00
+read_date: 2025-06-04T11:25:54.683000+00:00
+imported_date: 2025-11-12T17:05:06.575108+00:00
 summary: "Spencer Klavan discusses the importance of knowing when to be nice and when to stand your ground, drawing inspiration from the movie \"Road House.\" He emphasizes that kindness should not make people vulnerable to manipulation or cruelty, and that true strength lies in maintaining self-control and responding with goodness instead of anger. Ultimately, Klavan advocates for a balance: \"Be nice. Until it’s time. . . to not be nice.\""
 ---
 
-[![The Free Press](https://substackcdn.com/image/fetch/h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Fthefp%2Fthefp-wordmark.svg)](https://www.thefp.com/)
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)[Upgrade](https://www.thefp.com/subscribe?utm_source=menu&simple=true&next=https%3A%2F%2Fwww.thefp.com%2Fp%2Fthings-worth-remembering-when-to%3Futm_campaign%3Demail-post%26r%3D22la0k%26utm_source%3Dsubstack%26utm_medium%3Demail&token=eyJ1c2VyX2lkIjoxMjUyODQzNDAsInBvc3RfaWQiOjE2NDc2MDM0MCwiaWF0IjoxNzQ4NzcyNzc1LCJleHAiOjE3NTEzNjQ3NzUsImlzcyI6InB1Yi0yNjAzNDciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.VL66nrjtS0fhFs9plOmG1pmidxUh4aBm7n9-8Nt6B7c)
 Things Worth Remembering: When to Stop Being Nice
-![](https://substackcdn.com/image/fetch/w_750,h_440,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F517a9749-56c6-4583-aae8-19c09e3b451b_1200x675.jpeg)“Decent people can be held hostage to their own gentleness and courtesy, intimidated into accepting ludicrous political speech codes,” writes Spencer Klavan. (Cinematic via Alamy Stock Photo)
+“Decent people can be held hostage to their own gentleness and courtesy, intimidated into accepting ludicrous political speech codes,” writes Spencer Klavan. (Cinematic via Alamy Stock Photo)
 To understand the power of kindness in an age of media mobs and toxic empathy, listen to Patrick Swayze’s monologue in ‘Road House.’
 0:00
 -8:43
@@ -20,7 +21,7 @@ Listen to Article
 9 mins
 Produced by ElevenLabs using AI narration
 _**Welcome to Things Worth Remembering, in which writers share a poem or a paragraph that all of us should commit to heart. This week, Spencer Klavan, host of the delightful Classics podcast[Young Heretics](https://podcasts.apple.com/us/podcast/young-heretics/id1513602173), recalls the wisdom of his favorite “good bad” movie: Road House.**_
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd973adb-5a42-40ca-a65e-f88b03ddc78f_1320x30.png)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd973adb-5a42-40ca-a65e-f88b03ddc78f_1320x30.png)
+
 Some of the greatest writers in the English language, from George Orwell to G.K. Chesterton, were known to have a certain fondness for “[good bad books](https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/good-bad-books/)” and “[good bad poems](https://gutenberg.net.au/ebooks03/0300011h.html#part17).” These are texts so accessible and satisfying that a spoilsport would call them trashy, but everyone else loves them anyway. Stephen King, whose latest novel arrived this week, comes to mind, but Orwell’s example was the Victorian Rudyard Kipling, author of _The Jungle Book_ —routinely named Britain’s favorite poet while sophisticates [purse their lips](https://www.theguardian.com/books/booksblog/2009/aug/13/kipling-nations-favourite-poet).
 There is also such a thing as a “good bad” movie. Everyone has a favorite, whether it’s _A Walk to Remember_ or _Rambo_. Mine is the 1989 action classic _Road House_. It’s a _great_ bad movie, a purehearted and neon-tinted distillate of the 1980s. Skip the self-serious Jake Gyllenhaal version from last year: The original, starring Patrick Swayze, is a picture that never needed to be remade. Swayze plays James Dalton, who comes to work as the “cooler”—or head of security—at a ramshackle roadside bar. He whips the bouncers there into an elite fighting corps. Then they fall afoul of a local crime lord. Kung fu ensues.
 What makes the movie work is its laconic tough-guy screenplay, which is more effective than it has any right to be. “[Pain don’t hurt](https://www.youtube.com/watch?v=E_RNZFm1mls),” Swayze tells Dr. Elizabeth Clay as she stitches him up after a bad brawl, and her heart flutters to see how this (shirtless, muscled) man values his honor over his comfort. It’s a ridiculous line, and also, it’s weirdly motivational. The whole two-hour joyride is like that. Its most[ iconic monologue](https://www.youtube.com/watch?v=O8aNfg0LBgQ)—in which Dalton lays down three golden rules for his team of bouncers—contains a piece of actual, honest-to-goodness wisdom. The first two rules are decent enough: “Never underestimate your opponent” and “Never start anything inside the bar.” But it’s rule number three that belongs on a plaque:
@@ -38,12 +39,12 @@ The escape route is found in the Book of Swayze: “Be nice. . . until it’s ti
 “When you start to lose your cool,” wrote the Stoic philosopher and Roman emperor Marcus Aurelius, “remember: There’s nothing manly about rage. It’s courtesy and kindness that define a human being—and a man. That’s who possesses strength and nerves and guts, not the angry whiners.” There is something higher and more important than niceness, but it isn’t cruelty or vindictiveness. It’s goodness. You can speak the truth bluntly without malice. You can defend the weak from the wicked without sadism. You can tell a troll to take a hike without publishing his address and wishing death on his children.
 The undertow of reactive politics is fearsomely strong. It pulls always and everywhere toward the whirlpool of resentment and grievance. To keep your balance, you need firm rules that stay the same no matter how maddening your adversaries may be—rules that aren’t dictated by the emotions and controversies of the moment.
 A good one is this: Be nice. Until it’s time. . . to not be nice.
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd973adb-5a42-40ca-a65e-f88b03ddc78f_1320x30.png)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fbd973adb-5a42-40ca-a65e-f88b03ddc78f_1320x30.png)
+
 _**Things Worth Remembering will be back in your inbox next Sunday. In case you missed it, last week, to mark Memorial Day, former Marine Elliot Ackerman reflected on a letter written by a soldier who never came home:**_
 rw-embed-title[Things Worth Remembering: ‘Do Not Mourn Me Dead’  
 ELLIOT ACKERMAN  
 READ FULL STORY]rw-embed-href[https://www.thefp.com/p/things-worth-remembering-memorial-day]rw-embed-img[https://substackcdn.com/image/fetch/w_300,h_300,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1378aeee-bbde-49e5-ae18-77569d683726_1600x900.jpeg]
-[![The Free Press](https://substackcdn.com/image/fetch/w_96,h_96,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9cb7f208-a15c-46a8-a040-7e7a2150def9_1280x1280.png)](https://www.thefp.com)
+
 #### Recommend The Free Press to your readers
 A new media company built on the ideals that were once the bedrock of American journalism.
 [Spencer KlavanSpencer Klavan is associate editor of _The Claremont Review of Books_ and the author of _Light of the Mind, Light of the World: Illuminating Science through Faith_. His essays can be found on Substack at rejoiceevermore.substack.com. ](https://www.thefp.com/w/spencer-klavan)

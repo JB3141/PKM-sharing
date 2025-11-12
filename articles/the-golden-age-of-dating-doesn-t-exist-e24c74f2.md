@@ -2,15 +2,17 @@
 title: "The Golden Age of Dating Doesn’t Exist"
 type: article
 author: "Faith Hill"
-source_url: https://read.readwise.io/read/01jf2v4r3bgx3ygqs194egqkjy
+source_url: https://www.theatlantic.com/newsletters/archive/2024/04/the-golden-age-of-dating-doesnt-exist/678036/
+readwise_url: https://read.readwise.io/read/01jf2v4r3bgx3ygqs194egqkjy
 published_date: 2024-04-11
 saved_date: 2024-12-14T15:03:41.931000+00:00
-imported_date: 2025-11-12T16:42:40.053119+00:00
+read_date: 2024-12-18T21:13:20.293000+00:00
+imported_date: 2025-11-12T17:05:06.741262+00:00
 summary: "Dating has always been challenging in America, with historical restrictions on how women could pursue relationships. Although dating apps provide more options today, they can also lead to exhaustion and confusion in finding a partner. Despite changes over time, the struggle for love remains a timeless human experience."
 ---
 
 Romance in America has never been easy.
-![A vintage photo of two people courting by a staircase](https://cdn.theatlantic.com/thumbor/_27Ue5jXiXjVnHldbjySbcQRPmo=/0x0:2000x1125/960x540/media/img/mt/2024/04/Time_Travel_Thursdays_dating2/original.jpg) (Illustration by The Atlantic. Sources: Getty.)
+(Illustration by The Atlantic. Sources: Getty.)
 _This is an edition of Time-Travel Thursdays, a journey through_ The Atlantic _’s archives to contextualize the present and surface delightful treasures.[Sign up here.](https://link.theatlantic.com/click/33390566.0/aHR0cHM6Ly93d3cudGhlYXRsYW50aWMuY29tL25ld3NsZXR0ZXJzL3NpZ24tdXAvdGltZS10cmF2ZWwtdGh1cnNkYXlzLz91dG1fY2FtcGFpZ249dGltZS10cmF2ZWwtdGh1cnNkYXlzJnV0bV9zb3VyY2U9bmV3c2xldHRlciZ1dG1fbWVkaXVtPWVtYWlsJnV0bV9jb250ZW50PTIwMjMxMTE2JmxjdGc9NjA1MGUyYjIxZmMxNmQxMzdmODNjMDM4/6050e2b21fc16d137f83c038B739d3752)_
 “I wish I knew some young men!” the writer Eliza Orne White [declared](https://www.theatlantic.com/magazine/archive/1888/07/a-browning-courtship/634955/) in _The Atlantic_ ’s July 1888 issue. “I am fully aware how heterodox this sentiment is considered, but I repeat it boldly, and even underline it— _I should like to know some interesting men_!”
 White, a fiction author, was writing in the voice of her 20-year-old protagonist May, but her story had plenty to do with the romantic truths of the day. A 19th-century woman couldn’t just make a Tinder account and message a strapping stonemason two towns over. If she wanted a suitor, she had to choose one from a limited supply of options and then charm him—just enough to encourage interest but not so much that she’d seem like she was trying. When I spoke with Beth Bailey, the author of [_From Front Porch to Back Seat: Courtship in Twentieth-Century America_](https://bookshop.org/a/12476/9780801839351), she told me that this had long been the classic tale of American courtship: Because women couldn’t conventionally initiate or steer a relationship themselves, all they could hope for was to subtly influence men to act in a certain way. (Even if they weren’t straight, they probably had few options besides marrying a man.) Poor May had to pretend she enjoyed reading Robert Browning’s poetry to catch the attention of her crush, who was leading a club on the poet’s oeuvre; after going through all that trouble, she was deemed a “flirt” by the haughty ladies of the neighborhood.

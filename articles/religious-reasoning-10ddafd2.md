@@ -2,14 +2,16 @@
 title: "Religious Reasoning"
 type: article
 author: "Quillette"
-source_url: https://read.readwise.io/read/01jwdfrc54z753z77n383jfjym
+source_url: https://quillette.com/2025/05/28/religious-reasoning-ross-douthat-believe-why-everyone-should-be-religious-review/?ref=quillette-daily-newsletter
+readwise_url: https://read.readwise.io/read/01jwdfrc54z753z77n383jfjym
 published_date: 2025-05-28
 saved_date: 2025-05-29T07:40:24.611000+00:00
-imported_date: 2025-11-12T16:42:39.914838+00:00
+read_date: 2025-06-04T14:30:34.335000+00:00
+imported_date: 2025-11-12T17:05:06.584576+00:00
 summary: "Ross Douthat's book, *Believe: Why Everyone Should Be Religious*, argues that belief in God is beneficial for society and individuals. Despite a history of decline in religious adherence, recent trends show some revival, especially among younger generations. Douthat presents strong arguments for religion, including the fine-tuning of the universe, but his claims are critiqued for oversimplifying complex philosophical issues."
 ---
 
-![Ross Douthat is a middle-aged white man. He is speaking into a microphone, wearing a blue shirt.](https://cdn.quillette.com/2025/05/Screenshot-2025-05-06-at-04.34.30.png)Ross Douthat speaking to Ezra Klein about his new book, Believe: Why Everyone Should Be Religious. YouTube. 
+Ross Douthat speaking to Ezra Klein about his new book, Believe: Why Everyone Should Be Religious. YouTube. 
 **A review of**[** _Believe: Why Everyone Should Be Religious_**](https://amzn.to/42Rvhfq?ref=quillette.com)**by Ross Douthat, 288 pages, Zondervan Books (March 2025)**
 The past few centuries haven’t been especially kind to God or his followers. There was Galileo, then Hume, then Laplace, then Darwin, then Nietzsche, then the Scopes Monkey Trial. (The religious side technically won that last encounter, but it was a pyrrhic victory). Churchgoing steadily waned. Philip Larkin wondered what we’d do with houses of worship once they fell out of use. The early 2000s were especially rough. The Catholic Church was buffeted by a massive sex-abuse scandal. Sam Harris, Christopher Hitchens, and Richard Dawkins became intellectual rockstars by mercilessly attacking religion. Thousands of people flocked to hear them speak, and thousands more flocked to buy their books. If God was not quite dead yet, He seemed to be nearing retirement.
 But religion has been making something of a comeback lately. According to [a recent Pew survey](https://www.pewresearch.org/religion/2025/02/26/decline-of-christianity-in-the-us-has-slowed-may-have-leveled-off/?ref=quillette.com), the number of people who identify as Christians—a figure that had been declining for decades—appears to have levelled off, at least for the moment. It hovered around 63 percent in 2019, and that’s approximately where it stands now. In England, church attendance has actually [increased among Generation Z](https://www.thetimes.com/uk/religion/article/catholics-outnumber-anglicans-gen-z-churchgoers-s5wft0crg?ref=quillette.com). Rather than turning to the Church of England, younger congregants have been joining showier denominations like Catholicism and Pentecostalism. The rise of wokeness and the cult of personality that sprang up around Donald Trump have led some people to speculate that there’s a “God-shaped hole” in contemporary culture. “As religion has receded from people’s lives,” sociologist Jonathan Haidt [has explained](https://www.youtube.com/watch?v=Q4ooKwJ7arQ&ref=quillette.com), “they’re hungrier. As I see it, politics has really taken the place [of religion].”

@@ -2,14 +2,16 @@
 title: "Consensus of the Conclave"
 type: article
 author: "John O. McGinnis"
-source_url: https://read.readwise.io/read/01jv7vhw2z5rm3n5jxex4wbftd
+source_url: https://lawliberty.org/consensus-of-the-conclave/
+readwise_url: https://read.readwise.io/read/01jv7vhw2z5rm3n5jxex4wbftd
 published_date: 2025-05-07
 saved_date: 2025-05-14T16:55:26.047000+00:00
-imported_date: 2025-11-12T16:42:39.939475+00:00
+read_date: 2025-05-22T03:08:40.778000+00:00
+imported_date: 2025-11-12T17:05:06.612534+00:00
 summary: "The conclave of cardinals uses a two-thirds majority rule to elect a new pope, which promotes unity and compromise within the Church. This rule has historical roots and helps avoid radical shifts in leadership that could threaten the Church's stability. The supermajority principle is similar to the mechanisms in American politics, encouraging broader consensus and cooperation."
 ---
 
-![Cardinals at Pope Francis funeral_GettyImages-2212278080](https://lawliberty.org/app/uploads/2025/05/Cardinals-at-Pope-Francis-funeral_GettyImages-2212278080-2048x1027.jpg)Cardinals at Pope Francis funeral_GettyImages-2212278080
+Cardinals at Pope Francis funeral_GettyImages-2212278080
 Few elections command as much fascination as the secret conclave of cardinals gathering this week to choose the next pope. Catholics trust that the Holy Spirit guides this decision, yet the outcome still depends on carefully forged human rules. Chief among them is the centuries-old mandate that no candidate may be elected without winning the support of at least two-thirds of the electors. A mere majority does not suffice.
 The history and function of this rule are both intriguing and revealing. The dynamics of a papal election are not comprehensible without understanding the rule. It also illustrates important truths about supermajoritarianism, which has a prominent place in secular politics, particularly in America’s own Constitution.
 In the beginning, the College of Cardinals did not elect the Pope. Local clergy, laity, and neighboring bishops selected the Bishop of Rome. Monarchs of the area also influenced the election. But by the early part of the second millennium, the rules were set: the pope would be selected by a two-thirds majority of the college of cardinals.

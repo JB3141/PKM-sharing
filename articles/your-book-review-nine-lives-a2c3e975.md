@@ -2,9 +2,11 @@
 title: "Your Book Review: Nine Lives"
 type: article
 author: "Scott Alexander"
-source_url: https://read.readwise.io/read/01j7rpj7gb4p61p7kptjjxtefx
+source_url: https://www.astralcodexten.com/p/your-book-review-nine-lives?utm_source=post-email-title&publication_id=89120&post_id=146072706&utm_campaign=email-post-title&isFreemail=true&r=2xdx5&triedRedirect=true&utm_medium=email
+readwise_url: https://read.readwise.io/read/01j7rpj7gb4p61p7kptjjxtefx
 saved_date: 2024-09-14T16:41:23.723000+00:00
-imported_date: 2025-11-12T16:42:40.107867+00:00
+read_date: 2024-09-15T00:03:22.199000+00:00
+imported_date: 2025-11-12T17:05:06.802428+00:00
 summary: "The book \"Nine Lives\" by Scott Alexander explores the motivations and inner workings of jihadist groups through the experiences of Aimen Dean, a former al-Qaeda member. Dean highlights that jihadists believe deeply in their religious prophecies and often join the cause out of a desire to defend their communities. Despite his involvement, Dean opposed attacks on civilians and worked as a spy, providing intelligence to prevent terrorist plots."
 ---
 
@@ -44,7 +46,6 @@ Other than occupying specific Syrian villages for prophecy reasons, is there a g
   3. The people revolt, chaos ensues, jihadist groups fill the power vacuum and try to hold on to their territories against the combined firepower of the world, while the region descends into a war of all against all.
   4. …
   5. Profit.
-
 
 You might notice the missing step 4. They intentionally don’t really plan ahead for this step, this is the part where God is supposed to step in and make it so that the jihadists win against all odds, the Mahdi and Jesus return, the faithful get their reward, etc.
 Steps 1 to 3 often go kind of according to plan, but step 4 hasn't seen much success yet. Maybe they need to go through their prophecy-checklist more diligently the next time.

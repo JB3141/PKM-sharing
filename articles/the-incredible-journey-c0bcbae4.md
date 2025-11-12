@@ -2,10 +2,12 @@
 title: "The incredible journey"
 type: article
 author: "Guardian Staff"
-source_url: https://read.readwise.io/read/01jmtqp1bgmf2se39xk55hkcjp
+source_url: https://www.theguardian.com/books/2000/apr/15/books.guardianreview
+readwise_url: https://read.readwise.io/read/01jmtqp1bgmf2se39xk55hkcjp
 published_date: 2000-04-15
 saved_date: 2025-02-24T01:03:29.647000+00:00
-imported_date: 2025-11-12T16:42:40.014895+00:00
+read_date: 2025-03-18T09:10:45.044000+00:00
+imported_date: 2025-11-12T17:05:06.698034+00:00
 summary: "Many Christians in southern India believe that St Thomas, an apostle of Jesus, traveled to their region and founded a church around AD 52. This tradition has been held since at least the sixth century and is deeply embedded in their faith and identity. Despite the lack of historical evidence, the oral traditions and ancient songs about St Thomas's journey continue to be preserved by the St Thomas Christians in Kerala."
 ---
 

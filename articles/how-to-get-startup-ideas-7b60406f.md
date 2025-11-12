@@ -2,10 +2,12 @@
 title: "How to Get Startup Ideas"
 type: article
 author: "Paul Graham"
-source_url: https://read.readwise.io/read/01j81a4vcfwe5m7ft2kjd8xdjq
+source_url: https://paulgraham.com/startupideas.html
+readwise_url: https://read.readwise.io/read/01j81a4vcfwe5m7ft2kjd8xdjq
 published_date: 2012-11-14
 saved_date: 2024-09-18T00:57:32.303000+00:00
-imported_date: 2025-11-12T16:42:40.102784+00:00
+read_date: 2024-09-25T11:27:50.691000+00:00
+imported_date: 2025-11-12T17:05:06.796747+00:00
 summary: "To find good startup ideas, focus on problems you personally want to solve and can build solutions for. Most successful startups emerge from organic ideas that come from the founders' experiences. Instead of trying to think of ideas, pay attention to what seems missing in your daily life."
 ---
 
@@ -130,8 +132,5 @@ I have no idea whether this would work.
 [17] And the reason it used a TV for a monitor is that Steve Wozniak started out by solving his own problems. He, like most of his peers, couldn't afford a monitor.
 **Thanks** to Sam Altman, Mike Arrington, Paul Buchheit, John Collison, Patrick Collison, Garry Tan, and Harj Taggar for reading drafts of this, and Marc Andreessen, Joe Gebbia, Reid Hoffman, Shel Kaphan, Mike Moritz and Kevin Systrom for answering my questions about startup history.
 [Japanese Translation](https://note.com/abirdwhale/n/nbe59e38f2d37)
-![](https://sep.yimg.com/ca/Img/trans_1x1.gif)
 [Italian Translation](https://marcotrombetti.com/ideestartup)
-![](https://sep.yimg.com/ca/Img/trans_1x1.gif)
 [Spanish Translation](https://www.edufernandez.com/blog/como-tener-ideas-para-tu-startup)
-![](https://sep.yimg.com/ca/Img/trans_1x1.gif)

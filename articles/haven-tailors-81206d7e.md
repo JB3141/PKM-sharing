@@ -2,18 +2,19 @@
 title: "Haven Tailors"
 type: article
 author: "Sachin"
-source_url: https://read.readwise.io/read/01jmwwc27wjy0h1chwggsbeg2n
+source_url: https://protocolized.summerofprotocols.com/p/haven-tailors?utm_source=post-email-title&publication_id=3984064&post_id=157583556&utm_campaign=email-post-title&isFreemail=true&r=22la0k&triedRedirect=true&utm_medium=email
+readwise_url: https://read.readwise.io/read/01jmwwc27wjy0h1chwggsbeg2n
 published_date: 2025-02-21
 saved_date: 2025-02-24T21:03:54.620000+00:00
-imported_date: 2025-11-12T16:42:39.999961+00:00
+read_date: 2025-03-10T08:40:13.614000+00:00
+imported_date: 2025-11-12T17:05:06.680126+00:00
 summary: "The story of Haven Reach explores a community built for those abandoned by society, focusing on its tailors and the insurance market that evolves around them. The main character reflects on the changing dynamics of their tailoring business as more residents arrive, revealing the complexities of communal insurance and personal desires. Amidst the bustling activity, the narrative questions the morality of insurance practices while highlighting the dreams and struggles of the town's citizens."
 ---
 
-[![Protocolized](https://substackcdn.com/image/fetch/w_80,h_80,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4dce2d2a-b1a4-4091-8fee-bea7ac952e1d_1280x1280.png)](https://protocolized.summerofprotocols.com/)
-# [![Protocolized](https://substackcdn.com/image/fetch/e_trim:10:white/e_trim:10:transparent/h_72,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4d71452-2efe-4bd6-af95-cc7b482c4926_1344x256.png)](https://protocolized.summerofprotocols.com/)
+# 
 ### Issue #3: Are you the right fit for this virtuous city?
 _**In this issue:** The story of Haven Reach and its citizens, its schemes and, of course, its marvelous tailors. Followed by a note on AI+Protocols fiction workshops._
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a282321-1eb7-41c7-b736-826b474449dc_1355x1355.png)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7a282321-1eb7-41c7-b736-826b474449dc_1355x1355.png)
+
 I was watching the brittle winter morning begin to thaw when the first customer walked in through the long, empty hallway that led to the door to my shop. He had a nervous look and moved gently without creaking the wood floorboards, reminiscent of a kid sneaking in home after some mischief. I had seen this demeanor many times before and I took no pleasure in what followed. It was just good business.
 The man took out a pair of pants from the tote bag that he was carrying, outstretched his arms towards me, and said, "I want to increase the waist size on these."
 "Case number," I asked.
@@ -64,5 +65,5 @@ As a result of this pilot experiment, we on the editorial team at _Protocolized_
 **Second** , if you happen to live in a city with a lot of creative people who might be interested in protocols and AI, here’s an offer: _Protocolized_ will sponsor a limited number of AI+Protocols fiction workshops throughout the year, by which we mean we’ll pay for pizza/tacos or similar for up to 10 people for 2 co-working sessions, book-ending a week of experimentation (from our pilot experience in Austin, ten people is about the functional limit). This can be anywhere in the world, and in any language, and workshop participants are welcome, but not obliged, to submit their experimental drafts to _Protocolized._**If you’re interested in organizing such a workshop, shoot us an email**(research@summerofprotocols.com)**with some details about location, potential participants, and process/themes you want to experiment with.** We suggest using some version of the process we used in Austin (Two bookend in-person coworking sessions with asynchronous collaboration in between), but we’re open to any creative approach. We will only ask that you use our [Discord](https://discord.gg/Y8nwfcMUWk) for the asynchronous collaboration track.
 We hope, with these two initiatives, _Protocolized_ can play a role in helping catalyze a whole new creative medium into existence. While the rest of the world is busy complaining about “slop” and established fiction writers stuck in their ways are whining about how AI is ruining their sacred craft, perhaps we can build a thriving scene of a brave new genre of creative writing here.
 Just as the development of photography in the 19th century inspired the Impressionist movement, teaching a generation of artists to “see like a camera” even before camera-centric arts like cinema, TV, comic books (think about it!), and video games came into their own, we believe we are on the threshold of a powerful new meta-medium that can spawn an entire new creative universe.
-[![](https://substackcdn.com/image/fetch/w_104,h_104,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1ef7259-c8cd-49c2-b5b7-38b1aca72724_3024x4032.jpeg)](https://substack.com/profile/933715-sachin)| A guest post by| [Sachin](https://substack.com/@summerlightning?utm_campaign=guest_post_bio&utm_medium=web)writing Summer Lightning | [Subscribe to Sachin](https://summerlightning.substack.com/subscribe?email=jonathanpeterblanchard%40gmail.com&autoSubmit=true&utm_source=substack&utm_campaign=guest_post_bio&utm_medium=web)  
+| A guest post by| [Sachin](https://substack.com/@summerlightning?utm_campaign=guest_post_bio&utm_medium=web)writing Summer Lightning | [Subscribe to Sachin](https://summerlightning.substack.com/subscribe?email=jonathanpeterblanchard%40gmail.com&autoSubmit=true&utm_source=substack&utm_campaign=guest_post_bio&utm_medium=web)  
 ---|---

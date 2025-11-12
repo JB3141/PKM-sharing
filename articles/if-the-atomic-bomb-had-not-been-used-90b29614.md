@@ -2,15 +2,17 @@
 title: "If the Atomic Bomb Had Not Been Used"
 type: article
 author: "Karl T. Compton"
-source_url: https://read.readwise.io/read/01k2d2s7p3rgkx97p4fndb64xn
+source_url: https://www.theatlantic.com/magazine/archive/1946/12/if-the-atomic-bomb-had-not-been-used/376238/
+readwise_url: https://read.readwise.io/read/01k2d2s7p3rgkx97p4fndb64xn
 published_date: 1946-12-01
 saved_date: 2025-08-11T17:27:52.259000+00:00
-imported_date: 2025-11-12T16:42:39.838219+00:00
+read_date: 2025-08-13T07:04:10.111000+00:00
+imported_date: 2025-11-12T17:05:06.497720+00:00
 summary: "The author argues that despite Japan being a defeated nation, the use of the atomic bomb was necessary to end World War II as the country was still fighting desperately, and it would have led to a great deal more bloodshed. The use of the atomic bomb saved hundreds of thousands of lives, both American and Japanese, as no one of good conscience could have made any different decision. Furthermore, all war is inhuman, and the comparison of the atomic bombing with conventional bombing shows that the former was more effective in ending the war."
 ---
 
 Was Japan already beaten before the August 1945 bombings?
-![The atomic bombing of Hiroshima](https://cdn.theatlantic.com/thumbor/0ONuXaRNbGwJTVrlEKO9UJ3Ojo8=/410x274:2733x1581/960x540/media/img/2018/02/bomb2/original.jpg)The atomic bombing of Hiroshima on August 6, 1945 (Library of Congress)
+The atomic bombing of Hiroshima on August 6, 1945 (Library of Congress)
 _**Editor's Note:** President Harry S. Truman [responded to this article](https://www.theatlantic.com/magazine/archive/1947/02/president-truman-to-dr-compton/305432/) in the weeks after it was published._
 About a week after V-J Day, I was one of a small group of scientists and engineers interrogating an intelligent, well-informed Japanese Army officer in Yokohama. We asked him what, in his opinion, would have been the next major move if the war had continued. He replied: "You would probably have tried to invade our homeland with a landing operation on Kyushu about November 1. I think the attack would have been made on such and such beaches."  
   

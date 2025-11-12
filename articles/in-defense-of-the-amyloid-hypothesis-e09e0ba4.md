@@ -2,16 +2,17 @@
 title: "In Defense Of The Amyloid Hypothesis"
 type: article
 author: "Scott Alexander"
-source_url: https://read.readwise.io/read/01k2n59ky2yjggfarqa7tqwfdv
+source_url: https://www.astralcodexten.com/p/in-defense-of-the-amyloid-hypothesis?utm_source=post-email-title&publication_id=89120&post_id=170977449&utm_campaign=email-post-title&isFreemail=true&r=2xdx5&triedRedirect=true&utm_medium=email
+readwise_url: https://read.readwise.io/read/01k2n59ky2yjggfarqa7tqwfdv
 published_date: 2025-08-14
 saved_date: 2025-08-14T20:45:41.698000+00:00
-imported_date: 2025-11-12T16:42:39.836082+00:00
+read_date: 2025-08-15T12:04:49.682000+00:00
+imported_date: 2025-11-12T17:05:06.495522+00:00
 summary: "Amyloid builds up for 15–20 years but the pattern of brain damage and symptoms matches tau more closely.  
 Many studies show amyloid triggers tau to spread, so removing amyloid early would likely prevent most tau and symptoms, while late treatment only slows decline.  
 Genetic, animal, biomarker, and drug evidence therefore support the amyloid → tau → neurodegeneration model."
 ---
 
-[![Astral Codex Ten](https://substackcdn.com/image/fetch/$s_!bGN2!,w_80,h_80,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F430241cb-ade5-4316-b1c9-6e3fe6e63e5e_256x256.png)](https://www.astralcodexten.com/)
 ### A guest post by David Schneider-Joseph 
 The “amyloid hypothesis” says that Alzheimer’s is caused by accumulation of the peptide amyloid-β. It’s the leading model in academia, but a favorite target for science journalists, contrarian bloggers, and neuroscience public intellectuals, who point out problems like:
   * Some of the research establishing amyloid's role turned out to be fraudulent.
@@ -20,7 +21,6 @@ The “amyloid hypothesis” says that Alzheimer’s is caused by accumulation o
   * Some infectious agents, like the gingivitis bacterium and the herpesviruses, seem to play a role in at least some Alzheimer’s cases.
   * . . . and amyloid is one of the body's responses to injury or infection, so it might be a harmless byproduct of these infections or whatever else the real disease is.
   * Anti-amyloid drugs (like [Aduhelm](https://healthjournalism.org/blog/2024/02/adieu-aduhelm-biogen-pulls-plug-on-controversial-alzheimers-drug/)) don't reverse the disease, and only slow progression a relatively small amount.
-
 
 Opponents call the amyloid hypothesis zombie science, propped up only by pharmaceutical companies hoping to sell off a few more anti-amyloid me-too drugs before it collapses. Meanwhile, mainstream scientists . . . continue to believe it without really offering any public defense. Scott was so surprised by the size of the gap between official and unofficial opinion that he asked if someone from the orthodox camp would speak out in its favor.
 I am [David Schneider-Joseph](https://thedavidsj.substack.com/), an engineer formerly with SpaceX and Google, now working in AI safety. Alzheimer’s isn’t my field, but I got very interested in it, spent six months studying the literature, and came away believing the amyloid hypothesis was basically completely solid. I thought I’d share that understanding with current skeptics.
@@ -39,7 +39,6 @@ Increased amyloid production → Alzheimer’s is an especially clear and simple
   * **Overproduction or reduced clearance of amyloid due to impaired slow wave sleep**. Aβ production is neuronal activity-dependent, and toxins (perhaps including Aβ) are cleared from the brain during sleep via the glymphatic system. Thus Aβ can accumulate if the brain is more active and/or has less opportunity for clearance. [7, 8, 9, 10, 11]
   * **Impaired amyloid clearance due to having one or (much worse) two copies of ApoE4** [12], which is by far the most common genetic risk factor. The mechanism here may be a loss of function in microglia, a type of immune cell in the brain which helps clear plaques. [13]
   * **Overproduction or reduced clearance due to microbial infection.** Amyloid-β appears to be an antimicrobial peptide and will form plaques in response to infection. [2, 3] This explains various observations that have been used to support the “infectious hypothesis”, sometimes proposed as an alternative to the amyloid hypothesis. However, it can only explain a subset of cases and, as I argue[ below](https://docs.google.com/document/d/130cgtEEwnwPStrsmOFEIOAZk1wq_siFNAKIMhWdvMuM/edit#bookmark=id.ptfizr39bkt3), is even then still _mediated_ by amyloid via an “IATN” pathway: infection → amyloid → tau → neurodegeneration.
-
 
 In cases of increased production, cerebrospinal fluid (CSF) will show elevated amyloid. In cases of reduced clearance, amyloid will _decrease_ in CSF. In all cases, however, PET scans will show elevated brain amyloid, usually at first mainly in “intrinsic connectivity networks” such as the default mode network [14–20], which experience brain activity even at rest. These neurons are the most active - which causes more production and possibly less opportunity for clearance - so they tend to be the first to suffer from a production/clearance imbalance.
 Over time, amyloid pathology spreads spatially throughout the brain. [14, 18] Aggregations of amyloid peptides induce more such aggregations. Some of our clearest evidence for this comes from growth hormone deficiency patients, who used to have cadaver-derived ground-up brain matter injected into their own brains to provide the missing hormones. If the ground-up brain matter was sourced from the corpse of an Alzheimer’s patient, the growth hormone deficiency patients would themselves develop Alzheimer’s at a young age,[ probably through prion-like spread of the misfolded proteins](https://www.gwasstories.com/p/the-first-case-reports-of-human-to). [21, 22]
@@ -61,11 +60,9 @@ I make the following two claims about amyloid-β’s role in Alzheimer’s:
   1. Amyloid deposits are a necessary (i.e. but-for) cause in all instances of Alzheimer dementia. That is, **if** someone has PET or CSF positivity for amyloid and tau pathologies, _and_ the tau pathology involves the Alzheimer tau fold and made its first cortical appearance in the medial temporal lobe, _and_ then they developed medial temporal volume loss + amnestic mild cognitive impairment + later dementia, **then counterfactually,** early enough (probably ∼15 years before clinical presentation) causal intervention solely to remove the amyloid deposits would have prevented almost all tau pathology and symptoms.
   2. Severe enough amyloid pathology is a sufficient cause of Alzheimer dementia in almost all brains. That is, **if** someone is PET- or CSF-positive for very severe amyloid pathology (such as the level resulting from typical cases of autosomal-dominant overproduction), lack extremely rare protective genetics preventing further disease progression [69], and is not treated with any recent medical interventions, **then** they will eventually (after typically 15-20 years, and rarely more than 30), develop tau pathology and neurodegeneration in the region of this tau pathology (unless some other disease kills them first). Usually this will start in the medial temporal lobe and affect memory, then spread to other regions and functions.
 
-
 Mechanistic claims I am _not_ making:
   1. I am _not_ claiming that environmental factors such as microbial infection can never be a cause of Alzheimer’s disease. However, I claim that in all such cases, they act upstream of the above-described disease process, inducing the formation of amyloid deposits leading to the disease. Furthermore, these cannot be all cases - there are instances of the disease in which amyloid deposits arise essentially entirely due to genetic factors (like the autosomal-dominant cases of overproduction).
   2. I am _not_ claiming that the disease is “as simple as” amyloid deposits directly inducing neurodegeneration. As described above, they act indirectly, via the eventual downstream tau pathology, and possibly an associated microglial/astrocytic inflammatory response. Therefore, there are many people in the preclinical, amyloid-only disease phase who will eventually progress to dementia but have not yet.
-
 
 These two clarifications imply that even though amyloid pathology is a necessary and (in enough severity) sufficient cause of the disease under normal circumstances, therapies with other targets might still be effective, either intervening upstream such that amyloid deposits never occur, or downstream so as to prevent the neurodegenerative process.
 ## The testable prediction
@@ -77,7 +74,6 @@ There have now been three amyloid antibodies with positive phase 3 (and earlier)
   1. **Aducanumab** in phase 1b [77] (**19%** on my average across cognitive endpoints for the highest two doses) and one of two phase 3 trials [78] **(22%** , but **negative 2%** in the other trial, which also gave a lower dose on average).
   2. **Lecanemab** in its phase 2b [79] (**30%** on the primary measure, though it technically failed because of its ambitious Bayesian endpoint) and phase 3 [80] (**27%**).
   3. **Donanemab** in phase 2 [81] **(32%**) and phase 3 [82] (**35%**).
-
 
 There have also been earlier antibodies that saw only failure in phase 3 – bapineuzumab [83, 84], crenezumab [85], solanezumab [86–88], and gantenerumab [88, 89]. These failed drugs didn’t just do a bad job treating Alzheimer’s. They also did a bad job clearing amyloid plaques, so their failure is consistent with the amyloid hypothesis. That said, just coupling the older, previously-unsuccessful antibody gantenerumab with a BBB-crossing mechanism produced extremely good target engagement and better safety in early clinical trials [74–76]. This makes me optimistic about a future BBB-crossing lecanemab (or similar), especially if given in the preclinical disease phase prior to significant tauopathy.
 Each of the “successes” have shown about 25-30% slowing of decline over 18 months. Some object that this isn’t clinically meaningful because it’s only a slowdown of ∼0.5 points on an 18-point CDR-SB scale, but they don’t mention that the participants start about 3 points from a perfect score (since these are relatively early-stage patients) and worsen by ∼1.5 points in those 18 months when on placebo. A literally perfect drug - one which halted all further clinical progression - could therefore only achieve about 1.5 points of efficacy on that scale. The cruxy question is whether the drugs maintain a 30% reduction after 18 months. Preliminary signs from lecanemab’s and donanemab’s open-label extensions show that they do [90], so this would amount to about 40% more years of life at each disease stage.
@@ -92,7 +88,6 @@ I discussed this[ above](https://docs.google.com/document/d/130cgtEEwnwPStrsmOFE
   * These later attempts demonstrated a ∼30% slowdown in clinical progression, which proves at least some causal role for amyloid. Some claim this isn’t clinically meaningful but they use misleading arguments (like saying it’s a 0.5-point benefit on an 18-point scale, when even a perfect drug which halted all clinical progression could only have achieved a 1.5-point benefit vs. placebo, since the patients start near a perfect score and the placebo group only worsens by about 1.5 points).
   * In all mature antibodies so far, they have been attended with not-great side effects: brain swelling and bleeding, for reasons related to their difficulty crossing the BBB into brain tissue where they’re actually needed. A new generation of antibodies will cross the BBB, improving efficacy and safety.
 
-
 It’s frustrating that getting even to a 30% slowdown has taken as long as it has, but all of this is consistent with the model of the disease I laid out, which has strong evidence behind it, and there’s every reason to expect that a new drug (A) with an optimal epitope, similar to lecanemab or donanemab, (B) given in the early preclinical phase, 10+ years earlier than currently, and (C) with a shuttle mechanism to cross the BBB, could be very successful.
 The mature antibodies only have (A). There are ongoing trials combining (A)+(B) [73], [114], [115], and a shortly upcoming trial combining (B)+(C) [76], but not yet all three together. I’m optimistic about these but expect (A)+(B)+(C) to do especially well.
 Unfortunately, this stuff is hard, slow, and over-regulated. Which means it’s taking longer than we’d like. But my guess is we’re on the right track.
@@ -102,7 +97,6 @@ So researchers increased amyloid, got cognitive deficits, and thought they were 
   * **Human patients:** increased amyloid → tau → neurodegeneration and disease
   * **Mouse models:** _massively_ increased amyloid → neurodegeneration and disease
 
-
 Then, since the mouse models didn’t really have Alzheimer’s the way it works in humans, most of the findings from the mouse models failed to translate into human Alzheimer’s patients. Since the findings from the amyloid mice did such a bad job matching human Alzheimer’s cases, some people concluded that amyloid did not cause Alzheimer’s.
 There are now tauopathy mouse models. In those models, worsening amyloid pathology tends to cause the tau pathology to worsen as well. [35, 55, 103–113] I predict that findings from these mice are more likely to translate to human disease.
 #### Fraud in amyloid research
@@ -111,7 +105,6 @@ This fraud has sometimes been framed by amyloid hypothesis critics as impacting 
 For example, the main findings I have relied upon in this argument have, to the best of my understanding, survived unscathed:
   * The smoking gun[ genetic evidence](https://docs.google.com/document/d/130cgtEEwnwPStrsmOFEIOAZk1wq_siFNAKIMhWdvMuM/edit#bookmark=id.f1k9y4mgrnu1) for amyloid’s causal role in the autosomal-dominant versions of the disease, and the extensive similarities between the autosomal-dominant disease and sporadic disease.
   * The evidence that[ Aβ can potentiate or accelerate tau pathology](https://docs.google.com/document/d/130cgtEEwnwPStrsmOFEIOAZk1wq_siFNAKIMhWdvMuM/edit#bookmark=id.pw1ydynatz5u) (which itself is proximate to neurodegeneration), from studies in animal models, studies in human cells, the spatiotemporal disease course, causal mediation modeling of that disease course, and the tau biomarker effects from amyloid therapies.
-
 
 #### The “amyloid mafia”
 There is a perception that a combination of nefarious and misguided behavior has led to it being impossible to pursue alternative hypotheses or therapies, with the whole field pursuing a dead end.

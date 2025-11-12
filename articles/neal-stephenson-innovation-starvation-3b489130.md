@@ -2,15 +2,17 @@
 title: "Neal Stephenson: Innovation Starvation"
 type: article
 author: "Neal Stephenson"
-source_url: https://read.readwise.io/read/01jg7q0j0jpn4fn7089ptffdf0
+source_url: https://www.wired.com/2011/10/stephenson-innovation-starvation/
+readwise_url: https://read.readwise.io/read/01jg7q0j0jpn4fn7089ptffdf0
 published_date: 2011-10-27
 saved_date: 2024-12-28T22:43:24.306000+00:00
-imported_date: 2025-11-12T16:42:40.047988+00:00
+read_date: 2024-12-29T23:09:00.535000+00:00
+imported_date: 2025-11-12T17:05:06.735701+00:00
 summary: "The author laments the decline in society's ability to achieve significant innovations like those seen in the past. He highlights the importance of taking risks and accepting failure in order to drive true innovation forward. The text calls for a shift towards a more optimistic and practical approach to inspiring groundbreaking advancements in science and engineering."
 ---
 
 ## My lifespan encompasses the era when the United States of America was capable of launching human beings into space. Some of my earliest memories are of sitting on a braided rug before a hulking black-and-white television, watching the early Gemini missions. This summer, at the age of 51 — not even old — I watched on a flatscreen as the last Space Shuttle lifted off the pad. I have followed the dwindling of the space program with sadness, even bitterness. Where’s my donut-shaped space station? Where’s my ticket to Mars?
-[![](https://www.wired.com/images_blogs/business/2011/10/MHopkins_tree02.jpg)](https://www.wired.com/images_blogs/business/2011/10/MHopkins_tree02.jpg)
+
 My lifespan encompasses the era when the United States of America was capable of launching human beings into space. Some of my earliest memories are of sitting on a braided rug before a hulking black-and-white television, watching the early Gemini missions. This summer, at the age of 51 — not even old — I watched on a flatscreen as the last Space Shuttle lifted off the pad.
 I have followed the dwindling of the space program with sadness, even bitterness. Where’s my donut-shaped space station? Where’s my ticket to Mars? Until recently, though, I have kept my feelings to myself. Space exploration has always had its detractors. To complain about its demise is to expose oneself to attack from those who have no sympathy that an affluent, middle-aged white American has not lived to see his boyhood fantasies fulfilled.
 Still, I worry that our inability to match the achievements of the 1960s space program might be symptomatic of a general failure of our society to get big things done. My parents and grandparents witnessed the creation of the airplane, the automobile, nuclear energy, and the computer to name only a few. Scientists and engineers who came of age during the first half of the 20th century could look forward to building things that would solve age-old problems, transform the landscape, build the economy, and provide jobs for the burgeoning middle class that was the basis for our stable democracy.
@@ -20,7 +22,6 @@ In early 2011, I participated in a conference called Future Tense, where I lamen
 I heard two theories as to why:
   1. The Inspiration Theory. SF inspires people to choose science and engineering as careers. This much is undoubtedly true, and somewhat obvious.
   2. The Hieroglyph Theory. Good SF supplies a plausible, fully thought-out picture of an alternate reality in which some sort of compelling innovation has taken place. A good SF universe has a coherence and internal logic that makes sense to scientists and engineers. Examples include Isaac Asimov’s robots, Robert Heinlein’s rocket ships, and William Gibson’s cyberspace. As Jim Karkanias of Microsoft Research puts it, such icons serve as hieroglyphs — simple, recognizable symbols on whose significance everyone agrees.
-
 
 Researchers and engineers have found themselves concentrating on more and more narrowly focused topics as science and technology have become more complex. A large technology company or lab might employ hundreds or thousands of persons, each of whom can address only a thin slice of the overall problem. Communication among them can become a mare’s nest of e-mail threads and PowerPoints.
 The fondness that many such people have for SF reflects, in part, the usefulness of an over-arching narrative that supplies them and their colleagues with a shared vision. Coordinating their efforts through a command-and-control management system is a little like trying to run a modern economy out of a Politburo. Letting them work toward an agreed-on goal is something more like a free and largely self-coordinated market of ideas.

@@ -2,17 +2,18 @@
 title: "The Democratic Socialists of America Don’t Know If They Should Condemn Murder"
 type: article
 author: "Frannie Block"
-source_url: https://read.readwise.io/read/01jwqq0cxyyb4ah9hyvfdgh03z
+source_url: https://www.thefp.com/p/dsa-torn-over-condemning-murder?utm_campaign=260347&utm_source=cross-post&r=22la0k&utm_medium=email
+readwise_url: https://read.readwise.io/read/01jwqq0cxyyb4ah9hyvfdgh03z
 published_date: 2025-05-29
 saved_date: 2025-06-02T06:59:31.902000+00:00
-imported_date: 2025-11-12T16:42:39.901908+00:00
+read_date: 2025-06-03T17:14:09.590000+00:00
+imported_date: 2025-11-12T17:05:06.569252+00:00
 summary: "The Democratic Socialists of America (DSA) is divided over how to respond to a recent shooting that killed two Israeli embassy workers. Some members condemned the violence, while others supported it as a legitimate act of resistance. This internal conflict is also affecting the New York City mayoral race and political candidates' responses to the situation."
 ---
 
-[![The Free Press](https://substackcdn.com/image/fetch/h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Fthefp%2Fthefp-wordmark.svg)](https://www.thefp.com/)
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)[Upgrade](https://www.thefp.com/subscribe?utm_source=menu&simple=true&next=https%3A%2F%2Fwww.thefp.com%2Fp%2Fdsa-torn-over-condemning-murder%3Futm_campaign%3D260347%26utm_source%3Dcross-post%26r%3D22la0k%26utm_medium%3Demail&token=eyJ1c2VyX2lkIjoxMjUyODQzNDAsInBvc3RfaWQiOjE2NDczNjc4NywiaWF0IjoxNzQ4NTQyNjE3LCJleHAiOjE3NTExMzQ2MTcsImlzcyI6InB1Yi0yNjAzNDciLCJzdWIiOiJwb3N0LXJlYWN0aW9uIn0.wdmiyFn_Awhp3BofEmZjo0QMnKqLtR_3idUn9cNE9Sk)
 The Democratic Socialists of America Don’t Know If They Should Condemn Murder
-![](https://substackcdn.com/image/fetch/w_750,h_440,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3858ac50-e4ca-451e-8e0f-5c52c8def3ab_1507x848.jpeg)When the New York City chapter of the Democratic Socialists of America said in a statement released last Thursday that they “reject the violence of last night’s fatal shooting,” some members revolted. (Illustration by The Free Press)
+When the New York City chapter of the Democratic Socialists of America said in a statement released last Thursday that they “reject the violence of last night’s fatal shooting,” some members revolted. (Illustration by The Free Press)
 A split inside the far-left group over the shootings of Sarah Milgrim and Yaron Lischinsky has spilled into New York’s mayoral race.
 0:00
 -8:54
@@ -33,7 +34,7 @@ Then there are the DSA extremists, some of whom argue violence is necessary for 
 A DSA member from northern New Jersey with the username “Conordachisen” wrote that “non violent, peaceful action” isn’t the only way to achieve socialism—“there’ll also be comrades who understand that violent revolution is a thing, too.”
 This faction of the DSA is best represented by the Liberation Caucus, which [describes itself](https://www.liberationcaucus.org/) as “a Marxist-Leninist-Maoist caucus in DSA.” On Wednesday, the Liberation Caucus [posted on X](https://x.com/dsaliberation/status/1927404092088832308) that it was “proud” to [sign onto a statement](https://x.com/unityoffields/status/1927181681120743461) calling the recent shooting “a legitimate act of resistance against the zionist state.”
 “Free Elias Rodriguez and all political prisoners,” the Liberation Caucus [said in a post](https://x.com/dsaliberation/status/1927404092088832308).
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7913e08-2528-40f8-9310-48dbabc33c84_2048x1927.jpeg)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff7913e08-2528-40f8-9310-48dbabc33c84_2048x1927.jpeg)A flyer displays a photo of Yaron Lischinsky, who was killed outside of an event at a Jewish museum in Washington, D.C. (via @UnityOfFields/X)
+A flyer displays a photo of Yaron Lischinsky, who was killed outside of an event at a Jewish museum in Washington, D.C. (via @UnityOfFields/X)
 That statement was written by the militant group Unity of Fields, which then-Senator Marco Rubio called upon the Department of Justice to [investigate for “domestic terrorism”](https://x.com/SenMarcoRubio/status/1846946478171828455) last October. Unity of Fields members include James “Fergie” Chambers, [an heir](https://www.thefp.com/p/hes-got-250-million-to-spend-on-communist) to the Cox Enterprises media fortune.
 “To be clear, what we are asserting is more than a recognition that the violence and oppression meted out by the zionist movement will inevitably give rise to counter-violence, an indisputable truism,” the group [wrote Monday on X](https://x.com/unityoffields/status/1927181681120743461). “We are saying that such counter-violence is legitimate. It is justice.”
 The statement fueled even more infighting among DSA members and is now causing waves in the New York City mayoral race, especially for some top contenders who are facing a dilemma over how to respond. In particular, the pressure is on Zohran Mamdani, a [New York state assemblyman](https://nyassembly.gov/mem/Zohran-K-Mamdani) and prominent member of the Democratic Socialists of America whose campaign flyers say he is “[proudly endorsed](https://socialists.nyc/zohran-mayor-nyc-dsa/)” by the group’s New York City chapter, to either condemn the Unity of Fields statement or endorse it.
@@ -50,12 +51,12 @@ In an apparent response to the blowback about its earlier comments, the Liberati
 “Right wing news outlets and individuals have chosen to take the statement we signed to portray the entire organization as holding our views—this is wrong,” the Liberation Caucus posted.
 Some DSA members who described themselves as members of the Liberation Caucus aren’t backing down. “Signing a statement in support of a political prisoner is not wrong,” a DSA member from St. Louis with the username “Blackredguard” wrote on the DSA’s message board, “and I frankly don’t think we have anything to apologize for.”
 “You wonder why people call DSA a bunch of useless liberals scared of their own shadow,” he continued. “This is why.”
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe027ba82-092b-4e3b-a37a-2a4f04204e3a_1320x30.png)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe027ba82-092b-4e3b-a37a-2a4f04204e3a_1320x30.png)
+
 _**Read Bari Weiss on the murders of Sarah Milgrim and Yaron Lischinsky:**_
 rw-embed-title[Welcome to the Global Intifada  
 BARI WEISS  
 READ FULL STORY]rw-embed-href[https://www.thefp.com/p/welcome-to-the-global-intifada]rw-embed-img[https://substackcdn.com/image/fetch/w_300,h_300,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8117c0b5-beff-40a8-abc7-e14f6b3a1d45_2020x2048.jpeg]
-[![The Free Press](https://substackcdn.com/image/fetch/w_96,h_96,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9cb7f208-a15c-46a8-a040-7e7a2150def9_1280x1280.png)](https://www.thefp.com)
+
 #### Recommend The Free Press to your readers
 A new media company built on the ideals that were once the bedrock of American journalism.
 [Frannie BlockFrannie Block is a reporter for _The Free Press_. She started her career as a breaking-news journalist for the _Des Moines Register_ , where she covered topics ranging from crime and public safety to food insecurity and the Iowa caucus.](https://www.thefp.com/w/frannie-block)

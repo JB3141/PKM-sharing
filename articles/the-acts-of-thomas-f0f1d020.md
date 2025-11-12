@@ -2,9 +2,11 @@
 title: "The Acts of Thomas"
 type: article
 author: "M. R. James"
-source_url: https://read.readwise.io/read/01jmwgchpnep4gakcey2zqn1wd
+source_url: http://gnosis.org/library/actthom.htm
+readwise_url: https://read.readwise.io/read/01jmwgchpnep4gakcey2zqn1wd
 saved_date: 2025-02-24T17:34:27.541000+00:00
-imported_date: 2025-11-12T16:42:40.013510+00:00
+read_date: 2025-02-27T15:23:36.894000+00:00
+imported_date: 2025-11-12T17:05:06.696327+00:00
 summary: "\"The Acts of Thomas\" is an early Christian text attributed to the Apostle Thomas. It tells the story of his missionary journeys and the miracles he performed. The text emphasizes faith and the transformative power of belief."
 ---
 

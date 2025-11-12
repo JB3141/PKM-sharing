@@ -2,15 +2,16 @@
 title: "SINGAPORE’S POLITICAL ECONOMY: TWO PARADOXES"
 type: article
 author: "csc.gov.sg"
-source_url: https://read.readwise.io/read/01jn3c1v18h1g2bxny0d696mbh
+source_url: https://knowledge.csc.gov.sg/ethos-issue-06/singapores-political-economy-two-paradoxes/
+readwise_url: https://read.readwise.io/read/01jn3c1v18h1g2bxny0d696mbh
 published_date: 2025-01-01
 saved_date: 2025-02-27T09:33:23.368000+00:00
-imported_date: 2025-11-12T16:42:39.997864+00:00
+read_date: 2025-02-27T14:36:42.588000+00:00
+imported_date: 2025-11-12T17:05:06.677943+00:00
 summary: "Singapore has a unique political economy where a single party dominates elections despite implementing policies that would be unpopular elsewhere. This situation is not due to a dictatorship but rather a combination of voter loyalty and a preference for economic reasoning. Ultimately, Singapore's case challenges traditional views of democracy and suggests that similar dynamics may exist in other democracies."
 ---
 
 _ETHOS Issue 06, July 2009_
-![](https://knowledge.csc.gov.sg/images/Cropped_images/Ethos_Issue_06/6_Banner_Singapore%20Political%20Economy%20Two%20Paradoxes.jpg)
 ### SINGAPORE VERSUS THE MEDIAN VOTER MODEL 
 Singapore, when compared to almost any other democratic country, has two deeply puzzling features.
 Puzzle #1: It frequently adopts policies that economists would call “economically efficient, but politically unpopular”.[1](https://knowledge.csc.gov.sg/ethos-issue-06/singapores-political-economy-two-paradoxes/#notes) For example, Singapore has near-unilateral free trade, admits large numbers of immigrants, supplies most medical care on a fee-for-service basis, means-tests most government assistance, imposes peak load pricing on roads, and fights recessions by cutting employers’ taxes. These are policies that could easily have cost politicians their jobs in many other democracies, yet they have stood the test of time in Singapore.

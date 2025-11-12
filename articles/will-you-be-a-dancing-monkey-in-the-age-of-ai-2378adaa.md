@@ -2,19 +2,20 @@
 title: "Will You Be a Dancing Monkey in the Age of AI?"
 type: article
 author: "Martin Gurri"
-source_url: https://read.readwise.io/read/01jxmpt37cw436prqcsvxwggq3
+source_url: https://www.thefp.com/p/dancing-monkey-in-ai-age?utm_source=substack&utm_medium=email
+readwise_url: https://read.readwise.io/read/01jxmpt37cw436prqcsvxwggq3
 published_date: 2025-06-04
 saved_date: 2025-06-13T13:14:03.884000+00:00
-imported_date: 2025-11-12T16:42:39.888612+00:00
+read_date: 2025-06-26T23:13:10.128000+00:00
+imported_date: 2025-11-12T17:05:06.554439+00:00
 summary: "The rise of AI may challenge our sense of humanity and competence as machines become more intelligent than us. While some fear a loss of identity, others see opportunities for growth and new roles in a digital world. The future will depend on whether we choose to actively engage with AI or passively let it dictate our lives."
 ---
 
-[![The Free Press](https://substackcdn.com/image/fetch/h_128,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Fthefp%2Fthefp-wordmark.svg)](https://www.thefp.com/)
-[![](https://substackcdn.com/image/fetch/h_64,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack.com%2Fimg%2Fthefp%2Fextra.png)Livestream at 11am ET on Israel’s strike—and what comes next.](https://www.thefp.com/livestream)
+[Livestream at 11am ET on Israel’s strike—and what comes next.](https://www.thefp.com/livestream)
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/settings)[Upgrade](https://www.thefp.com/subscribe?utm_source=menu&simple=true&next=https%3A%2F%2Fwww.thefp.com%2Fp%2Fdancing-monkey-in-ai-age%3Futm_source%3Dsubstack%26utm_medium%3Demail)
 Will You Be a Dancing Monkey in the Age of AI?
 The big AI question is not whether it will make us feel stupid. It is whether it will make us more competent in managing the lunatic carnival that is modern life.
-![](https://substackcdn.com/image/fetch/w_550,h_750,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F582c5a0b-c364-4f89-a090-5cd561698a8c_1000x1422.jpeg)AI will be a species-altering event. The question “What does it mean to be human in an age of superintelligent machines?” will reverberate like an echo deep into the future. (Illustration by The Free Press)
+AI will be a species-altering event. The question “What does it mean to be human in an age of superintelligent machines?” will reverberate like an echo deep into the future. (Illustration by The Free Press)
 \--:--
 \--:--
 Listen to Article
@@ -38,8 +39,7 @@ To the most entertaining, the spoils. Politically, this is significant. The supr
 There is, in all this, a great temptation humanity must avoid. With too much money and time on our hands thanks to AI, we may choose to spend our lives immersed in entertainment, performing rather than acting. This may take the form of a performative quest to save something: the Earth, or the Palestinians, or whatever distant cause next requires our heroic assistance. In a grim but plausible iteration of the future, we will all be Greta Thunberg. All human achievement would dissolve into sound and fury.
 Hence, Cowen and Balwit’s most consequential observation is this: The approaching division of the human race will be between those who are “agentic,” or purposeful, and those who choose to stay “passive”—in brief, this is a question of _will_ , a necessary but overlooked element of competence. When it comes to agency, AI will be the stairway to heaven—or a trapdoor to the other place. Either we’ll mind-meld with superintelligence to discover capabilities and insights that today are literally beyond imagining, or we’ll suffer the vertigo of inferiority described by the authors and meekly outsource our lives to the Great God Claude, as interpreted by a priestly caste of technologists. AI should be considered an evolutionary crossroads, where the will to transcend intersects with the will to obey.
 The outcome will depend to a large extent on the early adopters. If they wish to morph into [Nietzschean supermen](https://www.ebsco.com/research-starters/social-sciences-and-humanities/ubermensch), bending others to their will, the remaining history of our kind will be a barbaric cycle of tyranny and violence. I don’t think that will happen. Most early adopters, I’m guessing, won’t resemble movie supervillains—they’ll be people like Tyler Cowen and Avital Balwit, remarkable even more for their intellectual curiosity than for their high intelligence. In my optimistic moments, I can believe that they’ll serve as pioneers in a vast and dangerous frontier, there to accomplish wonders, overcome horrors, and inspire the rest of us—billions of reluctant homesteaders—to follow in their wake.
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0aa28ca7-633c-431a-885e-304104a57faa_1320x30.png)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0aa28ca7-633c-431a-885e-304104a57faa_1320x30.png)
-[![The Free Press](https://substackcdn.com/image/fetch/w_96,h_96,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F9cb7f208-a15c-46a8-a040-7e7a2150def9_1280x1280.png)](https://www.thefp.com)
+
 #### Recommend The Free Press to your readers
 A new media company built on the ideals that were once the bedrock of American journalism.
 [Martin GurriMartin Gurri is a former CIA analyst and author of _The Revolt of the Public_. He is currently a Visiting Research Fellow at Mercatus Center; his essays have appeared in _Discourse_ , _City Journal_ , and _UnHerd_ , among other publications.](https://www.thefp.com/w/martin-gurri)

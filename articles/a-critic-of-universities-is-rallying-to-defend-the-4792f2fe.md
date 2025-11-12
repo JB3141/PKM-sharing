@@ -2,25 +2,26 @@
 title: "A Critic of Universities Is Rallying to Defend Them in the Trump Era - The New York Times"
 type: article
 author: "Vimal Patel"
-source_url: https://read.readwise.io/read/01k3c5jjz92945h7hp4ph9d3vz
+source_url: https://www.nytimes.com/2025/08/22/arts/fire-freedom-expression-trump.html?smid=nytcore-ios-share&referringSource=articleShare
+readwise_url: https://read.readwise.io/read/01k3c5jjz92945h7hp4ph9d3vz
 published_date: 2025-08-22
 saved_date: 2025-08-23T19:13:07.561000+00:00
-imported_date: 2025-11-12T16:42:39.809423+00:00
+read_date: 2025-08-25T13:18:33.144000+00:00
+imported_date: 2025-11-12T17:05:06.463736+00:00
 summary: "FIRE long criticized progressive campus culture and defended conservatives and other dissenters.  
 Recently it has also defended universities like Harvard against the Trump administration, saying it protects free speech for everyone.  
 That stance has made strange allies and drawn both praise and criticism."
 ---
 
-[](https://www.nytimes.com/)
 The Foundation for Individual Rights and Expression has long been a critic of progressive campus culture. Now it’s taking on new, and surprising, targets.
-![A man, with his hands in his pockets, stands in front of shelves filled with books.](https://static01.nyt.com/images/2025/08/15/multimedia/xxcul-speech-fire1-qzhp/xxcul-speech-fire1-qzhp-articleLarge.jpg?quality=75&auto=webp&disable=upscale)A man, with his hands in his pockets, stands in front of shelves filled with books.
-_[![Jennifer Schuessler](https://static01.nyt.com/images/2018/02/16/multimedia/author-jennifer-schuessler/author-jennifer-schuessler-thumbLarge-v2.png)](https://www.nytimes.com/by/jennifer-schuessler)[![Vimal Patel](https://static01.nyt.com/images/2025/07/16/reader-center/author-vimal-patel/author-vimal-patel-thumbLarge.png)](https://www.nytimes.com/by/vimal-patel)
+A man, with his hands in his pockets, stands in front of shelves filled with books.
+_
 _By_[Jennifer Schuessler](https://www.nytimes.com/by/jennifer-schuessler) and [Vimal Patel](https://www.nytimes.com/by/vimal-patel)
 _
 The Foundation for Individual Rights and Expression, an increasingly prominent free-speech organization, has long been known as a fierce opponent of campus political correctness. Since its founding in 1999, it has been celebrated for defending conservatives and other dissidents from the prevailing liberal culture at America’s universities.
 So when the group announced [a lawsuit](https://www.nytimes.com/2025/08/06/us/politics/stanford-lawsuit-student-activist-deportations.html) this month challenging the Trump administration’s efforts to deport noncitizen students who expressed pro-Palestinian views, some admirers were dismayed.
 “In my lifetime,” one X user, Robert McLaws, [wrote](https://x.com/robertmclaws/status/1953295212119200240), “you went from supporting Republicans who were persecuted in colleges to supporting terrorist sympathizers who are guests of this country and whose presence is not constitutionally protected. Shameful.”
-![Tents and sign dot a pro-Palestinian protest encampment at Stanford University.](https://static01.nyt.com/images/2025/08/15/books/review/xxcul-speech-fire2/xxcul-speech-fire2-articleLarge.jpg?quality=75&auto=webp&disable=upscale)Tents and sign dot a pro-Palestinian protest encampment at Stanford University.
+Tents and sign dot a pro-Palestinian protest encampment at Stanford University.
 The group, long a scourge of university administrators, also finds itself working to help protect schools it has criticized in the past from new threats. When FIRE [filed a brief](https://www.thefire.org/research-learn/harvard-college-v-hhs-amicus-brief) in support of Harvard’s lawsuit challenging the Trump administration’s cuts in research funds, the group noted its own record as “a leading critic of Harvard’s inconsistent and insufficient protection of free speech and academic freedom.”
 These are topsy-turvy times for the cause of free speech. In recent years, the American Civil Liberties Union has [faced internal debates](https://www.nytimes.com/2021/06/06/us/aclu-free-speech.html) over when to take cases that conflict with its increasing progressive advocacy on issues like immigration, racial justice and transgender rights. Now, many conservatives who rallied under the banner of free speech are [championing efforts that crack down on it](https://www.nytimes.com/2025/03/20/us/politics/republicans-trump-free-speech-campuses.html).
 Greg Lukianoff, FIRE’s president and chief executive, said that its recent advocacy had cost it support from some former donors. But the organization, he said, is simply sticking to its mission: a staunch, nonpartisan defense of free speech for all, let the political chips fall where they may.
@@ -42,7 +43,7 @@ Jason Stanley, a philosopher who [recently left Yale for the University of Toron
 But Stanley also said he respected FIRE’s recent principled defense of pro-Palestinian protesters. Others also see the group’s stock rising among skeptics.
 “I increasingly see liberal and left faculty citing FIRE to defend themselves and to articulate critiques of the Trump administration,” said Jeffrey Sachs, a political scientist at Acadia University in Canada who writes frequently about free speech issues. “You would not have seen that a few years ago.”
 In 2022, FIRE changed its name to the Foundation for Individual Rights and Expression from the Foundation for Individual Rights in Education as part of a [$75 million expansion plan](https://www.politico.com/news/2022/06/06/free-speech-group-first-amendment-00037320). The group has branched out to take on threats to free expression across American society, but campus advocacy remains its bread and butter.
-![A woman with red hair, standing in front of a tree and a building.](https://static01.nyt.com/images/2025/09/10/multimedia/xxcul-speech-fire3-01-qbjf/xxcul-speech-fire3-01-qbjf-articleLarge.jpg?quality=75&auto=webp&disable=upscale)A woman with red hair, standing in front of a tree and a building.
+A woman with red hair, standing in front of a tree and a building.
 Lindsie Rank, its director of campus rights advocacy, said the group gets about 1,500 case inquiries a year and ends up helping with about 400 of them in some way. [According to FIRE](https://x.com/1AMorey/status/1858585355706134567), 60 percent of the cases it intervened in last year involved people threatened by censorship attempts that came from someone to their right politically.
 Rank, who describes herself as “a very progressive Democrat,” said she was encountering the perception of FIRE as right wing less and less. In reality, she said, the staff has a wide range of political views.
 “It allows us to workshop our positions in a way that keeps us intellectual honest,” she said. “Every position we come out with has come through that gauntlet.”
@@ -53,7 +54,7 @@ Last November, two days after the presidential election, Todd Wolfson, the presi
 Alex Morey, who was FIRE’s vice president of campus advocacy at the time, blasted the faculty group in [a post on X](https://x.com/1AMorey/status/1854879318716850351), accusing the it of primarily defending those with “ultra progressive views.” That escalated into an old-fashioned flame war, with the A.A.U.P. denouncing FIRE as having “aligned itself with far right assaults on higher education.” Lukianoff responded with a [5,300-word Substack post](https://eternallyradicalidea.com/p/the-fall-of-the-aaup) calling the A.A.U.P. lying hypocrites who had “helped plunge academia into crisis.”
 In a recent interview, Wolfson, an anthropologist at Rutgers, said he respects FIRE’s strong advocacy for the speech rights of campus protesters. But he rejects the idea that he was wrong to comment on the election.
 “I find it preposterous that they’re going to argue to me, when I represent higher ed workers, that I should be neutral on the election of somebody whose vice president said that higher education and professors are the enemy,” he said. FIRE’s position, he added, “has not aged well.”
-![A man, with a beard and wearing a suit and tie.](https://static01.nyt.com/images/2025/08/15/multimedia/xxcul-speech-fire-sub-wthc/xxcul-speech-fire-sub-wthc-articleLarge.jpg?quality=75&auto=webp&disable=upscale)A man, with a beard and wearing a suit and tie.
+A man, with a beard and wearing a suit and tie.
 Lukianoff chuckled at the mention of the dust-up. “Everything I said in that article still stands,” he said. “It’s not FIRE’s institutional position, but it’s certainly mine.”
 Far from being a chastening moment for FIRE, Lukianoff said the Trump administration’s current [“war” on Harvard](https://www.theatlantic.com/ideas/archive/2025/05/trump-harvard-higher-education-law/682985/) and other elite universities has vindicated its critique.
 “If they’d listened to us 15 years ago, none of this would be happening,” Lukianoff said.

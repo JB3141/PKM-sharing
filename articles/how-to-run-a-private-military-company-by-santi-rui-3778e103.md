@@ -2,15 +2,16 @@
 title: "How to Run a Private Military Company - by Santi Ruiz"
 type: article
 author: "Santi Ruiz"
-source_url: https://read.readwise.io/read/01jn6ef8ajtkqj9vn1bpebpa8s
+source_url: https://www.statecraft.pub/p/how-the-wagner-group-works?utm_source=post-email-title&publication_id=1818323&post_id=158043861&utm_campaign=email-post-title&isFreemail=true&r=22la0k&triedRedirect=true&utm_medium=email
+readwise_url: https://read.readwise.io/read/01jn6ef8ajtkqj9vn1bpebpa8s
 published_date: 2025-02-28
 saved_date: 2025-02-28T14:13:23.410000+00:00
-imported_date: 2025-11-12T16:42:39.994622+00:00
+read_date: 2025-03-06T05:37:09.287000+00:00
+imported_date: 2025-11-12T17:05:06.674713+00:00
 summary: "Santi Ruiz's book explores the Wagner Group, a Russian private military company involved in conflicts in Africa and Syria. He discusses how the Kremlin supports these groups while navigating international challenges. The book highlights the complex dynamics between private military contractors and the Russian state."
 ---
 
-[![Statecraft](https://substackcdn.com/image/fetch/w_80,h_80,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff4ed3ff9-0217-4c49-8793-be01ef6b0943_807x807.png)](https://www.statecraft.pub/)
-# [![Statecraft](https://substackcdn.com/image/fetch/e_trim:10:white/e_trim:10:transparent/h_72,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F32eab58f-5f94-4c87-8044-7fe3c5f867db_5377x1025.png)](https://www.statecraft.pub/)
+# 
 Statecraft
 How to Run a Private Military Company
 1×
@@ -25,7 +26,6 @@ Today’s guest is **[John Lechner](https://x.com/johnlechner1?lang=en)** , a wr
   * _How does a successful PMC operate? How does it scale?_
   * _How does a state like Russia use a PMC for its own ends (and how do PMCs use states for their own ends)?_
   * _How do Russian PMCs like Wagner compare to American PMCs like Blackwater?_
-
 
 There’s a lot we weren’t able to cover, like the Chechen language textbook John wrote. But I think you’ll still enjoy this conversation.
 #### Tell me about writing this book.
@@ -172,39 +172,26 @@ In this podcast, we interview top appointees and civil servants about how they m
 Subscribe at www.statecraft.pub to get interview transcripts in your inbox once a week.
 In this podcast, we interview top appointees and civil servants about how they managed to achieve a particular policy goal. Subscribe at www.statecraft.pub to get interview transcripts in your inbox once a week.
 Listen on
-![](https://www.statecraft.pub/img/shows_app_icons/substack.svg?v=1)
 Substack App
-![](https://www.statecraft.pub/img/shows_app_icons/apple_podcasts.svg?v=1)
 Apple Podcasts
-![](https://www.statecraft.pub/img/shows_app_icons/spotify.svg?v=1)
 Spotify
-![](https://www.statecraft.pub/img/shows_app_icons/overcast.svg?v=1)
 Overcast
-![](https://www.statecraft.pub/img/shows_app_icons/pocket_casts.svg?v=1)
 Pocket Casts
-![](https://www.statecraft.pub/img/shows_app_icons/rss.svg?v=1)
 RSS Feed
 Appears in episode
 Santi Ruiz
 Recent Episodes
-![](https://substackcdn.com/image/fetch/w_150,h_150,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_center/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F157434841%2Fe1e19834-60d3-4b1b-aab0-d40af51371b0%2Ftranscoded-1739937601.png)
 [There Are Too Many Judicial Injunctions](https://www.statecraft.pub/p/there-are-too-many-judicial-injunctions)
 Feb 19 • [Santi Ruiz](https://substack.com/@santir)
-![](https://substackcdn.com/image/fetch/w_150,h_150,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_center/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F156650626%2F4e46dc94-3348-4daf-9cc5-95ef3e01996c%2Ftranscoded-1738903741.png)
 [How to Beat Megafires](https://www.statecraft.pub/p/how-to-beat-megafires)
 Feb 7 • [Santi Ruiz](https://substack.com/@santir)
-![](https://substackcdn.com/image/fetch/w_150,h_150,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_center/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F155963720%2F487ee77f-7423-4592-8eca-6c384aea041d%2Ftranscoded-1738105247.png)
 [Why the Two Parties Operate Differently](https://www.statecraft.pub/p/why-the-two-parties-operate-differently)
 Jan 29 • [Santi Ruiz](https://substack.com/@santir)
-![](https://substackcdn.com/image/fetch/w_150,h_150,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_center/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F155500201%2F1f7d1ec7-c314-465f-b8c9-add40c9f1a7b%2Ftranscoded-1737608019.png)
 [How to Budget for the SEC](https://www.statecraft.pub/p/how-to-budget-for-the-sec)
 Jan 23 • [Santi Ruiz](https://substack.com/@santir)
-![](https://substackcdn.com/image/fetch/w_150,h_150,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_center/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F154930921%2Ffccdd3be-919e-41bc-95e4-08ad3c00eac8%2Ftranscoded-1737003004.png)
 [How to Win an Election Against the Communists](https://www.statecraft.pub/p/how-to-win-an-election-against-the)
 Jan 16 • [Santi Ruiz](https://substack.com/@santir)
-![](https://substackcdn.com/image/fetch/w_150,h_150,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_center/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F154372863%2F7ab90c37-7d3e-475c-be65-22618fcc2528%2Ftranscoded-1736308539.png)
 [What to Expect From DOGE](https://www.statecraft.pub/p/what-to-expect-from-doge)
 Jan 8 • [Santi Ruiz](https://substack.com/@santir) and [Oren Cass](https://substack.com/@orencass)
-![](https://substackcdn.com/image/fetch/w_150,h_150,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_center/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F153416304%2Fca7af559-c668-458e-8c79-7ee5a3aaf87a%2Ftranscoded-1734711079.png)
 [What Can the Brits Teach Us About State Capacity?](https://www.statecraft.pub/p/what-can-the-brits-teach-us-about)
 Dec 20, 2024 • [Santi Ruiz](https://substack.com/@santir), [Jennifer Pahlka](https://substack.com/@pahlkadot), and [Andrew Greenway](https://substack.com/@andrewgreenway)

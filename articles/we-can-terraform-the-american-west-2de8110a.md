@@ -2,14 +2,15 @@
 title: "We can Terraform the American West"
 type: article
 author: "Casey Handmer's blog"
-source_url: https://read.readwise.io/read/01jb4wnm8gg0hp0xcbzgqca8ad
+source_url: https://caseyhandmer.wordpress.com/2024/10/26/we-can-terraform-the-american-west/
+readwise_url: https://read.readwise.io/read/01jb4wnm8gg0hp0xcbzgqca8ad
 published_date: 2024-10-26
 saved_date: 2024-10-26T17:06:05.199000+00:00
-imported_date: 2025-11-12T16:42:40.067772+00:00
+read_date: 2024-11-03T11:52:15.116000+00:00
+imported_date: 2025-11-12T17:05:06.757564+00:00
 summary: "The author suggests that we can solve water scarcity in the American West by using solar-powered desalination to bring water to Nevada's high desert. By moving water from the coast and leveraging cheap energy, we could terraform select valleys and create new agricultural opportunities. This ambitious plan could significantly transform the region and generate substantial economic value."
 ---
 
-![](https://i0.wp.com/caseyhandmer.wordpress.com/wp-content/uploads/2024/10/image-10.png?resize=860%2C540&ssl=1)
 Why is there almost nothing on the left hand side of the USA? Water scarcity!
 We’re missing 300 million Americans. We’re missing 30 global cities west of 100 degrees longitude. We should do something about it!
 The western US is a parched opportunity to create millions of acres of prime land for the next billion Americans to live on. Only one ingredient is missing – water.
@@ -66,10 +67,7 @@ How much would it cost? Baselining on the CAP and the earlier analysis of low co
   * $6b for canal construction, based on the [CAP](https://en.wikipedia.org/wiki/Central_Arizona_Project) in Arizona and adjusting for scale.
   * $2b total for pumps and solar arrays to power them
 
-
 In all, ~$16b to restore a huge swath of the Pleistocene ecosystem, with over $1t of realizable value generation, in addition to ongoing revenue from development.
-![](https://lh7-rt.googleusercontent.com/docsz/AD_4nXe3Jw3TzGdXmG1bCL1u2SbLm1PLkIcpSV8sOQCSkaEIyR7w_5MgOyrNVBI8ASHTSD9HWUG5jn7sPdsVyJrY1QBPDKHaNQj_enjHUOqNdr-WeV2xinyZ5Xv9cxTo3kY4lA5yWL7BZI_171oEQTfnkVz7joa4?key=iCG5M9LCDpdICPDZFbOVOw)
 There are other possible approaches, but it seems to me that the simplest way to fund this sort of development is to grant options to purchase small pieces of state and federal land at unimproved prices, in much the same way that [railway infrastructure](https://en.wikipedia.org/wiki/Railroad_land_grants_in_the_United_States) was funded in the US 150 years ago, along with the necessary regulatory permissions.
 **This model generalizes**
 Here we’ve looked at Nevada, and previously we’ve looked at the [southern edge of California](https://caseyhandmer.wordpress.com/2024/01/09/a-vision-for-the-alleviation-of-water-scarcity-in-the-us-southwest-and-the-revitalization-of-the-salton-sea/). I think the observation applies generally. Something like a third of Earth’s land surface area is very sparsely inhabited desert, much of it coastal and low lying, unlike Nevada. Arizona, Utah, New Mexico, the eastern Cascades, much of India, Australia, Namibia, Chile, Argentina, the Middle East, Central Asia, and Saharan Africa could be, with the use of less than 1% of its land for solar desalination, converted into an arbitrarily fertile paradise. Israel, Saudi Arabia, and the UAE are well on the way, but the first solar desal megaproject awaits development. It could be you! Go forth!
-![](https://caseyhandmer.wordpress.com/wp-content/uploads/2024/10/image-10.png?w=860)

@@ -2,10 +2,12 @@
 title: "Why Can’t New York Have Nice Mayors?"
 type: article
 author: "Eric Lach"
-source_url: https://read.readwise.io/read/01jtkkarapk6jyernnt640v2zd
+source_url: https://www.newyorker.com/magazine/2025/05/12/why-cant-new-york-have-nice-mayors
+readwise_url: https://read.readwise.io/read/01jtkkarapk6jyernnt640v2zd
 published_date: 2025-05-05
 saved_date: 2025-05-06T20:06:55.574000+00:00
-imported_date: 2025-11-12T16:42:39.954551+00:00
+read_date: 2025-05-12T16:41:50.661000+00:00
+imported_date: 2025-11-12T17:05:06.629809+00:00
 summary: "Andrew Cuomo, the former New York governor, is now a leading candidate for mayor despite resigning in disgrace over sexual harassment allegations. He has re-emerged with a campaign focused on New York City's need for revival, leveraging his pandemic-era popularity. Meanwhile, current Mayor Eric Adams faces federal corruption charges, creating an uncertain political landscape for the city."
 ---
 
@@ -14,7 +16,7 @@ The public hasn’t seen much of Cuomo since the summer of 2021, when a report f
 At Calvary Baptist, the pastor, Victor Hall, revisited the high point of Cuomo’s career: the early weeks of the pandemic, when he became a national figure by holding daily press conferences that distinguished him as a stern, fatherly foil to the conspiracy-addled President. His lilting Queens accent and snug polo shirts inspired the term “Cuomosexual.” Less than a year before he was ousted, some Democrats called for Cuomo to replace Joe Biden on the Presidential ticket. “My family in Texas, during _COVID_ , watched Andrew Cuomo every day,” Hall told the congregation. When Cuomo got up to speak, he offered a bit of fan service, beginning his remarks with an extended ribbing of his son-in-law, who was known as “the Boyfriend” during the pandemic pressers. “We got off to a little rocky start early on,” the former Governor said, to knowing laughter in the crowd.
 **New York: A Centenary Issue**  
 Subscribers get full access. [_Read the issue_](https://www.newyorker.com/magazine/2025/05/12) »
-![Image may contain Book Publication Advertisement Poster Cup Person and Novel](https://media.newyorker.com/photos/6813a2dbd54cbb12997e3e7f/master/w_1600%2Cc_limit/covers-callout-nyc-rd.jpg)Covers by Christoph Niemann
+Covers by Christoph Niemann
 * * *
 Eventually, Cuomo got to the day’s main theme, which was comeback stories. He read dutifully from Bible passages that evoked humanity’s need for salvation, the creases in his forehead scrunching like an accordion when he was especially animated. “They will rebuild the ancient ruins and restore the places long devastated, they will renew the ruined cities,” he said, quoting briskly from the Book of Isaiah. New York City, in his telling, was itself a devastated place—too unaffordable, too crime-ridden, too prone to division. “To be honest, this city needs work,” Cuomo said. “Today, we celebrate the power of resurrection.” On those last two points, at least, everyone could say amen.
 When Cuomo stepped down, he was technically homeless; in his third term, the governor’s mansion was his only permanent address. He crashed with his sister Maria at her estate in Westchester, and filled his days with extracurriculars that evinced a desire to return to public life: private legal work, a straight-talking political podcast, and the emphatically named nonprofit Never Again, NOW!, which was meant to combat antisemitism. Three decades ago, his father, Mario Cuomo, earned the nickname Hamlet on the Hudson for his tortured deliberations about whether to run for President. The younger Cuomo’s style has always been more Richard III.

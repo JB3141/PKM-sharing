@@ -2,10 +2,12 @@
 title: "In Favor of Niceness, Community, and Civilization"
 type: article
 author: "Scott Alexander"
-source_url: https://read.readwise.io/read/01k2zeqcfjq2cc90agp2q2d4f1
+source_url: https://slatestarcodex.com/2014/02/23/in-favor-of-niceness-community-and-civilization/
+readwise_url: https://read.readwise.io/read/01k2zeqcfjq2cc90agp2q2d4f1
 published_date: 2014-02-23
 saved_date: 2025-08-18T20:42:54.322000+00:00
-imported_date: 2025-11-12T16:42:39.815210+00:00
+read_date: 2025-08-26T16:56:08.404000+00:00
+imported_date: 2025-11-12T17:05:06.470180+00:00
 summary: "In this document, the author argues in favor of kindness, community, and civilization in discussions and debates. They criticize the notion of using lies and insults to enforce preferred social norms, instead advocating for honest and rational discussion. The author also highlights the importance of reciprocal communitarianism and creating a walled garden of people who want to discuss things charitably and compassionately. Overall, the author defends the principle of \"It is not okay to use lies, insults, and harassment against people, even if it would help you enforce your preferred social norms.\""
 ---
 
@@ -42,7 +44,6 @@ Or "And that is why Martin Luther King was immediately reduced to a nonentity, a
 But I think what I am _actually_ going to say is that, for the love of God, if you like bullets so much, stop using them as a metaphor for 'spreading false statistics' and go buy a gun.
 **III.**
 So let's derive why violence is not in fact The One True Best Way To Solve All Our Problems. You can get most of this from [Hobbes](http://www.amazon.com/gp/product/1619491702/ref=as_li_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=1619491702&linkCode=as2&tag=slastacod-20&linkId=AYGYZKSORVSJ52VW)
-![](https://ir-na.amazon-adsystem.com/e/ir?t=slastacod-20&l=as2&o=1&a=1619491702)
 , but this blog post will be shorter.
 Suppose I am a radical Catholic who believes all Protestants deserve to die, and therefore go around killing Protestants. So far, so good.
 Unfortunately, there might be some radical Protestants around who believe all Catholics deserve to die. If there weren't before, there probably are now. So they go around killing Catholics, we're both unhappy and/or dead, our economy tanks, hundreds of innocent people end up as collateral damage, and our country goes down the toilet.

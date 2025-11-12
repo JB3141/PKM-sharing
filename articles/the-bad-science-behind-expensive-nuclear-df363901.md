@@ -2,10 +2,12 @@
 title: "The bad science behind expensive nuclear"
 type: article
 author: "Alex Chalmers"
-source_url: https://read.readwise.io/read/01jw91gyfye79df4mpcn4em4pd
+source_url: https://www.worksinprogress.news/p/the-bad-science-behind-expensive?utm_source=post-email-title&publication_id=90387&post_id=164559787&utm_campaign=email-post-title&isFreemail=true&r=22la0k&triedRedirect=true&utm_medium=email
+readwise_url: https://read.readwise.io/read/01jw91gyfye79df4mpcn4em4pd
 published_date: 2025-05-27
 saved_date: 2025-05-27T14:14:43.453000+00:00
-imported_date: 2025-11-12T16:42:39.915479+00:00
+read_date: 2025-08-16T13:50:00.961000+00:00
+imported_date: 2025-11-12T17:05:06.585448+00:00
 summary: "The article discusses how new regulations on nuclear power in the U.S. may be based on a controversial hypothesis called Linear No Threshold (LNT), which suggests any exposure to radiation increases cancer risk. This assumption leads to costly and unnecessary safety requirements that make nuclear energy expensive. Critics argue that these regulations are unscientific and hinder the development of affordable nuclear power."
 ---
 

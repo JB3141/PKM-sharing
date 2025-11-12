@@ -2,17 +2,18 @@
 title: "Is the Revolt of the Public Over?"
 type: article
 author: "Andrey Mir"
-source_url: https://read.readwise.io/read/01jnartg4avsa2skv1c11pc4e7
+source_url: https://www.discoursemagazine.com/p/is-the-revolt-of-the-public-over?utm_source=%2Finbox&utm_medium=reader2
+readwise_url: https://read.readwise.io/read/01jnartg4avsa2skv1c11pc4e7
 published_date: 2025-02-26
 saved_date: 2025-03-02T06:31:15.338000+00:00
-imported_date: 2025-11-12T16:42:39.984304+00:00
+read_date: 2025-03-06T05:26:05.895000+00:00
+imported_date: 2025-11-12T17:05:06.663062+00:00
 summary: "The internet once empowered the public to challenge institutions, leading to a global wave of anti-establishment sentiment. However, digital media has now shifted power back to institutions, which have learned to control and censor online discourse. As a result, the current political landscape reflects a rotation of elites rather than a true revolt of the public."
 ---
 
-[![Discourse ](https://substackcdn.com/image/fetch/w_80,h_80,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2fb37857-3772-47f6-8570-6091f3294ef4_1280x1280.png)](https://www.discoursemagazine.com/)
-# [![Discourse ](https://substackcdn.com/image/fetch/e_trim:10:white/e_trim:10:transparent/h_72,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F49f0cd36-dcbf-4717-944f-a9a758303581_2504x1408.png)](https://www.discoursemagazine.com/)
+# 
 ### The public may still be revolting, but digital media is now ushering in the restoration of institutional control over society
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0193bba-a841-4761-82fe-2c628e25e4f7_1280x839.jpeg)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff0193bba-a841-4761-82fe-2c628e25e4f7_1280x839.jpeg)Revolt of the public or institutional restoration? Image Credit: Matt Morgan (English, 1837-90), “Tompkins Square Riot 1874”/Wikimedia Commons
+Revolt of the public or institutional restoration? Image Credit: Matt Morgan (English, 1837-90), “Tompkins Square Riot 1874”/Wikimedia Commons
 Donald Trump’s electoral win in November marked a turn in the political tide, one that looked like a turn against the elites. This victory of populist sentiment seems to be a continuation of Martin Gurri’s “[Revolt of the Public](https://www.amazon.com/dp/B07J2V3PG4/).” According to Gurri, the blogosphere and social media in the early 2010s challenged the institutional order by giving people ample opportunity to inform each other. The internet disrupted the power balance between the public and the elites, causing a “crisis of authority,” in Gurri’s words. Institutions weakened and the power of the public rose, leading to the anti-establishment wave around the world—from the Twitter revolutions of 2009-2011 to Brexit and Trump’s initial rise to political power in 2016.
 Institutions simply did not know how to deal with the disruptive power of the internet. As Peter Thiel [put it in 2015](https://www.businessinsider.com/peter-thiel-tech-innovation-is-outpacing-everything-else-for-a-simple-reason-2015-4), this was a “world in which bits were unregulated and atoms were regulated.”
 But 10 years later, do these conditions still exist? Are bits as unregulated as they were in the early 2010s? Hardly so. On the contrary, institutions often struggle to regulate atoms, but they have learned to regulate bits. A vivid example: U.K. authorities flounder with finding solutions to the country’s immigration issues but have started [arresting](https://www.standingforfreedom.com/2024/08/think-before-you-post-the-u-k-is-now-jailing-people-for-social-media-comments/) people for social media posts about it.
@@ -56,5 +57,5 @@ Fascinatingly, six years ago, Gurri already foresaw the possibility of digital i
 Launched 2 years ago
 Where Ideas Meet. Subscribe now to receive your free digital copy of Discourse's Abundance Agenda print edition.
 By subscribing, I agree to Substack's [Terms of Use](https://substack.com/tos), and acknowledge its [Information Collection Notice](https://substack.com/ccpa#personal-data-collected) and [Privacy Policy](https://substack.com/privacy).
-[![](https://substackcdn.com/image/fetch/w_104,h_104,c_fill,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1a11862d-940b-4dc4-89e9-39a258ba4546_473x631.jpeg)](https://substack.com/profile/179094302-andrey-mir)| A guest post by| [Andrey Mir](https://substack.com/@andreymir?utm_campaign=guest_post_bio&utm_medium=web)Author: The Viral Inquisitor (2024), Digital Future in the Rearview Mirror (2024), Postjournalism and the Death of Newspapers (2020), Human as Media (2014). Left journalism to do media.| [Subscribe to Andrey](https://andrey4mir.substack.com/subscribe?)  
+| A guest post by| [Andrey Mir](https://substack.com/@andreymir?utm_campaign=guest_post_bio&utm_medium=web)Author: The Viral Inquisitor (2024), Digital Future in the Rearview Mirror (2024), Postjournalism and the Death of Newspapers (2020), Human as Media (2014). Left journalism to do media.| [Subscribe to Andrey](https://andrey4mir.substack.com/subscribe?)  
 ---|---

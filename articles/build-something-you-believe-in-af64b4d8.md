@@ -2,15 +2,17 @@
 title: "Build Something You Believe In"
 type: article
 author: "The One Percent Rule"
-source_url: https://read.readwise.io/read/01jf07hdbmy5y4wpa8fvmafn5b
+source_url: https://onepercentrule.substack.com/p/build-something-you-believe-in
+readwise_url: https://read.readwise.io/read/01jf07hdbmy5y4wpa8fvmafn5b
 published_date: 2024-12-11
 saved_date: 2024-12-13T14:42:36.532000+00:00
-imported_date: 2025-11-12T16:42:40.055996+00:00
+read_date: 2024-12-18T22:07:44.364000+00:00
+imported_date: 2025-11-12T17:05:06.744107+00:00
 summary: "The soundtrack of Sid Meier's Civilization deeply connects players to the history and cultures of empire-building. Composers like Christopher Tin and Hans Zimmer create music that not only enhances gameplay but also invites reflection on progress and legacy. Ultimately, this music challenges us to consider the ethical implications of our decisions and the stories we build."
 ---
 
 ### The Music of Sid Meier's Civilization
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d3df665-8d62-4e0b-8f70-99a51cd3e830_686x386.jpeg)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6d3df665-8d62-4e0b-8f70-99a51cd3e830_686x386.jpeg)
+
 Every time I hear the delicate introduction of the [Sogno di Volare](https://www.youtube.com/watch?v=dG_eqJ91jKg) (the Dreams of Flight), I am in awe at the majestic brilliance of this moment. And then, the music really starts. I remember the first time I heard the soundtrack, that surge of violins, the low, grounding hum of the bass. It was like discovering an ancient artifact that told a story I’d always known but never heard. This isn’t just dreams, it is history, condensed into music and lyrics, a call to action, a gentle reminder of what we build and what we leave behind.
 There is something about the soundtrack of [Sid Meier](https://en.wikipedia.org/wiki/Sid_Meier)'s _Civilization_ that stirs something deep within me. Why do these compositions evoke both the triumphs and the perils of empire-building, as if they’ve always been there, just waiting to be rediscovered?
 The 1990s, were a decade of technological optimism, floppy disks, and the birth of the iconic _[Civilization series](https://en.wikipedia.org/wiki/Civilization_\(series\))_. Sid Meier, the mastermind behind it all, was no stranger to experimentation. With _Civilization,_ **he offered players not just a computer game but a blank slate to rewrite the narrative of human progress**. Meier’s genius wasn’t merely in the game’s mechanics, it was in creating an experience that felt complete. That’s where the music comes in, a score that is as integral to the series as is the complex decision-making systems like technology upgrades and negotiating alliances.

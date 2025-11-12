@@ -2,22 +2,22 @@
 title: "We Don’t Need This Much Permitting"
 type: article
 author: "Michael Catanzaro"
-source_url: https://read.readwise.io/read/01jf52pr1dg7tcjctk87es55cj
+source_url: https://www.thenewatlantis.com/publications/we-dont-need-this-much-permitting?utm_source=substack&utm_medium=email
+readwise_url: https://read.readwise.io/read/01jf52pr1dg7tcjctk87es55cj
 published_date: 2024-10-02
 saved_date: 2024-12-15T11:54:20.590000+00:00
-imported_date: 2025-11-12T16:42:40.052194+00:00
+read_date: 2024-12-18T21:14:48.103000+00:00
+imported_date: 2025-11-12T17:05:06.740282+00:00
 summary: "America's infrastructure permitting process is overly complicated and causes delays for construction projects. Reforming this system is necessary to simplify approvals while ensuring compliance with environmental laws. A new approach, called \"permit by rule,\" could streamline the process and support economic growth."
 ---
 
-![](https://www.thenewatlantis.com/wp-content/uploads/2024/10/Catanzaro-banner.jpg)
 America’s process for permitting infrastructure is a convoluted mess of federal, state, and local procedures, regulations, bureaucracies, lawsuits, judges, activists, and landowners. “Getting approval from all of them, getting every single box checked, is the biggest hang-up to getting projects up and running,” [says Cary Davis](https://youtu.be/2BiYHAPRotc?si=x3DL2YTLOOe0wc7f&t=79) of the American Association of Port Authorities in a video making the case for reform.
-![Why We Don’t Build](https://www.thenewatlantis.com/wp-content/uploads/2024/10/Builder-collection-1-big-banner-v2-1920x960.jpg)From the Collection:
+From the Collection:
   * [Mass. Exodus](https://www.thenewatlantis.com/publications/mass-exodus)
   * [Will Anyone Vote for Abundance?](https://www.thenewatlantis.com/publications/will-anyone-vote-for-abundance)
   * [If We Can Do It In Baltimore…](https://www.thenewatlantis.com/publications/if-we-can-do-it-in-baltimore)
   * We Don’t Need This Much Permitting 
   * [What Permitting Reform Can’t Fix](https://www.thenewatlantis.com/publications/what-permitting-reform-cant-fix)
-
 
 The flaws of the process spare no one: a couple [gets threatened](https://www.supremecourt.gov/opinions/22pdf/21-454_4g15.pdf) with fines for wanting to build a home on their property in Idaho, construction of badly needed housing projects [is blocked](https://www.nytimes.com/2022/08/12/technology/nimby-housing-silicon-valley-atherton.html) in California, a Canadian company [is stopped](https://www.bnnbloomberg.ca/business/company-news/2024/07/16/tc-energys-us15b-keystone-xl-claim-thrown-out-by-trade-tribunal/) from building an oil pipeline to Nebraska, utility companies [are stymied](https://www.forbes.com/sites/energyinnovation/2024/04/09/reconductoring-could-help-solve-americas-looming-grid-problems/) in improving electricity supply through upgrading transmission lines, and wind and solar farms [are killed](https://ohiocapitaljournal.com/2022/08/23/nine-ohio-counties-ban-wind-solar-projects-under-new-state-law/) in Ohio.
 Bipartisan dissatisfaction with permitting has produced some recent legislative reforms and proposals — the Fixing America’s Surface Transportation Act of 2015, the BUILDER Act, parts of which were included in the 2023 Fiscal Responsibility Act, and the Energy Permitting Reform Act introduced in July. These are encouraging signs. The problem is that none of them go far enough. What we need is to rethink the permitting procedure from scratch.
@@ -47,12 +47,11 @@ Because a permit-by-rule process offers quick initial permitting, it shifts agen
 ####  Humane dissent from technocracy 
 Exhausted by science and tech debates that go nowhere?
 [ We offer a richer science journalism ](https://www.thenewatlantis.com/subscribe)
-![](https://www.thenewatlantis.com/publications/who-is-the-new-atlantis-for/attachment/issue-page-gettyimages-544240978-594x594)
 Finally, to ensure the ease and efficiency of a permit-by-rule system, litigation must be kept to a minimum, and standing to sue should be limited only to those who can demonstrate that projects will cause them irreparable economic harm, such as landowners. Activists would no longer be granted standing to sue merely by dint of projects being aesthetically unpleasant.
 In an encouraging sign, the permit-by-rule concept appears to be gaining some traction. On July 25, 2024, Senators Cynthia Lummis (R–Wyo.), Ted Budd (R–N.C.), and Pete Ricketts (R–Nebr.) introduced the Full Responsibility and Expedited Enforcement Act, which, according to [a press release](https://www.budd.senate.gov/2024/07/29/budd-lummis-introduce-bill-to-adopt-permit-by-rule-to-federal-permitting/), “automatically approves permits if the application meets all required certifications and no objections are raised within 30 days.” It also “allows agencies to audit applications and enforce compliance with substantive standards, including denying or halting permits if standards are not met.”
 So maybe permit-by-rule is not only practically but also politically possible. To be sure, it will take time and effort to overcome the political and bureaucratic resistance to overhauling the current permitting mess. Hopefully, more debate will help elucidate the problems with the status quo, which concern all of us.
 We need new power plants and transmission lines to meet skyrocketing electricity demand from data centers and electric vehicles; more broadband deployment for underserved communities; new nuclear power plants and natural gas pipelines to support the technological revolution in artificial intelligence; new roads, bridges, tunnels, and highways to replace dangerously crumbling infrastructure; and new manufacturing plants to compete with China. Permitting reform may seem like an arcane policy matter, but our prosperity depends on it.
-[![](https://www.thenewatlantis.com/wp-content/uploads/2024/10/Issue-logo.jpg)](https://www.thenewatlantis.com/issues/no-78-fall-2024)
+
 Keep reading our [**Fall 2024**](https://www.thenewatlantis.com/issues/no-78-fall-2024) issue
 Why We Don’t Build • What Calls to Build Miss • What We Should Build • [**Subscribe**](https://www.thenewatlantis.com/subscribe)
 _[**Michael Catanzaro**](https://www.thenewatlantis.com/authors/michael-catanzaro) is president and chief policy officer at CGCN — a government affairs firm in Washington, D.C. — and a senior associate in the Energy Security and Climate Change Program at the Center for Strategic and International Studies._

@@ -2,14 +2,16 @@
 title: "The Road to Campus Serfdom"
 type: article
 author: "John O. McGinnis"
-source_url: https://read.readwise.io/read/01jtdwwvp25qsrqnaqc7nkwkav
+source_url: https://lawliberty.org/the-road-to-campus-serfdom/?mc_cid=db7a7d3030&mc_eid=6318a01b3b
+readwise_url: https://read.readwise.io/read/01jtdwwvp25qsrqnaqc7nkwkav
 published_date: 2025-04-24
 saved_date: 2025-05-04T14:58:39.425000+00:00
-imported_date: 2025-11-12T16:42:39.964527+00:00
+read_date: 2025-05-22T03:09:35.261000+00:00
+imported_date: 2025-11-12T17:05:06.641581+00:00
 summary: "Federal regulations have increasingly controlled universities due to past progressive efforts, leading to unintended consequences. This control allows the government to threaten funding based on individual departments' actions, which can stifle autonomy and open debates on campuses. The original push for strong civil rights laws has come back to challenge the very institutions that sought to benefit from them."
 ---
 
-![Grove City College campus entrance](https://lawliberty.org/app/uploads/2025/04/Grove-City-College-campus-entrance-2048x1026.jpg)The main entrance to the campus of Grove City College in... [more](https://lawliberty.org/the-road-to-campus-serfdom/?mc_cid=db7a7d3030&mc_eid=6318a01b3b#)
+The main entrance to the campus of Grove City College in... [more](https://lawliberty.org/the-road-to-campus-serfdom/?mc_cid=db7a7d3030&mc_eid=6318a01b3b#)
 It seems remarkable that seemingly antisemitic protests by undergraduates, such as those at my own university of Northwestern, could threaten the biomedical research funding of its medical school. But the structure of civil rights laws as applied to universities has long allowed the federal government to cut off funding to the entire university based on the wrongful actions of particular units or departments.
 Ironically, the left, now alarmed by the federal government’s intrusive reach, bears direct responsibility for crafting the very legal weapons wielded against the universities it dominates. Almost four decades ago, progressive legislators demanded sweeping amendments to civil rights law, expanding federal oversight over higher education. The sequence of events reveals a cautionary tale of political hubris: progressive confidence that state power would reliably serve their ends overlooked the reality that governmental authority, once unleashed, recognizes no ideological master. Today’s circumstances starkly illustrate how expansive federal control over civil society, originally celebrated by progressives, returns to haunt its architects. The left’s outrage ought to focus not on this particular administration but on its own reckless empowerment of the state.
 The story begins with Grove City College, a small Christian institution in northwestern Pennsylvania. Grove City sought independence from the federal government and its proliferating regulations to preserve a distinctive faith-based education. To that end, it refused all direct government funding. Some of its students, however, received federal Basic Educational Opportunity Grants (Pell Grants) to pay tuition. The Department of Education argued that because the college benefited indirectly from those grants, it must certify compliance with Title IX’s prohibition on sex discrimination. Grove City refused, insisting that accepting students who had federal aid did not subject the entire college to federal rules. The dispute reached the Supreme Court in 1983.

@@ -2,14 +2,16 @@
 title: "America Needs to Take Its Own Side in the Fight against the Houthis"
 type: article
 author: "Zineb Riboua"
-source_url: https://read.readwise.io/read/01jg5eqawr95ds0bczy1dmn1y2
+source_url: https://www.nationalreview.com/2024/11/america-needs-to-take-its-own-side-in-the-fight-against-the-houthis/
+readwise_url: https://read.readwise.io/read/01jg5eqawr95ds0bczy1dmn1y2
 published_date: 2024-11-23
 saved_date: 2024-12-28T01:40:04.631000+00:00
-imported_date: 2025-11-12T16:42:40.048444+00:00
+read_date: 2024-12-31T16:58:08.626000+00:00
+imported_date: 2025-11-12T17:05:06.736163+00:00
 summary: "The United States should take action against the Houthis, who have become a stronger military force with support from Iran and China. The group poses a significant threat to maritime security and global trade. Additionally, there are signs that the Houthis are expanding their influence into Somalia."
 ---
 
-![](https://i0.wp.com/www.nationalreview.com/wp-content/uploads/2024/11/Houthis.jpg?w=1054&ssl=1)Protesters, mainly Houthi supporters, shout slogans as they rally to show support to Palestinians and Lebanon's Hezbollah in Sanaa, Yemen, November 8, 2024.(Khaled Abdullah/Reuters) 
+Protesters, mainly Houthi supporters, shout slogans as they rally to show support to Palestinians and Lebanon's Hezbollah in Sanaa, Yemen, November 8, 2024.(Khaled Abdullah/Reuters) 
 The United States should capitalize on the opportunity created by Israel's efforts to weaken Iran’s proxies.
 More than a year after the October 7 attacks, the Houthi threat has not diminished. In fact, it is evident that the Houthis have transitioned from a Yemen-focused militant group to an organized military force with regional ambitions, strengthened by disruptive military support from Iran and financial backing indirectly facilitated by China. By purchasing [90 percent](https://www.nytimes.com/2024/10/04/business/iran-oil-sales-china.html) of Iran’s oil through illicit channels, China has effectively enabled Iran to fund the Houthis.
 The terror group has become a significant threat to maritime security and global trade. And there are indications that it’s expanding its influence into Somalia, where U.S. intelligence [reports suggest](https://www.cnn.com/2024/06/11/politics/us-intelligence-houthis-al-shabaab/index.html) the Houthis ...

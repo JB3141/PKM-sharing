@@ -2,14 +2,15 @@
 title: "\"Great cities need tall buildings to help them thrive\""
 type: article
 author: "Jason Barr"
-source_url: https://read.readwise.io/read/01jepavqfryhra11520qcx26rf
+source_url: https://www.dezeen.com/2024/05/13/skyscrapers-jason-barr-opinion/
+readwise_url: https://read.readwise.io/read/01jepavqfryhra11520qcx26rf
 published_date: 2024-05-13
 saved_date: 2024-12-09T18:28:15.992000+00:00
-imported_date: 2025-11-12T16:42:40.057238+00:00
+read_date: 2024-12-10T21:37:16.651000+00:00
+imported_date: 2025-11-12T17:05:06.745520+00:00
 summary: "Tall buildings, like skyscrapers, are essential for the success and growth of cities, as they maximize land use and support economic activity. Despite some criticism, urban areas benefit from high-rise construction by accommodating more people and businesses in a limited space. To enhance city life, it's important to balance skyscraper development with good urban planning and environmental policies."
 ---
 
-![New York skyline](https://static.dezeen.com/uploads/2023/09/new-york-skyline_dezeen_2364_hero-1704x959.jpg)
 # ["Great cities need tall buildings to help them thrive"](https://www.dezeen.com/2024/05/13/skyscrapers-jason-barr-opinion/)
 Some content could not be imported from the original document. [View content ↗ ](https://narrations.ad-auris.com/widget/dezeen/great-cities-need-tall-buildings-to-help-them-thrive)
 [Skyscrapers](https://www.dezeen.com/tag/skyscrapers/) get a bad rap but are crucial to the success of [cities](https://www.dezeen.com/tag/cities/), writes economics professor [Jason Barr](https://www.dezeen.com/author/jason-barr/).

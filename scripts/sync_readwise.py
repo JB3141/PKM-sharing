@@ -147,12 +147,26 @@ def html_to_markdown(html_content):
     """Convert HTML to clean markdown."""
     h = HTML2Text()
     h.ignore_links = False
-    h.ignore_images = False
+    h.ignore_images = True  # Strip images for clean text
     h.ignore_emphasis = False
     h.body_width = 0  # Don't wrap lines
     h.single_line_break = True
 
-    return h.handle(html_content).strip()
+    markdown = h.handle(html_content).strip()
+
+    # Remove redundant bold formatting from headings (# **text** → # text)
+    markdown = re.sub(r'^(#{1,6})\s+\*\*(.*?)\*\*\s*$', r'\1 \2', markdown, flags=re.MULTILINE)
+
+    # Remove any standalone image links that might have slipped through
+    markdown = re.sub(r'!\[.*?\]\(.*?\)', '', markdown)
+
+    # Remove empty link brackets from ignored images []()
+    markdown = re.sub(r'\[\]\([^\)]*\)', '', markdown)
+
+    # Clean up multiple blank lines that might result from removed images
+    markdown = re.sub(r'\n{3,}', '\n\n', markdown)
+
+    return markdown.strip()
 
 
 def fetch_articles(token, updated_after=None, logger=None):
@@ -212,9 +226,11 @@ def create_article_frontmatter(doc):
     # Extract metadata
     title = doc.get("title", "Untitled")
     author = doc.get("author")
-    source_url = doc.get("url", "")
+    source_url = doc.get("source_url", "")  # Original article URL
+    readwise_url = doc.get("url", "")  # Readwise Reader URL
     published_date = doc.get("published_date")
-    saved_date = doc.get("saved_at")
+    saved_date = doc.get("saved_at")  # When added to Reader
+    read_date = doc.get("last_moved_at")  # When moved to archive (marked read)
     tags = doc.get("tags", [])
     summary = doc.get("summary", "")
     notes = doc.get("notes", "")
@@ -230,11 +246,17 @@ def create_article_frontmatter(doc):
     if source_url:
         fm.append(f"source_url: {source_url}")
 
+    if readwise_url:
+        fm.append(f"readwise_url: {readwise_url}")
+
     if published_date:
         fm.append(f"published_date: {published_date}")
 
     if saved_date:
         fm.append(f"saved_date: {saved_date}")
+
+    if read_date:
+        fm.append(f"read_date: {read_date}")
 
     fm.append(f"imported_date: {datetime.now(timezone.utc).isoformat()}")
 
@@ -257,16 +279,17 @@ def create_article_frontmatter(doc):
 
 def sync_article(doc, url_map, logger):
     """Sync a single article."""
-    source_url = doc.get("url", "")
-    if not source_url:
+    # Use Readwise URL as deduplication key (stable and unique)
+    readwise_url = doc.get("url", "")
+    if not readwise_url:
         logger.log("Skipping document with no URL", "WARNING")
         return False
 
     title = doc.get("title", "Untitled")
 
-    # Check if already synced
-    if source_url in url_map:
-        existing_file = ARTICLES_DIR / url_map[source_url]
+    # Check if already synced (using Readwise URL as key)
+    if readwise_url in url_map:
+        existing_file = ARTICLES_DIR / url_map[readwise_url]
         if existing_file.exists():
             logger.log(f"Already synced: {title}", "INFO")
             return False
@@ -285,8 +308,8 @@ def sync_article(doc, url_map, logger):
         logger.log(f"Failed to convert HTML for '{title}': {e}", "ERROR")
         return False
 
-    # Generate filename
-    filename = generate_filename(title, source_url)
+    # Generate filename (using Readwise URL for hash stability)
+    filename = generate_filename(title, readwise_url)
     filepath = ARTICLES_DIR / filename
 
     # Create full content
@@ -296,7 +319,7 @@ def sync_article(doc, url_map, logger):
     # Write file
     try:
         filepath.write_text(full_content)
-        url_map[source_url] = filename
+        url_map[readwise_url] = filename
         logger.log(f"✓ Synced: {title}", "INFO")
         logger.new_articles += 1
         return True

@@ -2,14 +2,15 @@
 title: "Notes on Spite"
 type: article
 author: "Hollis Robbins (@Anecdotal)"
-source_url: https://read.readwise.io/read/01k1dz9cjx2w7afaabt338a3p4
+source_url: https://hollisrobbinsanecdotal.substack.com/p/notes-on-spite?utm_source=post-email-title&publication_id=1004053&post_id=169614695&utm_campaign=email-post-title&isFreemail=true&r=3o9&triedRedirect=true&utm_medium=email
+readwise_url: https://read.readwise.io/read/01k1dz9cjx2w7afaabt338a3p4
 published_date: 2025-07-29
 saved_date: 2025-07-30T15:30:19.869000+00:00
-imported_date: 2025-11-12T16:42:39.866717+00:00
+read_date: 2025-07-30T20:00:38.200000+00:00
+imported_date: 2025-11-12T17:05:06.530726+00:00
 summary: "Spite is a hidden but powerful force that drives people to create excellent work aimed at one specific target. It turns feelings of rejection into energy for achieving something technically superior and lasting. This secret motivation often shapes great art, even if the artist never reveals it."
 ---
 
-[![Anecdotal Value](https://substackcdn.com/image/fetch/$s_!49AE!,w_80,h_80,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2c66a3c2-d604-4f3b-8c7d-f432e6455027_1280x1280.png)](https://hollisrobbinsanecdotal.substack.com/)
 # [Anecdotal Value](https://hollisrobbinsanecdotal.substack.com/)
 ### (With apologies to Susan Sontag)
 Many things in the world have not been named openly; and many things, even if they are admitted, have never been described. One is the unsung sensibility – a sentiment and power source, a secret reservoir, unmistakable and timeless, a variant of umbrage but hardly identical with it – known as spite.
@@ -32,7 +33,7 @@ What follows is an attempt to establish spite as a coherent aesthetic category. 
 9\. The moral framework of spite is vindication as the highest virtue and dismissal as the gravest sin.
 10\. The aesthetic of spite privileges the understated over the obvious, the delayed over the immediate. Spite-driven achievement appears effortless while suggesting vast reserves of competence held in reserve. This is why spite often manifests in fields requiring technical mastery – classical music, architecture, epic poetry, sculpture, painting – where excellence cannot be faked and where there is a vast gap between amateur and professional.
 11\. The biographical record systematically obscures spite’s role because spite-driven creators rarely advertise their motivations. Exceptions to this rule include Artemisia Gentileschi’s “[Judith Beheading Holofernes](https://en.wikipedia.org/wiki/Judith_Slaying_Holofernes_%28Artemisia_Gentileschi,_Florence%29)” series or Michelangelo’s “The Last Judgment” featuring [Biagio’s](https://en.wikipedia.org/wiki/Biagio_da_Cesena) face on Minos, with donkey ears and a snake biting his genitals.
-[![](https://substackcdn.com/image/fetch/$s_!BP3n!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6fb38412-8b79-4d62-bdcd-ea4f3dbd6c57_985x684.webp)](https://substackcdn.com/image/fetch/$s_!BP3n!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6fb38412-8b79-4d62-bdcd-ea4f3dbd6c57_985x684.webp)
+
 [Artemisia Gentileschi, Self-Portrait as Saint Catherine of Alexandria, c. 1615-17 The National Gallery, London]
 12\. [Spite houses](https://en.wikipedia.org/wiki/Spite_house) are another exception to the privacy rule. They present a public riposte to the systems that denied them. Their genius lies in weaponizing the rules.
 13\. The Romantic movement’s celebration of individual genius may partly represent a collective spite response to Enlightenment rationalism’s dismissal of emotion and intuition. We read these works as philosophical statements, missing their origins in personal grievance. The secret history of modernism too may be written in spite.

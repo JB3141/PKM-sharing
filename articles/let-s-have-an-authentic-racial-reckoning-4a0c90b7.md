@@ -2,14 +2,16 @@
 title: "Let's have an authentic racial reckoning."
 type: article
 author: "Tangle"
-source_url: https://read.readwise.io/read/01k1zhnj09q2xv8dqhg8xapasz
+source_url: https://www.readtangle.com/lets-have-an-authentic-racial-reckoning/?utm_source=substack&utm_medium=email
+readwise_url: https://read.readwise.io/read/01k1zhnj09q2xv8dqhg8xapasz
 published_date: 2025-06-27
 saved_date: 2025-08-06T11:18:38.345000+00:00
-imported_date: 2025-11-12T16:42:39.841218+00:00
+read_date: 2025-08-13T07:07:15.372000+00:00
+imported_date: 2025-11-12T17:05:06.501122+00:00
 summary: "The author argues that focusing too much on race as a key part of identity can divide people and harm individuality. They believe that true racial justice means moving beyond race as a fixed idea and seeing everyone as unique individuals. The goal is to end racism by rejecting racial categories, not by embracing them."
 ---
 
-![Photo by Madison Oren | Edited by Russell Nystrom](https://www.readtangle.com/content/images/size/w2000/2025/06/Kmele--6-.png)Photo by Madison Oren | Edited by Russell Nystrom
+Photo by Madison Oren | Edited by Russell Nystrom
 _Dear readers,_
 _My name is Kmele Foster, and I’m thrilled to be Tangle’s incoming Editor-at-Large._
 _I joined Tangle for much the same reasons many of you became subscribers. I prize thoughtful, transparent, and reliably curious journalism that helps me reach my own conclusions. I’m not interested in reheated hot takes that flatter my biases, but I’m always eager to read the best arguments from across the political landscape — even the ones I’m inclined to disagree with — because that’s what being a well informed citizen demands. Tangle is obsessed with meeting exactly this need, and I’m eager to help advance the effort through my contributions to this newsletter, our weekly podcast, and beyond._
@@ -22,7 +24,7 @@ _I’ve followed the evolution of racial justice activism since the emergence of
 _In the midst of a global pandemic, American politics, media, and culture were swept up by a phenomenon whose legacy remains deeply misunderstood. Even after countless retrospectives,_[__many__](https://www.washingtonpost.com/nation/2025/05/24/george-floyd-murder-dei-police-reform/?ref=readtangle.com) [__of__](https://www.nytimes.com/2025/05/25/us/politics/george-floyd-trump.html?ref=readtangle.com) [__which__](https://www.npr.org/2025/05/22/nx-s1-5399709/american-justice-five-years-after-george-floyds-killing?ref=readtangle.com) _were published in the past two months by the most prominent outlets in the country, we have yet to fully appreciate what the movement achieved. Most analyses focus on what didn’t materialize: sweeping legislative victories or lasting institutional reforms. Others point to the unintended consequences of overstating the dangers posed by policing._
 _But as the black squares took over Instagram, and scores of corporate equity pledges were published online, I began to suspect that the most enduring legacy of the movement was bound to be philosophical. In the end, it reshaped the way we talk to and about one another, the way we think about justice, and the way we encourage our children to see the world. A reckoning implies a confrontation with the truth. But this was something else — a kind of race monomania. Less a moment of moral clarity than a refurbishing of the essentialism that crudely obscures our collective similarities and exaggerates our differences._
 _Race became the quintessential lens for political and moral analysis — not just a feature of identity, but a framework for interpreting nearly everything._
-### **“** Hey Black Child.**”**
+### “** Hey Black Child.**”
 Almost two years after the pandemic drove us from Brooklyn, and just a month before the birth of our second child, my family relocated back to the East Coast from California. There are a thousand small things to manage during a cross-country move like that, but one particularly large thing emerged on a February morning when I was shuttling our five-year-old daughter to her first day at a new school.
 On her best days, Lia is the most gregarious and talkative person in our household; that morning, she was all contemplation and single word replies. In a few minutes, she’d be dropped into an already formed Montessori class, just a week after saying emotional goodbyes to her former classmates and a teacher she absolutely adored. I did my best to try to keep her spirits up, but I was preoccupied with my own ruminations about Lia’s big day.
 I hoped she’d make new friends right away. That she’d forge an instant connection with her new teacher. And that the Chernobyl-scale meltdown that would absolutely unfold on the threshold of her new classroom _wouldn’t_ last more than ten or fifteen minutes. We were a bit of a mess. But as we drove into the parking garage and exited the car, the atmosphere felt noticeably lighter. The maelstrom of morning drop-offs had ended at least an hour earlier. Showing up just a little late was a good call. The elevator arrived almost immediately, and we stepped aboard, still holding one another’s hand.

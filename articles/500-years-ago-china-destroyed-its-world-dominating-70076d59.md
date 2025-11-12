@@ -2,16 +2,18 @@
 title: "500 years ago, China destroyed its world-dominating navy because its political elite was afraid of free trade"
 type: article
 author: "Jim Edwards"
-source_url: https://read.readwise.io/read/01jb9h3sv980an73mfh7d5edpt
+source_url: https://www.independent.co.uk/news/world/americas/500-years-ago-china-destroyed-its-worlddominating-navy-because-its-political-elite-was-afraid-of-free-trade-a7612276.html?utm_source=substack&utm_medium=email
+readwise_url: https://read.readwise.io/read/01jb9h3sv980an73mfh7d5edpt
 published_date: 2017-03-08
 saved_date: 2024-10-28T12:20:18.921000+00:00
-imported_date: 2025-11-12T16:42:40.065765+00:00
+read_date: 2024-11-07T23:23:29.686000+00:00
+imported_date: 2025-11-12T17:05:06.755260+00:00
 summary: "Five hundred years ago, China had the world's largest navy but chose to destroy it due to fears of trade and the rising power of merchants. This decision led to a long period of isolation and missed opportunities for global influence. Today, parallels are drawn between this historical moment and current trends in the West towards protectionism and trade barriers."
 ---
 
 ## 
 Sound familiar?
-![](https://static.independent.co.uk/s3fs-public/thumbnails/image/2017/03/05/12/framauro1420ship.png?quality=75&width=1250&crop=3%3A2%2Csmart&auto=webp)(Wikimedia Commons)
+(Wikimedia Commons)
 In the 1400s, China owned the greatest seagoing fleet in the world, up to 3,500 ships at its peak. (The U.S. Navy today has only 430). Some of them were five times the size of the ships being built in Europe at the time.
 But by 1525, all of China's "Treasure Fleet" ships had been destroyed -- burned in their docks or left to rot by the government. China had been poised to circumnavigate the globe decades before the Europeans did, but instead the Ming Dynasty retracted into itself and entered a 200-year-long slump.
 Few people in the West realise how economically and technologically advanced China was by the 1400s. The Treasure Fleet was vast -- some vessels were up to 120 metres long. (Christopher Columbus's Santa Maria was only 19 metres.) A Chinese ship might have several decks inside it, up to nine masts, twelve sails, and contain luxurious staterooms and balconies, with a crew of up to 1,500, according to one description. On one journey, 317 of these ships set sail at once.
@@ -21,7 +23,7 @@ Why?
 Historians have a variety of explanations. The Yongle Emperor was distracted by a land war against the Mongols, a conflict in which the navy was irrelevant, for instance. Others argue that the vast cost of the Treasure Fleet's expeditions far outweighed the actual treasure they came back with.
 But Angus Deaton, the Nobel Prize-winning Princeton economist, prefers a different theory. In his book "The Great Escape: Health, Wealth, and the Origins of Inequality," he argues that the Chinese burned their boats (almost literally) in an attempt to control foreign trade.
 The Treasure Fleet was abandoned at the urging of the political elite inside the Emperor's civil service who had become alarmed at the rise of a newly rich merchant class. "The emperors of China, worried about threats to their power from merchants, banned oceangoing voyages in 1430, so that Admiral Zheng He's explorations were an end, not a beginning," Deaton writes.
-![](https://static.independent.co.uk/s3fs-public/thumbnails/image/2017/03/05/12/framauro1420ship.png?quality=75&width=640&auto=webp)(Wikimedia Commons)
+(Wikimedia Commons)
 ​China retracted into itself and the industrial revolution sprouted first in Western Europe, three centuries later. China's influence on the world got smaller until the 1600s. And only in the last 10 years or so has China fully caught up with the West.
 Over coffee at the World Economic Forum in Davos this year, I asked Deaton if he thought the Treasure Fleet story was newly relevant, given the sudden desire in the US and the UK to withdraw from international free trade agreements in favour of protectionist policies. I also wanted to know whether he thought the fear of trade might also be a function of increasing inequality in the West. When society becomes extremely unequal, elites tend to gain enough power to use the government to secure artificial advantages that shield them from competition.
 In other words, are we looking at another Treasure Fleet moment right now, and failing to see the danger of elite-driven rentier mercantilism?

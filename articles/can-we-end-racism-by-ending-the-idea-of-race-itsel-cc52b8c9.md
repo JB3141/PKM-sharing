@@ -2,14 +2,16 @@
 title: "Can We End Racism by Ending the Idea of Race Itself?"
 type: article
 author: "Rachel Ferguson"
-source_url: https://read.readwise.io/read/01jwqf850tpzrq884nq2fmr95t
+source_url: https://reason.com/2025/05/25/how-to-end-racism/?utm_campaign=reason_brand&utm_content=&utm_medium=social&utm_source=twitter&utm_term=
+readwise_url: https://read.readwise.io/read/01jwqf850tpzrq884nq2fmr95t
 published_date: 2025-05-25
 saved_date: 2025-06-02T04:43:57.338000+00:00
-imported_date: 2025-11-12T16:42:39.907990+00:00
+read_date: 2025-06-03T17:18:40.617000+00:00
+imported_date: 2025-11-12T17:05:06.576212+00:00
 summary: "In her book, Sheena Michele Mason argues that race is a social construct that fuels racism, and to end racism, we must abandon the idea of race itself. She believes that focusing on cultural and ethnic differences rather than racial categories can help us better understand social issues and reduce division. Mason encourages readers to think differently and translate discussions about race into insights about culture and identity."
 ---
 
-![An illustration of several human skulls | Illustration: Joanna Andreasson](https://d2eehagpk5cl65.cloudfront.net/img/c800x450-w800-q80/uploads/2025/06/book2-800x450.jpg)An illustration of several human skulls
+An illustration of several human skulls
 _[The Raceless Antiracist: Why Ending Race Is the Future of Antiracism](https://www.amazon.com/exec/obidos/ASIN/163431252X/reasonmagazinea-20/), by Sheena Michele Mason, Pitchstone Publishing, 256 pages, $17.95_
 Is race real? In _The Raceless Antiracist_ , a follow-up to her 2022 book _Theory of Racelessness_ , Sheena Michele Mason argues not only that it isn't, but that trying to stop racism while keeping the concept of race is like fighting "a flood by pouring water on it."
 Mason, a literature professor at SUNY Oneonta, suggests that these futile approaches fall into two categories: "anti-racist resistance" and "color-blindness." While the first reifies race by making it the key to understanding most social phenomena, the second reifies it by treating it as a real thing that ought to be ignored, thus downplaying the reality of the rac _ism_ that relies on it.

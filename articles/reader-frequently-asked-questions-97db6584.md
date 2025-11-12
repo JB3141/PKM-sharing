@@ -2,10 +2,12 @@
 title: "Reader: Frequently Asked Questions"
 type: article
 author: "Daniel Doyon"
-source_url: https://read.readwise.io/read/01j7rhmra2c3mdps4ekgwfsqyg
+source_url: https://blog.readwise.io/p/f8c0f71c-fe5f-4025-af57-f9f65c53fed7/
+readwise_url: https://read.readwise.io/read/01j7rhmra2c3mdps4ekgwfsqyg
 published_date: 2023-08-10
 saved_date: 2024-09-14T15:15:34.460000+00:00
-imported_date: 2025-11-12T16:42:40.126560+00:00
+read_date: 2024-09-14T15:15:34.460000+00:00
+imported_date: 2025-11-12T17:05:06.822459+00:00
 summary: "The Reader app allows you to save and highlight articles from the web, syncing your highlights with Readwise. You can easily import articles from Instapaper or Pocket if they're connected to Readwise. The app is designed for a keyboard-driven experience, making it easy to read and annotate without using a mouse."
 ---
 
@@ -14,7 +16,6 @@ One of the coolest features of Reader is an AI reading assistant called _Ghostre
 Try it for yourself:
   * **On web** : Hit `Shift + G` to invoke Ghostreader at the document-level, select "Ask the document question", and input a specific question such as "How do I upload an OPML file?" or "Where do I find the Safari extension?" Nine times out of ten it should return what you're looking for!
   * **On mobile** : Tap the "..." icon in the lower right, tap the Ghostreader icon, and input a specific question such as "How do I save articles to Reader on iOS?"
-
 
 ## FAQ Update Log
 > ### July 10, 2025
@@ -62,7 +63,7 @@ Reader is a cross-platform reading application which includes a web app ([read.r
 The best way to get started using Reader is to navigate to [read.readwise.io](https://read.readwise.io) and read the _Getting Started with Reader_ article inserted into your Library by default. From there, we recommend you navigate to different sections of the app based on the type of content you read. For example, if you read PDFs, click on the PDF section and you'll see instructions in the right sidebar for how to upload those files.
 (On mobile, you can find these sections by tapping the **Search** icon in the bottom navigation bar.)
 Alternatively, you can also watch our community manager Erin's [short walkthrough video](https://readwise.io/reader101) to get up and running with Reader as quickly as possible:
-[![Reader Walkthrough 101](https://s3.amazonaws.com/readwiseio/2022/12/reader-101-thumbnail.gif)](https://readwise.io/reader101)
+
 ### How do I find the Reader web app in my browser?
 On web, go to [read.readwise.io](https://read.readwise.io). Note that Reader and Readwise use the same account and authentication.
 ### How do I log into Reader?
@@ -137,14 +138,12 @@ You can subscribe to RSS feeds inside Reader in multiple ways.
   * Third, you can upload an OPML file of RSS feeds to Reader by exporting the file from an existing feed reader, dragging the OPML file on top of the web app or opening the upload dialog (keyboard shortcut: `U`) and selecting the file. This is typically how you would quickly migrate from an existing feed reader such as Feedly, Inoreader, Reeder, Feedbin, etc.
   * Finally, you can subscribe in bulk to suggested feeds from the "Suggested" tab on the [Manage feeds section](https://read.readwise.io/feed/sources) of the web app. This tab contains all the RSS feeds detected on documents you've saved to Reader. If you're not a pre-existing RSS power user, we recommend subscribing to all feeds contained in the "High signal feeds" section and then pruning back sources you don't like over time.
 
-
 ### How do I upload files to Reader?
 You can upload a variety of different file types to Reader, including PDFs, EPUBs, and OPML files. To upload a file, drag it on top of the web app, or open the Upload dialog (keyboard shortcut: `U`) and select the file.
 On mobile, use the "share" action from within your device's Files app and find the option in the share sheet labeled "Upload [file] to Reader".
 ### How do I save Twitter threads to Reader?
 You can save Twitter threads to Reader and they'll compile into beautiful, blog-like documents. To save a Twitter thread, you can use the browser extension while viewing the page of any tweet in the thread. (Note that this will only save tweets posted by the OP in their original thread, not any replies from other users.)
 If you're on mobile, you can use the share sheet to share any tweet of the thread to Reader.
-![Share from Twitter](https://s3.amazonaws.com/readwiseio/2023/12/share-from-twitter_mobile.jpeg)
 ### How do I configure where individual tweets and Twitter threads go between Reader and Readwise?
 Users have many different preferences on where they want to save individual tweets and threads. By default, we make the assumption that individual tweets are like highlights and therefore go into Readwise, whereas Twitter threads are like articles and therefore go into Reader. If you want to change any of this, you can customize the Twitter behavior on the [Integrations page](https://read.readwise.io/integrations).
 ### How do I add Twitter lists to Reader?
@@ -198,9 +197,7 @@ When saving a document using the browser extension, click the speech bubble icon
 You can copy a highlight's text to your clipboard by selecting the highlight, tapping the "more menu" icon (`...`), and selecting `Copy text`. If you have autohighlighting disabled, you can also copy selected text to the clipboard this way. If you have autohighlighting enabled, you can hold down `Alt` (on Windows) or `Option` (on Mac) to temporarily disable autohighlighting and select text. Finally, you can quickly use the keyboard shortcut `Cmd/Ctrl + C` on web to copy the focused paragraph or focused to clipboard.
 ### How do I edit or adjust the starting and ending points of a highlight?
 To adjust the boundaries of an existing highlight, click (or tap) and drag the handle that appears at the beginning or end of the highlighted passage.
-![Adjusting a highlight on mobile.](https://docs.readwise.io/images/adjust-highlight_mobile.gif)
 You can also use this method to _merge_ disparate highlights into a single highlight.
-![Merge two highlights into one by dragging the handles.](https://docs.readwise.io/images/merge-highlights_web.gif)
 ### How do I quickly pull up all articles with a particular document tag?
 You can quickly pull up all documents with a particular document a couple different ways. First, you can always tap a document tag wherever it's shown in the user interface to navigate to a filtered view of that document tag. Second, you can go to the `Manage tags` page from the `Library` on web or, on mobile, you can tap the three horizontal lines in the top left of the **Library** tab and down to **Tags**. Finally, you can create a filtered view by tapping `Shift + F` on web and entering `tag:[tag-name]` (replace `[tag-name]` with the exact name of your tag).
 ### How do I find a list of my Readwise highlight tags inside Reader?
@@ -215,16 +212,13 @@ You can customize the text formatting on both web and mobile. Click the `Aa` ico
   * _Line spacing:_ Change this to adjust the amount of blank space between each line of text. Defaults to 1.4. (`Shift + :` to decrease, `Shift + "` to increase.)
   * _Line width:_ Adjusts the maximum width of the document content. Defaults to medium. (Web only. `Shift + ,` to decrease, `Shift + .` to increase.)
 
-
 ### Does Reader have dark mode?
 Reader has both light mode and dark mode, as well as an "auto" setting to detect the color mode of the operating system. You can change the mode at any time from the Appearance menu, or you can use the keyboard shortcut `Cmd/Ctrl + Option + T`.
 ### Can I change the app icon?
 If you're using Reader on iOS, you can customize the app icon. To change which icon the app uses, go to **Account settings** > **Change app icon** and select the icon that you prefer.
 ### How can I enable pagination for reading ebooks and other long-form documents?
 You can toggle this feature on or off from the Appearance panel by tapping into the `...` menu in the bottom right corner and selecting **Appearance**.
-![Paged scroll setting in Reader](https://s3.amazonaws.com/readwiseio/2024/04/paged-scroll_mobile.jpeg)
 To change the default behavior of this feature, you can tap into the `More style options` menu and toggle "Paged scrolling by default" on or off for each document type.
-![More style options menu](https://s3.amazonaws.com/readwiseio/2024/04/style-options_mobile.jpeg)
 By default, EPUBs will have this option turned on, but you can adjust to suit your own preferences and the settings will be saved for any document you open on the same device.
 ### Why is it called "paged scroll"? Why can't I swipe sideways to turn pages?
 During pagination's development, we tried repeatedly to find a way to implement the UX of horizontal pagination without compromising other core functionality. Although familiar, horizontal page-flipping disrupts the user experience for a number of features, like highlighting text across pages (an often-frustrating interaction in other reading apps) or the ability to open Reader's side panels with swipe gestures.
@@ -239,7 +233,6 @@ You organize all content in Reader (including RSS feeds) using a concept called 
 For a more detailed overview of getting the most out of your Feed section, see our [Reader 201 walkthrough video on Feeds](https://readwise.io/reader201). For a more detailed overview of getting the most out of Filtered Views, see our [Reader 202 walkthrough video on Filtered Views](https://readwise.io/reader202).
 ### How do I mark items as seen simply while scrolling my Feed?
 Right now, Reader doesn't have a way to automatically mark items as seen as you scroll your Feed list like other RSS apps you may have used in the past. That said, there is a special Feed UI on mobile that will display documents as cards that will be marked as seen as you scroll through them. You can access this option by tapping the icon that looks like a stack of cards with a star in front of it.
-![Feed UI button](https://s3.amazonaws.com/readwiseio/2023/12/tiktok-ui_mobile.jpeg)
 In addition, you can customize your swipes on mobile to include an action that marks all items above as seen so you can scroll and then, once done, mark all items you've scrolled past with a single action.
 ### I added an RSS feed which comes in with incomplete articles to Reader. How do I get the full content of incomplete RSS feeds?
 Some RSS feed creators include partial rather than full content in their RSS feed (e.g. just a summary or first paragraph rather than the whole article). If you notice this, you can "Report partial feed content" by pulling open the Command Palette (`Cmd/Ctrl + K`) and searching for this option. This will cause Reader to forcefully parse the URL of the RSS entry going forward rather than relying on the feed author to include the proper content.
@@ -333,10 +326,8 @@ You can create groups or folders of documents using Filtered Views. Filtered Vie
 Reader comes with a few default filtered views—like “Recently added” and “Quick reads”—but you can also make your own to better fit your personal needs or preferences.
 #### Filter by tag or feed source
 On your [Manage feeds](https://read.readwise.io/feed/sources) and [Manage tags](https://read.readwise.io/tags) pages, you can use the Views column to assign tags and feeds to specific views.
-![Add tags to views](https://s3.amazonaws.com/readwiseio/2023/12/add-tags-to-view_web.gif)
 #### Filter by author
 In the Info tab of any document, you can click the name of the author to bring up a filtered view of all the documents by that author in your library. You can then name and save the view for easier future access.
-![Save author as view](https://s3.amazonaws.com/readwiseio/2023/12/save-author-view_web.gif)
 #### Filter by query
 You can create filtered views within Reader that will automatically group various sources together based on the query. To do so, click into `Manage filtered views`, then click the `Add filtered view` button in the top right.
 Filtered view queries can use a variety of different properties (you can view a full list in our [Reader Filtering Guide](https://docs.readwise.io/reader/guides/filtering/syntax-guide)), including tags and source domains. For example, if you had a tag called "football" and a blog feed from footballnews.com, you could use the following query to group them together in a single saved view:
@@ -349,7 +340,6 @@ Enter your query, then tap `Show`. From there you can tap `Save view` and give i
 When saving a Filtered View, if you input an emoji as the first character of the saved name, this emoji will be used as a de facto icon in the left sidebar of the Reader app.
 ### Can I see how many items are in a filtered view?
 You can enable a "count badge" for any saved Filtered View. The badge will appear on top of the icon in the left sidebar. You can toggle on the count bar by clicking the down arrow next to the view's name in the top header.
-![Show view count badge](https://s3.amazonaws.com/readwiseio/2024/01/show-count-badge_web.png)
 ### How do I use filtered views?
 The best way to learn how to use Filtered Views is to watch our [Reader 202 walkthrough video on Filtered Views](https://readwise.io/reader202). You can reference all the different parameters that can be used with Filtered Views (including examples) from this [Filtered View guide](https://www.notion.so/readwise/Reader-Filtering-Guide-d4b249df2eaa492283099ec2a3551640).
 ### How can I see all my tags?
@@ -357,15 +347,11 @@ You can see all your tags from the [Manage tags section](https://read.readwise.i
 ### What does it mean to "split" a view?
 Splitting a view will add tabs within the view that automatically sort documents based on their status. Splitting by **Location** will use the Inbox/Later/Archive tabs from the main Library view (or Later/Shortlist/Archive, depending on your library configuration). Splitting by **Seen** will use the Unseen/Seen tabs from the main Feed view.
 On web, you can change the split of any filtered view by clicking into the caret dropdown beside the title of the view, or by pressing `\` on your keyboard.
-![Split a filtered view on web.](https://docs.readwise.io/images/split-view_web.png)
 On mobile, you can do this from the actions menu (`...`) of the view page.
-![Split a filtered view on mobile.](https://docs.readwise.io/images/split-view_mobile.png)
 ### How do I add a filtered view to my Home page?
 To add a filtered view to your Home page on web, click **Configure** in the top right and check the box to the left of the view you want to add. To change the order of the views, click and drag the dots to the right of a views name.
-![Add and reorganize views on the Home page on web.](https://docs.readwise.io/images/configure-home_web.gif)
 To remove a view, simply uncheck the box beside its name.
 On mobile, tap the configure icon in the top right, then tap the name of the view you'd like to add. Tap and drag the dots to the right of the view's name to move it up or down in the list.
-![Pin a new view to Home page on mobile.](https://docs.readwise.io/images/pin-books-to-home_mobile.gif)
 To remove a view, tap the red minus icon beside its name.
 ## Action Tags 💡
 ### What is an Action Tag?
@@ -413,19 +399,14 @@ Autoscroll makes the video transcript act like a teleprompter, automatically mov
 If autoscroll is off and you've navigated away from the current section of the transcript, you can quickly hop back to be in sync with the video by pressing `cmd/ctrl + enter`.
 ### Can I resize the YouTube video to see more of the transcript?
 Yes! To resize the video player, click and drag the small gray bar between the video and the transcript.
-![Resize Reader's video player.](https://s3.amazonaws.com/readwiseio/2025/02/resize-yt-video.gif)
 ### The transcript from YouTube isn't great. Can I improve it somehow?
 If the creator of the video didn't upload their own captions, then Reader uses the one that is auto-generated by YouTube. Although better than nothing, the auto-generated transcripts often have a lot of syntax and formatting issues, like missing punctuation and line breaks in the middle of paragraphs.
 To fix this, you can use Reader's _enhanced transcript_ option. On web, you can toggle the enhanced transcript by clicking the document icon in the top left corner.
-![Toggle enhanced transcript.](https://docs.readwise.io/images/enhanced-transcript_web.png)
 On mobile, tap into the ... menu in the lower right and select View enhanced transcript.
-![Toggle the enhanced transcript option for YouTube videos on mobile.](https://docs.readwise.io/images/enhanced-transcript_mobile.png)
 If you made any highlights on the original version of the transcript, they may not visible on the enhanced version. However, you will see a note letting you know that some of your highlights can't be overlaid onto the text, and all of your highlights will still be safe in your Notebook.
 ### How can I select a different language for a video's transcript?
 To select a different language than the default (usually English) for the transcript of a video, click the globe icon in the top left and select your desired language from the dropdown menu.
-![Select the language for the video transcript.](https://docs.readwise.io/images/yt-language-dropdown_web.png)
 On mobile, tap into the `...` menu in the lower right and select **Captions language**.
-![Select the language for the video transcript on mobile.](https://docs.readwise.io/images/yt-transcript-language_mobile.png)
 The language options in this menu are limited to the caption options available on the original YouTube video. If the creator of the video didn't upload any captions, you may only see a single `(auto-generated)` option in this list.
 Selecting a different language from the default will create a new document in your Library with the language appended to the title to differentiate it from the original video document.
 ### How do I add my YouTube subscriptions to Reader?
@@ -436,13 +417,10 @@ If you'd like to subscribe to all of your YouTube subscriptions at once, you can
 Text-to-speech enables you to listen to virtually any document using the highest quality AI voices the big tech companies have to offer. Note that text-to-speech only works on PDFs in **text view**. You can still start TTS playback while in original PDF view, but doing so will automatically switch the document to text view.
 ### How do I start text-to-speech (TTS) partway through a document?
 You can start the TTS from your current scrolled position by tapping the play button in the top right corner.
-![TTS play button.](https://docs.readwise.io/images/tts-play-button.jpeg)
 This will start the TTS at whichever paragraph is roughly centered on your screen when you start it.
 ### What's the difference between pausing and stopping the text-to-speech?
 You can pause the current playback using the pause button in the middle of the playback control bar. This will keep the playback control bar active and remember your place, so you can resume playback when you're ready.
-![TTS pause button.](https://imgproxy.readwise.io/?url=http%3A//docs.readwise.io/images/tts-pause.png&hash=d9a9d65203a80c503f6a6f767757639d)
 You can stop the TTS playback of the current document by tapping the square stop icon in the top right.
-![TTS stop button.](https://docs.readwise.io/images/tts-stop.png)
 This will cancel the TTS playback of the current document and hide the control bar. If you wish to resume the document after stopping TTS, you'll need to relocate where you ended and restart TTS playback using the play button.
 ### How do I highlight while listening to a document using text-to-speech? Can I triple tap my AirPods?
 Yes! To enable highlighting via triple tap, navigate to `Account settings` and then to `Headphone gestures`. By default, double tap is set to `Jump forward` and triple tap is set to `Jump backward`, but you can change either (or both) of these gestures to highlight instead.
@@ -465,11 +443,9 @@ To copy or download all of a document’s highlights on web, go into the Noteboo
   * _Download annotations:_ Downloads the document’s notes and highlights as a markdown file. (`Shift + Option + D`)
   * _Edit export file:_ Opens the export template for the markdown template. This is editable and uses the Jinja2 templating language. (If you’ve ever customized an export from Readwise to a note-taking app like Obsidian or LogSeq, this should be familiar!)
 
-
 On mobile, tap the `i` in the top right, then tap into the **Notebook** tab. At the bottom, tap the **Export** button.
   * _Copy to clipboard:_ Copies all of the notes and highlights as plain text for you to paste into any text editing app.
   * _Share highlights as .md:_ Generates a markdown file that you can save to your Files or share to another app.
-
 
 ### How do I generate a CSV of all my saved documents?
 You can download a CSV of all your documents by entering the Command Palette and searching for `Generate CSV export` or by going to your [Account profile page](https://read.readwise.io/profile) and selecting `Export Library as CSV` in the **Export account data** section.
@@ -481,14 +457,11 @@ You can download a ZIP file containing all of the files you’ve uploaded, as we
 To save a local copy of an article, you can download a clean copy of the document with all of your highlights and notes by pressing `Cmd/Ctrl + P` or by opening the `...` menu and selecting `Print with annotations`. You can use this option to save the document to your computer as a PDF for local storage.
 ### How can I send documents to my Kindle device?
 To send documents from Reader to Kindle, you first need to add your Kindle email to the [Integrations page](https://read.readwise.io/integrations) of your account.
-![](https://docs.readwise.io/images/send-to-kindle_config.png)
   1. Find and copy your Reader account's sending email on the [integrations settings page](https://read.readwise.io/integrations). (If you don't see this, you may need to click "setup instructions" above the Kindle device email field.)
-  2. ![Find your Reader sending email address.](https://docs.readwise.io/images/send-to-kindle_email.png)
-  3. Visit [Amazon's preferences page](https://www.amazon.com/hz/mycd/myx#/home/settings/pdoc#pdoc), and scroll to "Personal Document Settings."
+  2.   3. Visit [Amazon's preferences page](https://www.amazon.com/hz/mycd/myx#/home/settings/pdoc#pdoc), and scroll to "Personal Document Settings."
   4. Add the Reader email from step 1 to the "Approved Personal Document E-mail List."  
-![](https://docs.readwise.io/images/add-readwise-kindle.gif)
-  5. Copy one of your Kindle account's email addresses in "Send-to-Kindle E-Mail Settings" and paste it into the Reader settings.
 
+  5. Copy one of your Kindle account's email addresses in "Send-to-Kindle E-Mail Settings" and paste it into the Reader settings.
 
 To avoid needing to manually approve each document via a confirmation email, be sure to choose an address with a random ID at the end (e.g. `username_Hyxi4vi@kindle.com` instead of `username@kindle.com`).
 To send an automatically scheduled digest of new documents to your Kindle, click the toggle beside _Automatic Delivery_ , then select either **daily** or **weekly**. (All digests are sent at midnight Eastern Standard Time and weekly digests are sent on Fridays. If there are no new items, a digest will not be delivered.)
@@ -504,7 +477,6 @@ You can share a clean, distraction free version of any document you highlighted 
 ### What is a Bundle and how can I create my own to share with friends?
 Bundles are themed collections of documents with pretty landing pages that can easily be shared with others.
 To create a bundle, first save a filtered view in the web app, click the down chevron next to its name, and select `Enable public link`. You can optionally add a description and a cover image to spice up the public landing page. When a recipient hits the `Open in Reader` call-to-action, a filtered view will be created in their account and populated with the documents you curated.
-![How to enable public links for Bundles](https://readwise-community.ghost.io/content/images/2024/01/CleanShot-2024-01-27-at-16.50.32@2x.png)
 ### How do I share highlights?
 You can share a beautified image of any highlight by clicking the `...` icon while hovering the highlightin the Notebook panel, then selecting `Share highlight as image`.
 On mobile, you can do this by tapping the `i` icon in the top right, tapping into the Notebook tab, tapping the `...` beside a highlight, and selecting `Share as image`.
@@ -523,19 +495,15 @@ If you'd like to keep the Daily Digest as an option in the app but you don't wan
 ## Ghostreader 👻
 ### How do I enable auto-summarization or auto-tagging?
 To use the customized Ghostreader prompt, you'll need to first make sure that auto-summarization or auto-tagging prompt is enabled on your [Ghostreader preferences page](https://read.readwise.io/preferences/ghostreader).
-![](https://docs.readwise.io/images/ghostreader-toggle-auto.png)
 ### Why are items in my Feed not auto-summarized?
 By default, Ghostreader will only automatically summarize documents that you manually save to your account using the browser extension, mobile app share sheet, and so on. Documents in your Feed will not be summarized unless you invoke Ghostreader manually.
 You can, however, enable auto-summarization on Feed documents by [adding your own OpenAI API key](https://read.readwise.io/integrations). Once you add your key, your Feed documents will start being automatically summarized and will use your API credits.
-![](https://docs.readwise.io/images/openai-key.png)
 ### How can I customize my Ghostreader prompts?
 You can customize any Ghostreader prompt from the [Ghostreader preferences page](https://read.readwise.io/preferences/ghostreader) by clicking the _Edit prompt_ text that appears on hover.
-![](https://docs.readwise.io/images/edit-prompt.png)
 Note that any of your custom prompts can be used on mobile, but you'll need to do the actual customization via the web version of Reader.
 Still not sure where to start? Check out our [in-depth customization guide](https://docs.readwise.io/reader/guides/ghostreader/custom-prompts) or get inspiration from our [curated Prompt Library](https://docs.readwise.io/reader/guides/ghostreader/prompt-library)!
 ### How can I use a different GPT model?
 The default AI model (included with your Readwise subscription) is GPT-4.1 Mini. However, if you've entered your own OpenAI API key, you can change the AI model on any [custom Ghostreader prompts](https://read.readwise.io/preferences/ghostreader) to GPT-4.1, o3, or o4-mini. You can find the AI model dropdown in the bottom left corner:
-![](https://docs.readwise.io/images/ghostreader-change-model.gif)
 ### Do I need an OpenAI API key to enable auto-summarization of documents?
 No. Auto-summarization of documents saved to your library is included as part of your Readwise subscription. However, if you would like to enable auto-summarization of feed documents or use a better AI model than GPT-4.1 Mini, you will need to add your own key.
 ### What happens if I add my own OpenAI API key?
@@ -547,11 +515,9 @@ If your API key isn't funded, you can switch your Ghostreader model to GPT-4.1 M
 Once you've added funds to your OpenAI account, you can turn the automatic prompts back on from the [Ghostreader preferences page](https://read.readwise.io/preferences/ghostreader)
 ### How can I turn off the automatic summarizing or automatic tagging Ghostreader prompts?
 You can turn off any or all of the Ghostreader prompts from the [preferences page](https://read.readwise.io/preferences/ghostreader) by clicking the toggle next to each one. Turning off the summary prompt will stop it from automatically summarizing your documents or appearing in the command palette menu.
-![](https://docs.readwise.io/images/ghostreader-toggle-auto.png)
 ### Can I apply the auto-summary or auto-tag prompts to existing documents in my account?
 The automatic prompts don't work retroactively, so only documents that you add after turning the prompt on will be automatically summarized or tagged.
 However, you can manually run the summary prompt on a document by using the Ghostreader icon in the **Info** panel on web or the **Summarize** button on mobile.
-![](https://docs.readwise.io/images/summarize-icon-web.png) ![](https://docs.readwise.io/images/summarize-button-mobile.jpeg)
 ### Can OpenAI see all of my Reader documents? Is my data being used to train their AI models?
 No. The OpenAI API only receives your documents when you invoke a Ghostreader action on them, and even then it only sends whatever part of the document is specified in the prompt. For example, if you invoke the "Define word" prompt on a highlighted word, that single word is the only part of the document that OpenAI would see.
 Additionally, the OpenAI API allows users to opt out of their content being used for training data, which we have done. Nothing that OpenAI receives from Reader is allowed to be saved to their servers or used to train their AI models.
@@ -566,12 +532,10 @@ To install Reader on your device, navigate to the Google Play Store and search f
 If Reader detects that you're using an e-ink device, it will automatically turn on **E-ink Mode**. This mode includes a handful of settings to optimize Reader's performance and appearance for e-ink.
 Depending on your device, the default settings may be different. For example, the Daylight Computer has a very high refresh rate and therefore doesn't automatically turn off the motion reduction settings.
 To turn E-ink Mode on manually, go to **Account Settings** > **E-ink Mode**. From there, you can use the main toggle at the top to turn on or off all of the settings at once. If you'd like to only turn on some of the settings, keep the E-ink Mode toggle _off_ and toggle the other settings as desired.
-![](https://docs.readwise.io/images/eink-mode_boox_annotated.png)
   1. **Reduce motion** — Turns off a number of animations throughout the app to improve performance and reduce e-ink ghosting.
   2. **Reduce page animations** — Turns off animations when swiping between pages in paged scroll mode.
   3. **High contrast** — Increases the contrast of UI elements to make them more distinct on low-res or grayscale displays.
   4. **Use volume buttons to turn pages** — Allows you to use your device's built-in volume buttons to navigate forward and backward while reading.
-
 
 ### How should I set up Reader to optimize for long-form reading?
 It's one thing to scroll through emails or articles that you've saved, using Reader's various organization and triage tools to sort them, tag them, and archive them. It's quite another to get properly immersed in a book—especially on an e-ink device—when you might prefer that those other tools take a backseat to the reading experience.
@@ -581,7 +545,6 @@ To better implement a focused reading environment, Reader has some options that 
   * **Justify text:** For a properly straight edge of your book's text, you can turn on the _Justify text_ toggle in _More style settings_.
   * **Pin "Books" view to Home:** For easy and immediate access to your books, you can pin the default "Books" view to the top of your Home page.
   * **Set the default view to "Continue reading":** If you'd rather skip the Home screen entirely, you can set your default view to "Continue reading". This will make it so that, when you open the Reader app, it will immediately load into the document you were last reading.
-
 
 ## Miscellaneous ❔
 ### How do I request a feature, make a suggestion, or report a bug regarding Reader?

@@ -2,14 +2,16 @@
 title: "How Climate Became Religion"
 type: article
 author: "Quico Toro"
-source_url: https://read.readwise.io/read/01j9rpyttmd7jjvf9tb3n1jf9h
+source_url: https://www.onepercentbrighter.com/p/how-climate-became-religion?utm_source=post-email-title&publication_id=1071685&post_id=149991889&utm_campaign=email-post-title&isFreemail=true&r=22la0k&triedRedirect=true&utm_medium=email
+readwise_url: https://read.readwise.io/read/01j9rpyttmd7jjvf9tb3n1jf9h
 published_date: 2024-10-08
 saved_date: 2024-10-09T13:19:40.371000+00:00
-imported_date: 2025-11-12T16:42:40.073749+00:00
+read_date: 2024-10-09T23:16:20.427000+00:00
+imported_date: 2025-11-12T17:05:06.764358+00:00
 summary: "The author argues that the climate movement simplified its message to focus solely on carbon dioxide, neglecting the complex role of aerosols. This oversimplification has led to confusion and a moral framework that views climate chaos as punishment for human sins against nature. The author calls for a more nuanced conversation about climate change that reflects the full scientific reality."
 ---
 
-[![](https://substackcdn.com/image/fetch/w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffaa5b334-f7c9-4ddd-ba88-410b561f5d24_1125x750.jpeg)](https://substackcdn.com/image/fetch/f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffaa5b334-f7c9-4ddd-ba88-410b561f5d24_1125x750.jpeg)Ambiguity won’t fit on a protest placard
+Ambiguity won’t fit on a protest placard
 There was another way we might have talked about climate change.
 A more honest, more scientifically nuanced way that would’ve made our public conversations much better grounded in reality.
 We could have rallied around a message like this:

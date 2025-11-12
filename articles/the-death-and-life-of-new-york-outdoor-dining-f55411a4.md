@@ -2,14 +2,15 @@
 title: "The Death and Life of New York Outdoor Dining"
 type: article
 author: "Jacob Sullum"
-source_url: https://read.readwise.io/read/01jf2q4gr030q8fbzd5g1cvfyp
+source_url: https://reason.com/2024/12/14/the-death-and-life-of-new-york-outdoor-dining/?utm_source=twitter&utm_medium=social&utm_campaign=reason_brand&utm_content=autoshare&utm_term=post
+readwise_url: https://read.readwise.io/read/01jf2q4gr030q8fbzd5g1cvfyp
 published_date: 2024-12-14
 saved_date: 2024-12-14T13:53:40.096000+00:00
-imported_date: 2025-11-12T16:42:40.054189+00:00
+read_date: 2024-12-18T22:06:54.073000+00:00
+imported_date: 2025-11-12T17:05:06.742198+00:00
 summary: "New York City's outdoor dining experiment, which thrived during the pandemic, has ended due to new regulations and fees. The new program, Dining Out NYC, imposes strict rules and costs that may hurt small restaurants and reduce outdoor dining options. This shift highlights the tension between city regulations and innovative solutions for businesses."
 ---
 
-![Outdoor dining shed in New York City | Richard B. Levine/Newscom](https://d2eehagpk5cl65.cloudfront.net/img/c800x450-w800-q80/uploads/2024/12/lrphotos145658-800x450.jpg)
 On November 30, one of the COVID-19 pandemic's few positive influences on New York City came to an end. Earlier this year, the City Council voted to end the city's four-year experiment in laissez faire outdoor dining, replacing it with a labyrinth of regulations and fees. Over the past month, thousands of sidewalk dining setups—symbols of entrepreneurial creativity that enlivened city streets—have come down.
 Like most great things about the city, the recent outdoor dining renaissance was unplanned. When the pandemic confined New Yorkers indoors, restaurateurs [survived](https://www.nytimes.com/2020/06/16/business/coronavirus-restaurants-outdoor-seating.html) by taking business outdoors. Under an [emergency program](https://portal.311.nyc.gov/article/?kanumber=KA-03320), the city allowed eateries to build makeshift structures on sidewalks and in parking spaces, creating lifelines for businesses and socially distanced spaces for diners.
 In some cases, outdoor dining consisted of picnic tables under an awning—a typical scene in cities like Paris or Madrid, though novel in New York. More often, on-street parking spaces became an extension of the restaurant. Plywood sheds turned into elaborate structures, replete with air conditioners, heaters, and other amenities to provide year-round comfort. Diners enjoyed meals in everything from [beaux arts birdcages](https://static01.nyt.com/images/2024/11/22/multimedia/00-ny-outdoor-dining-oscar-zhcg/00-ny-outdoor-dining-oscar-zhcg-superJumbo.jpg) to [trolley cars](https://static01.nyt.com/images/2024/11/13/multimedia/00-outdoor-dining-interactive-azya-kblj/00-outdoor-dining-interactive-azya-kblj-superJumbo.jpg).

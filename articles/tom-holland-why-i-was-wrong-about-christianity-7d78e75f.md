@@ -2,14 +2,16 @@
 title: "Tom Holland: Why I was wrong about Christianity"
 type: article
 author: "Tom Holland"
-source_url: https://read.readwise.io/read/01jghdxtsd5y0hdzfjxy13e6q9
+source_url: https://www.newstatesman.com/politics/religion/2016/09/tom-holland-why-i-was-wrong-about-christianity
+readwise_url: https://read.readwise.io/read/01jghdxtsd5y0hdzfjxy13e6q9
 published_date: 2016-09-14
 saved_date: 2025-01-01T17:17:02.125000+00:00
-imported_date: 2025-11-12T16:42:40.044842+00:00
+read_date: 2025-01-17T20:00:04.679000+00:00
+imported_date: 2025-11-12T17:05:06.732362+00:00
 summary: "Tom Holland reflects on his childhood fascination with dinosaurs and ancient empires, which initially led him to question Christianity. Over time, he realized that the ethical values he held, such as the inherent worth of every human life, were deeply influenced by Christian teachings. Ultimately, he acknowledges that his morals are rooted in Christianity, even as belief in God fades in modern society."
 ---
 
-![](https://dl6pgk4f88hky.cloudfront.net/2021/06/gettyimages-462258688-scaled.jpg)(Photo By Getty) 
+(Photo By Getty) 
 When I was a boy, my upbringing as a Christian was forever being weathered by the gale force of my enthusiasms. First, there were dinosaurs. I vividly remember my shock when, at Sunday school one day, I opened a children’s Bible and found an illustration on its first page of Adam and Eve with a brachiosaur. Six years old I may have been, but of one thing – to my regret – I was rock-solid certain: no human being had ever seen a sauropod. That the teacher seemed not to care about this error only compounded my sense of outrage and bewilderment. A faint shadow of doubt, for the first time, had been brought to darken my Christian faith.
 With time, it darkened further still. My obsession with dinosaurs – glamorous, ferocious, extinct – evolved seamlessly into an obsession with ancient empires. When I read the Bible, the focus of my fascination was less the children of Israel or Jesus and his disciples than their adversaries: the Egyptians, the Assyrians, the Romans. In a similar manner, although I vaguely continued to believe in God, I found Him infinitely less charismatic than my favourite Olympians: Apollo, Athena, Dionysus. Rather than lay down laws and condemn other deities as demons, they preferred to enjoy themselves. And if they were vain, selfish and cruel, that only served to endow them with the allure of rock stars.
 By the time I came to read Edward Gibbon and the other great writers of the Enlightenment, I was more than ready to accept their interpretation of history: that the triumph of Christianity had ushered in an “age of superstition and credulity”, and that modernity was founded on the dusting down of long-forgotten classical values. My childhood instinct to think of the biblical God as the po-faced enemy of liberty and fun was rationalised. The defeat of paganism had ushered in the reign of Nobodaddy, and of all the crusaders, inquisitors and black-hatted puritans who had served as his acolytes. Colour and excitement had been drained from the world. “Thou hast conquered, O pale Galilean,” Swinburne wrote, echoing the apocryphal lament of Julian the Apostate, the last pagan emperor of Rome. “The world has grown grey from thy breath.” Instinctively, I agreed.
