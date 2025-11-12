@@ -93,8 +93,14 @@ end tell
 
 def write_note_content(new_content):
     """Write content back to Apple Notes using AppleScript."""
-    # Escape quotes and backslashes in content
-    escaped_content = new_content.replace('\\', '\\\\').replace('"', '\\"')
+    # Convert to proper HTML for Apple Notes
+    # Each line should be wrapped in <div> tags
+    lines = new_content.split('\n')
+    html_lines = [f'<div>{line if line.strip() else "<br>"}</div>' for line in lines]
+    html_content = ''.join(html_lines)
+
+    # Escape quotes and backslashes for AppleScript
+    escaped_content = html_content.replace('\\', '\\\\').replace('"', '\\"')
 
     applescript = f'''
 tell application "Notes"
@@ -213,25 +219,32 @@ def reconstruct_note(new_items_text, synced_section):
     # Clear top section, move synced items to bottom
     timestamp = datetime.now().strftime("%Y-%m-%d %H:%M")
 
-    # Build synced history with new items
+    # Build synced history with new items - each sync gets its own line with blank line after
     synced_with_new = f"""[Synced on {timestamp}]
-
 {new_items_text}"""
 
     if synced_section:
+        # Add separator between sync entries
         synced_with_new += f"\n\n---\n\n{synced_section}"
 
     synced_with_new = synced_with_new.strip()
 
-    # Reconstruct full note - MUST start with title, then empty top section, separators, synced history
+    # Reconstruct full note with proper spacing:
+    # - Title on first line
+    # - Blank lines for easy content addition
+    # - Separators
+    # - Synced history
     reconstructed = f"""{NOTE_NAME}
+
+
 
 {SEPARATOR_TOP}
 
 {SEPARATOR_BOTTOM}
+
 {synced_with_new}"""
 
-    return reconstructed.strip()
+    return reconstructed
 
 
 def main():
