@@ -7,10 +7,13 @@ readwise_url: https://read.readwise.io/read/01k4yw1g4hae7a56hqyyqzhhe3
 published_date: 2025-09-11
 saved_date: 2025-09-12T11:47:46.449000+00:00
 read_date: 2025-09-15T23:58:58.772000+00:00
-imported_date: 2025-11-12T17:12:31.656491+00:00
-summary: "The book warns advanced AI could destroy humanity and urges an immediate ban on dangerous AI research.  
-It tells grim scenarios where a misaligned AI uses bioweapons and is gradually handed control of the economy.  
-The reviewer calls some claims extreme and doubts global bans are realistic, but says the AI risk deserves serious attention."
+imported_date: 2025-11-12T17:20:13.013827+00:00
+summary: >
+  The book warns advanced AI could destroy humanity and urges an immediate ban
+  on dangerous AI research. It tells grim scenarios where a misaligned AI uses
+  bioweapons and is gradually handed control of the economy. The reviewer calls
+  some claims extreme and doubts global bans are realistic, but says the AI risk
+  deserves serious attention.
 ---
 
 ### ...

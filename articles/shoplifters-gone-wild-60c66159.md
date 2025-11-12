@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jan0y3b3ybt1bj4pnxj98we2
 published_date: 2024-10-16
 saved_date: 2024-10-20T13:12:46.178000+00:00
 read_date: 2024-11-06T22:13:00.331000+00:00
-imported_date: 2025-11-12T17:12:32.290407+00:00
-summary: "Shoplifting is rising significantly, costing retailers billions and leading to extreme security measures. Many people view shoplifting as a low-risk crime, often influenced by social attitudes and economic pressures. Efforts to address the issue include education and counseling for occasional thieves, but organized retail crime remains a major challenge."
+imported_date: 2025-11-12T17:20:14.014747+00:00
+summary: >
+  Shoplifting is rising significantly, costing retailers billions and leading to
+  extreme security measures. Many people view shoplifting as a low-risk crime,
+  often influenced by social attitudes and economic pressures. Efforts to
+  address the issue include education and counseling for occasional thieves, but
+  organized retail crime remains a major challenge.
 ---
 
 “They pop the locks; they melt the glass; they take the keys out of employees’

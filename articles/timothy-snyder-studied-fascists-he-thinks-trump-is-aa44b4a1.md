@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jva3x8cm0j6mja1bjn68hkpy
 published_date: 2025-05-14
 saved_date: 2025-05-15T13:59:56.564000+00:00
 read_date: 2025-05-22T03:02:35.050000+00:00
-imported_date: 2025-11-12T17:12:31.975038+00:00
-summary: "Historian Timothy Snyder believes Donald Trump fits the definition of a fascist and warns that recognizing this threat is essential to opposing it. His book, *On Tyranny*, has become influential among those concerned about the rise of authoritarianism in America. Despite some criticisms of his approach, Snyder continues to advocate for coalitions to combat fascism and emphasizes the need for honesty about past mistakes regarding Trump."
+imported_date: 2025-11-12T17:20:13.466332+00:00
+summary: >
+  Historian Timothy Snyder believes Donald Trump fits the definition of a
+  fascist and warns that recognizing this threat is essential to opposing it.
+  His book, *On Tyranny*, has become influential among those concerned about the
+  rise of authoritarianism in America. Despite some criticisms of his approach,
+  Snyder continues to advocate for coalitions to combat fascism and emphasizes
+  the need for honesty about past mistakes regarding Trump.
 ---
 
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)

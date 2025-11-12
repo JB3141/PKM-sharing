@@ -6,8 +6,13 @@ source_url: https://www.understandingai.org/p/we-could-be-months-away-from-drive
 readwise_url: https://read.readwise.io/read/01j7rhsnkhsbmt0a6a9jdvdctt
 saved_date: 2024-09-14T15:18:04.657000+00:00
 read_date: 2024-09-14T23:29:35.846000+00:00
-imported_date: 2025-11-12T17:12:32.393693+00:00
-summary: "Driverless semi trucks could soon be driving on Texas freeways, with companies like Aurora preparing for their first trips. These trucks aim to improve safety by reducing accidents caused by human error, but there are still concerns about their reliability. Several startups are working on this technology, hoping to make driverless trucking a profitable and safe reality."
+imported_date: 2025-11-12T17:20:14.190909+00:00
+summary: >
+  Driverless semi trucks could soon be driving on Texas freeways, with companies
+  like Aurora preparing for their first trips. These trucks aim to improve
+  safety by reducing accidents caused by human error, but there are still
+  concerns about their reliability. Several startups are working on this
+  technology, hoping to make driverless trucking a profitable and safe reality.
 ---
 
 # We could be months away from driverless semi trucks on Texas freeways

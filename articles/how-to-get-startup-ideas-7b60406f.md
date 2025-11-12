@@ -7,8 +7,12 @@ readwise_url: https://read.readwise.io/read/01j81a4vcfwe5m7ft2kjd8xdjq
 published_date: 2012-11-14
 saved_date: 2024-09-18T00:57:32.303000+00:00
 read_date: 2024-09-25T11:27:50.691000+00:00
-imported_date: 2025-11-12T17:12:32.372419+00:00
-summary: "To find good startup ideas, focus on problems you personally want to solve and can build solutions for. Most successful startups emerge from organic ideas that come from the founders' experiences. Instead of trying to think of ideas, pay attention to what seems missing in your daily life."
+imported_date: 2025-11-12T17:20:14.159128+00:00
+summary: >
+  To find good startup ideas, focus on problems you personally want to solve and
+  can build solutions for. Most successful startups emerge from organic ideas
+  that come from the founders' experiences. Instead of trying to think of ideas,
+  pay attention to what seems missing in your daily life.
 ---
 
 November 2012

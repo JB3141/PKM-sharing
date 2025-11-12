@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01j7rhmra2c3mdps4ekgwfsqyg
 published_date: 2023-08-10
 saved_date: 2024-09-14T15:15:34.460000+00:00
 read_date: 2024-09-14T15:15:34.460000+00:00
-imported_date: 2025-11-12T17:12:32.423999+00:00
-summary: "The Reader app allows you to save and highlight articles from the web, syncing your highlights with Readwise. You can easily import articles from Instapaper or Pocket if they're connected to Readwise. The app is designed for a keyboard-driven experience, making it easy to read and annotate without using a mouse."
+imported_date: 2025-11-12T17:20:14.236476+00:00
+summary: >
+  The Reader app allows you to save and highlight articles from the web, syncing
+  your highlights with Readwise. You can easily import articles from Instapaper
+  or Pocket if they're connected to Readwise. The app is designed for a
+  keyboard-driven experience, making it easy to read and annotate without using
+  a mouse.
 ---
 
 ## Pro Tip: Use Ghostreader on this doc 👻

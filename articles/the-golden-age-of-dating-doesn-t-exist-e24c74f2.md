@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jf2v4r3bgx3ygqs194egqkjy
 published_date: 2024-04-11
 saved_date: 2024-12-14T15:03:41.931000+00:00
 read_date: 2024-12-18T21:13:20.293000+00:00
-imported_date: 2025-11-12T17:12:32.254668+00:00
-summary: "Dating has always been challenging in America, with historical restrictions on how women could pursue relationships. Although dating apps provide more options today, they can also lead to exhaustion and confusion in finding a partner. Despite changes over time, the struggle for love remains a timeless human experience."
+imported_date: 2025-11-12T17:20:13.956356+00:00
+summary: >
+  Dating has always been challenging in America, with historical restrictions on
+  how women could pursue relationships. Although dating apps provide more
+  options today, they can also lead to exhaustion and confusion in finding a
+  partner. Despite changes over time, the struggle for love remains a timeless
+  human experience.
 ---
 
 Romance in America has never been easy.

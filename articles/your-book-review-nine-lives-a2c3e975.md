@@ -6,8 +6,14 @@ source_url: https://www.astralcodexten.com/p/your-book-review-nine-lives?utm_sou
 readwise_url: https://read.readwise.io/read/01j7rpj7gb4p61p7kptjjxtefx
 saved_date: 2024-09-14T16:41:23.723000+00:00
 read_date: 2024-09-15T00:03:22.199000+00:00
-imported_date: 2025-11-12T17:12:32.386334+00:00
-summary: "The book \"Nine Lives\" by Scott Alexander explores the motivations and inner workings of jihadist groups through the experiences of Aimen Dean, a former al-Qaeda member. Dean highlights that jihadists believe deeply in their religious prophecies and often join the cause out of a desire to defend their communities. Despite his involvement, Dean opposed attacks on civilians and worked as a spy, providing intelligence to prevent terrorist plots."
+imported_date: 2025-11-12T17:20:14.180225+00:00
+summary: >
+  The book "Nine Lives" by Scott Alexander explores the motivations and inner
+  workings of jihadist groups through the experiences of Aimen Dean, a former
+  al-Qaeda member. Dean highlights that jihadists believe deeply in their
+  religious prophecies and often join the cause out of a desire to defend their
+  communities. Despite his involvement, Dean opposed attacks on civilians and
+  worked as a spy, providing intelligence to prevent terrorist plots.
 ---
 
 # Your Book Review: Nine Lives

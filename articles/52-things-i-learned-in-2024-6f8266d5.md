@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jenyzedgk86abqbqkvf0fwx5
 published_date: 2024-12-01
 saved_date: 2024-12-09T15:00:34.864000+00:00
 read_date: 2024-12-09T21:01:58.762000+00:00
-imported_date: 2025-11-12T17:12:32.265933+00:00
-summary: "In 2024, Tom Whitwell shares 52 interesting insights from his year, including a sabbatical and designing a modular synthesizer. He highlights unique facts, such as the introduction of neon green number plates in South Korea to curb tax evasion and the rise of a luggage forwarding service in Japan. The list also touches on cultural trends, like the popularity of ultrashort dramas in China and the impact of Ozempic on the second-hand clothing market."
+imported_date: 2025-11-12T17:20:13.974670+00:00
+summary: >
+  In 2024, Tom Whitwell shares 52 interesting insights from his year, including
+  a sabbatical and designing a modular synthesizer. He highlights unique facts,
+  such as the introduction of neon green number plates in South Korea to curb
+  tax evasion and the rise of a luggage forwarding service in Japan. The list
+  also touches on cultural trends, like the popularity of ultrashort dramas in
+  China and the impact of Ozempic on the second-hand clothing market.
 ---
 
 Rings for sale in the Grand Bazaar, Istanbul, November 2024

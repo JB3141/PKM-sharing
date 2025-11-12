@@ -7,10 +7,13 @@ readwise_url: https://read.readwise.io/read/01k4n547tbgr19js33h6jadqmc
 published_date: 2025-09-04
 saved_date: 2025-09-08T17:14:09.099000+00:00
 read_date: 2025-09-16T00:03:25.947000+00:00
-imported_date: 2025-11-12T17:12:31.666894+00:00
-summary: "The Foundation for American Innovation (FAI) is a Silicon Valley think tank that has gained real influence in the Trump administration.  
-It stages edgy events, trains tech conservatives, and places allies in key policy posts.  
-FAI now helps shape policy on nuclear power, AI, and chips while pushing tech to \"build for America.\""
+imported_date: 2025-11-12T17:20:13.027494+00:00
+summary: >
+  The Foundation for American Innovation (FAI) is a Silicon Valley think tank
+  that has gained real influence in the Trump administration. It stages edgy
+  events, trains tech conservatives, and places allies in key policy posts. FAI
+  now helps shape policy on nuclear power, AI, and chips while pushing tech to
+  "build for America."
 ---
 
 The Foundation for American Innovation started as an obscure Bay Area

@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jmtqp1bgmf2se39xk55hkcjp
 published_date: 2000-04-15
 saved_date: 2025-02-24T01:03:29.647000+00:00
 read_date: 2025-03-18T09:10:45.044000+00:00
-imported_date: 2025-11-12T17:12:32.166164+00:00
-summary: "Many Christians in southern India believe that St Thomas, an apostle of Jesus, traveled to their region and founded a church around AD 52. This tradition has been held since at least the sixth century and is deeply embedded in their faith and identity. Despite the lack of historical evidence, the oral traditions and ancient songs about St Thomas's journey continue to be preserved by the St Thomas Christians in Kerala."
+imported_date: 2025-11-12T17:20:13.795833+00:00
+summary: >
+  Many Christians in southern India believe that St Thomas, an apostle of Jesus,
+  traveled to their region and founded a church around AD 52. This tradition has
+  been held since at least the sixth century and is deeply embedded in their
+  faith and identity. Despite the lack of historical evidence, the oral
+  traditions and ancient songs about St Thomas's journey continue to be
+  preserved by the St Thomas Christians in Kerala.
 ---
 
 ## Did St Thomas found a church in south India? William Dalrymple unravels a

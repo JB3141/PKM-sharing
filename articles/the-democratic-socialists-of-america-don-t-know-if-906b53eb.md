@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jwqq0cxyyb4ah9hyvfdgh03z
 published_date: 2025-05-29
 saved_date: 2025-06-02T06:59:31.902000+00:00
 read_date: 2025-06-03T17:14:09.590000+00:00
-imported_date: 2025-11-12T17:12:31.880639+00:00
-summary: "The Democratic Socialists of America (DSA) is divided over how to respond to a recent shooting that killed two Israeli embassy workers. Some members condemned the violence, while others supported it as a legitimate act of resistance. This internal conflict is also affecting the New York City mayoral race and political candidates' responses to the situation."
+imported_date: 2025-11-12T17:20:13.335561+00:00
+summary: >
+  The Democratic Socialists of America (DSA) is divided over how to respond to a
+  recent shooting that killed two Israeli embassy workers. Some members
+  condemned the violence, while others supported it as a legitimate act of
+  resistance. This internal conflict is also affecting the New York City mayoral
+  race and political candidates' responses to the situation.
 ---
 
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)[Upgrade](https://www.thefp.com/subscribe?utm_source=menu&simple=true&next=https%3A%2F%2Fwww.thefp.com%2Fp%2Fdsa-

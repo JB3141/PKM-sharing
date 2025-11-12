@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jshe0egm645y28wybkd1wh0r
 published_date: 2025-04-14
 saved_date: 2025-04-23T13:39:44.276000+00:00
 read_date: 2025-05-03T14:04:52.486000+00:00
-imported_date: 2025-11-12T17:12:32.046016+00:00
-summary: "In \"Lower Than the Angels,\" historian Diarmaid MacCulloch explores 2,000 years of Christian attitudes toward sex and marriage. He examines the debate between sex-positive and sex-averse thinkers, highlighting key figures from Jerome to Martin Luther. The book aims to provide historical context to current conflicts over sexuality and gender within Christianity."
+imported_date: 2025-11-12T17:20:13.583153+00:00
+summary: >
+  In "Lower Than the Angels," historian Diarmaid MacCulloch explores 2,000 years
+  of Christian attitudes toward sex and marriage. He examines the debate between
+  sex-positive and sex-averse thinkers, highlighting key figures from Jerome to
+  Martin Luther. The book aims to provide historical context to current
+  conflicts over sexuality and gender within Christianity.
 ---
 
 An 18th-century painting depicts the resurrected Christ asking a clearly

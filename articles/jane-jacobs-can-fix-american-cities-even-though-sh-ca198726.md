@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jtdwwqtc2t82dzeq756j68cm
 published_date: 2025-04-25
 saved_date: 2025-05-04T14:58:35.468000+00:00
 read_date: 2025-06-04T15:49:46.668000+00:00
-imported_date: 2025-11-12T17:12:32.041809+00:00
-summary: "American cities face serious problems due to outdated urban planning practices that prioritize cars and zoning restrictions. Jane Jacobs' ideas promote organic development and mixed land use, encouraging vibrant and diverse neighborhoods. To improve cities, we should embrace her vision and reduce bureaucratic barriers in urban planning."
+imported_date: 2025-11-12T17:20:13.575777+00:00
+summary: >
+  American cities face serious problems due to outdated urban planning practices
+  that prioritize cars and zoning restrictions. Jane Jacobs' ideas promote
+  organic development and mixed land use, encouraging vibrant and diverse
+  neighborhoods. To improve cities, we should embrace her vision and reduce
+  bureaucratic barriers in urban planning.
 ---
 
 # [Maximum Progress](https://www.maximum-progress.com/)

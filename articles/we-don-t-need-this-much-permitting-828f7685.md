@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jf52pr1dg7tcjctk87es55cj
 published_date: 2024-10-02
 saved_date: 2024-12-15T11:54:20.590000+00:00
 read_date: 2024-12-18T21:14:48.103000+00:00
-imported_date: 2025-11-12T17:12:32.252632+00:00
-summary: "America's infrastructure permitting process is overly complicated and causes delays for construction projects. Reforming this system is necessary to simplify approvals while ensuring compliance with environmental laws. A new approach, called \"permit by rule,\" could streamline the process and support economic growth."
+imported_date: 2025-11-12T17:20:13.952852+00:00
+summary: >
+  America's infrastructure permitting process is overly complicated and causes
+  delays for construction projects. Reforming this system is necessary to
+  simplify approvals while ensuring compliance with environmental laws. A new
+  approach, called "permit by rule," could streamline the process and support
+  economic growth.
 ---
 
 America’s process for permitting infrastructure is a convoluted mess of federal,

@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jnsxxkzmxj029p27n8dtz99y
 published_date: 2025-03-08
 saved_date: 2025-03-08T03:48:56.947000+00:00
 read_date: 2025-03-18T09:14:20.447000+00:00
-imported_date: 2025-11-12T17:12:32.076004+00:00
-summary: "\"Men are from Mars, Women are from Venus\" explains that men and women communicate and express love differently. The book aims to improve relationships by highlighting these differences but lacks a deeper understanding of the reasons behind them. While it offers useful insights for men, it is often more appreciated by women who feel validated by its messages."
+imported_date: 2025-11-12T17:20:13.635083+00:00
+summary: >
+  "Men are from Mars, Women are from Venus" explains that men and women
+  communicate and express love differently. The book aims to improve
+  relationships by highlighting these differences but lacks a deeper
+  understanding of the reasons behind them. While it offers useful insights for
+  men, it is often more appreciated by women who feel validated by its messages.
 ---
 
 # 

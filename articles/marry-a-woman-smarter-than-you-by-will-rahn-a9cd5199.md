@@ -7,8 +7,12 @@ readwise_url: https://read.readwise.io/read/01k2p2m18hr98924zzjqpmses4
 published_date: 2025-08-14
 saved_date: 2025-08-15T05:18:11.729000+00:00
 read_date: 2025-08-15T11:37:50.047000+00:00
-imported_date: 2025-11-12T17:12:31.701777+00:00
-summary: "Will Rahn uses Taylor Swift and Travis Kelce's friendly interview as an example. He says straight men should want partners who are smarter, witty, and interesting. Admiration, good conversation, and gratitude make relationships last."
+imported_date: 2025-11-12T17:20:13.073672+00:00
+summary: >
+  Will Rahn uses Taylor Swift and Travis Kelce's friendly interview as an
+  example. He says straight men should want partners who are smarter, witty, and
+  interesting. Admiration, good conversation, and gratitude make relationships
+  last.
 ---
 
 [Get your tickets now to our next live

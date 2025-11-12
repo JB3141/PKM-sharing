@@ -7,8 +7,16 @@ readwise_url: https://read.readwise.io/read/01k2d2s7p3rgkx97p4fndb64xn
 published_date: 1946-12-01
 saved_date: 2025-08-11T17:27:52.259000+00:00
 read_date: 2025-08-13T07:04:10.111000+00:00
-imported_date: 2025-11-12T17:12:31.740904+00:00
-summary: "The author argues that despite Japan being a defeated nation, the use of the atomic bomb was necessary to end World War II as the country was still fighting desperately, and it would have led to a great deal more bloodshed. The use of the atomic bomb saved hundreds of thousands of lives, both American and Japanese, as no one of good conscience could have made any different decision. Furthermore, all war is inhuman, and the comparison of the atomic bombing with conventional bombing shows that the former was more effective in ending the war."
+imported_date: 2025-11-12T17:20:13.127899+00:00
+summary: >
+  The author argues that despite Japan being a defeated nation, the use of the
+  atomic bomb was necessary to end World War II as the country was still
+  fighting desperately, and it would have led to a great deal more bloodshed.
+  The use of the atomic bomb saved hundreds of thousands of lives, both American
+  and Japanese, as no one of good conscience could have made any different
+  decision. Furthermore, all war is inhuman, and the comparison of the atomic
+  bombing with conventional bombing shows that the former was more effective in
+  ending the war.
 ---
 
 Was Japan already beaten before the August 1945 bombings?

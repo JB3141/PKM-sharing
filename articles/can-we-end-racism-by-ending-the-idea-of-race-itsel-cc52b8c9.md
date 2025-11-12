@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jwqf850tpzrq884nq2fmr95t
 published_date: 2025-05-25
 saved_date: 2025-06-02T04:43:57.338000+00:00
 read_date: 2025-06-03T17:18:40.617000+00:00
-imported_date: 2025-11-12T17:12:31.893430+00:00
-summary: "In her book, Sheena Michele Mason argues that race is a social construct that fuels racism, and to end racism, we must abandon the idea of race itself. She believes that focusing on cultural and ethnic differences rather than racial categories can help us better understand social issues and reduce division. Mason encourages readers to think differently and translate discussions about race into insights about culture and identity."
+imported_date: 2025-11-12T17:20:13.355515+00:00
+summary: >
+  In her book, Sheena Michele Mason argues that race is a social construct that
+  fuels racism, and to end racism, we must abandon the idea of race itself. She
+  believes that focusing on cultural and ethnic differences rather than racial
+  categories can help us better understand social issues and reduce division.
+  Mason encourages readers to think differently and translate discussions about
+  race into insights about culture and identity.
 ---
 
 An illustration of several human skulls

@@ -7,8 +7,15 @@ readwise_url: https://read.readwise.io/read/01jqd8ny3133wh2kn7bwrteh22
 published_date: 2021-02-05
 saved_date: 2025-03-28T02:18:15.521000+00:00
 read_date: 2025-05-21T14:37:13.511000+00:00
-imported_date: 2025-11-12T17:12:32.064006+00:00
-summary: "The author argues that lockdowns have been largely ineffective in controlling the spread of COVID-19 and have caused significant harm to society, including economic downturns and mental health crises. He believes the burden of proof lies with governments to demonstrate that lockdowns are necessary and beneficial, rather than on skeptics to explain their ineffectiveness. The article criticizes the lack of a thorough cost-benefit analysis before implementing such drastic measures on civil liberties."
+imported_date: 2025-11-12T17:20:13.614906+00:00
+summary: >
+  The author argues that lockdowns have been largely ineffective in controlling
+  the spread of COVID-19 and have caused significant harm to society, including
+  economic downturns and mental health crises. He believes the burden of proof
+  lies with governments to demonstrate that lockdowns are necessary and
+  beneficial, rather than on skeptics to explain their ineffectiveness. The
+  article criticizes the lack of a thorough cost-benefit analysis before
+  implementing such drastic measures on civil liberties.
 ---
 
 Photo by Dwayne Paisley-Marshall on Unsplash

@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jkhvemkq6x5jvbyg48xghgn7
 published_date: 2025-02-08
 saved_date: 2025-02-08T04:00:29.815000+00:00
 read_date: 2025-02-25T03:18:17.402000+00:00
-imported_date: 2025-11-12T17:12:32.185148+00:00
-summary: "At a press conference, Donald Trump proposed a radical plan for Gaza, suggesting the U.S. take control and relocate its inhabitants to other countries. This idea faces significant challenges, including Hamas's ongoing control and the complex political landscape in the region. Both Trump and Israeli Prime Minister Netanyahu believe Hamas must be disarmed, but the feasibility of this plan remains unclear."
+imported_date: 2025-11-12T17:20:13.837610+00:00
+summary: >
+  At a press conference, Donald Trump proposed a radical plan for Gaza,
+  suggesting the U.S. take control and relocate its inhabitants to other
+  countries. This idea faces significant challenges, including Hamas's ongoing
+  control and the complex political landscape in the region. Both Trump and
+  Israeli Prime Minister Netanyahu believe Hamas must be disarmed, but the
+  feasibility of this plan remains unclear.
 ---
 
 Wikimedia Commons

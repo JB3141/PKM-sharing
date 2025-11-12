@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jtkkarapk6jyernnt640v2zd
 published_date: 2025-05-05
 saved_date: 2025-05-06T20:06:55.574000+00:00
 read_date: 2025-05-12T16:41:50.661000+00:00
-imported_date: 2025-11-12T17:12:32.014697+00:00
-summary: "Andrew Cuomo, the former New York governor, is now a leading candidate for mayor despite resigning in disgrace over sexual harassment allegations. He has re-emerged with a campaign focused on New York City's need for revival, leveraging his pandemic-era popularity. Meanwhile, current Mayor Eric Adams faces federal corruption charges, creating an uncertain political landscape for the city."
+imported_date: 2025-11-12T17:20:13.528196+00:00
+summary: >
+  Andrew Cuomo, the former New York governor, is now a leading candidate for
+  mayor despite resigning in disgrace over sexual harassment allegations. He has
+  re-emerged with a campaign focused on New York City's need for revival,
+  leveraging his pandemic-era popularity. Meanwhile, current Mayor Eric Adams
+  faces federal corruption charges, creating an uncertain political landscape
+  for the city.
 ---
 
 On Easter Sunday, the choir at Calvary Baptist Church, in South Jamaica, Queens,

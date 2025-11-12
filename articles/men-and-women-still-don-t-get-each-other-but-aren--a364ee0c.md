@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jtey9tkca9j1em0z0pr39bs1
 published_date: 2025-05-01
 saved_date: 2025-05-05T00:42:27.308000+00:00
 read_date: 2025-05-12T16:45:40.742000+00:00
-imported_date: 2025-11-12T17:12:32.029622+00:00
-summary: "Magdalene J. Taylor shares her experiences as a new Senior Editor at Playboy, exploring the ongoing struggle for men and women to understand each other's desires. She reflects on past columns that highlight gender differences and the challenges of connecting with one another. Ultimately, she emphasizes the importance of striving to understand each other, even if complete understanding remains elusive."
+imported_date: 2025-11-12T17:20:13.553432+00:00
+summary: >
+  Magdalene J. Taylor shares her experiences as a new Senior Editor at Playboy,
+  exploring the ongoing struggle for men and women to understand each other's
+  desires. She reflects on past columns that highlight gender differences and
+  the challenges of connecting with one another. Ultimately, she emphasizes the
+  importance of striving to understand each other, even if complete
+  understanding remains elusive.
 ---
 
 # 

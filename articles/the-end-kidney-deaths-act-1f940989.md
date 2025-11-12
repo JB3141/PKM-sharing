@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jwqpvye1y347vyn3022tvdqw
 published_date: 2025-05-30
 saved_date: 2025-06-02T06:57:05.985000+00:00
 read_date: 2025-06-04T11:23:53.324000+00:00
-imported_date: 2025-11-12T17:12:31.883712+00:00
-summary: "The End Kidney Deaths Act proposes a $50,000 tax credit for kidney donors to address the growing shortage of kidney transplants in the U.S. Currently, over 90,000 people are on the waitlist, and many suffer from painful dialysis treatments. This legislation aims to incentivize donations and save lives while reducing healthcare costs."
+imported_date: 2025-11-12T17:20:13.339958+00:00
+summary: >
+  The End Kidney Deaths Act proposes a $50,000 tax credit for kidney donors to
+  address the growing shortage of kidney transplants in the U.S. Currently, over
+  90,000 people are on the waitlist, and many suffer from painful dialysis
+  treatments. This legislation aims to incentivize donations and save lives
+  while reducing healthcare costs.
 ---
 
 # [The Works in Progress Newsletter](https://www.worksinprogress.news/)

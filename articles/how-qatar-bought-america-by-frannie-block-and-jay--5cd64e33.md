@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jv7ha9ap767jzvc8m6t2r89k
 published_date: 2025-05-13
 saved_date: 2025-05-14T13:56:31.702000+00:00
 read_date: 2025-05-16T00:11:14.016000+00:00
-imported_date: 2025-11-12T17:12:31.998208+00:00
-summary: "Qatar has invested nearly $100 billion to gain influence in the U.S., presenting itself as a key ally despite its support for groups like the Muslim Brotherhood and Hamas. This relationship allows Qatar to shape American perceptions and policies while hosting important diplomatic events, like the upcoming Qatar Economic Forum featuring Donald Trump Jr. Critics warn that Qatar's actions compromise U.S. security and overlook its ties to terrorism."
+imported_date: 2025-11-12T17:20:13.501257+00:00
+summary: >
+  Qatar has invested nearly $100 billion to gain influence in the U.S.,
+  presenting itself as a key ally despite its support for groups like the Muslim
+  Brotherhood and Hamas. This relationship allows Qatar to shape American
+  perceptions and policies while hosting important diplomatic events, like the
+  upcoming Qatar Economic Forum featuring Donald Trump Jr. Critics warn that
+  Qatar's actions compromise U.S. security and overlook its ties to terrorism.
 ---
 
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)

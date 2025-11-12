@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jwdm6retac60n5wt2c98k4v1
 published_date: 2025-05-28
 saved_date: 2025-05-29T08:58:10.266000+00:00
 read_date: 2025-06-04T14:28:58.232000+00:00
-imported_date: 2025-11-12T17:12:31.907477+00:00
-summary: "Many Americans misunderstand Vladimir Putin, believing he has suddenly changed, when he has always been manipulative and ruthless. This misperception stems from a cultural gap, as Americans lack the historical experiences that shape Russian views on power and leadership. Understanding Putin requires recognizing his consistent behavior and the deep scars left by Russia's turbulent past."
+imported_date: 2025-11-12T17:20:13.374824+00:00
+summary: >
+  Many Americans misunderstand Vladimir Putin, believing he has suddenly
+  changed, when he has always been manipulative and ruthless. This misperception
+  stems from a cultural gap, as Americans lack the historical experiences that
+  shape Russian views on power and leadership. Understanding Putin requires
+  recognizing his consistent behavior and the deep scars left by Russia's
+  turbulent past.
 ---
 
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)[Upgrade](https://www.thefp.com/subscribe?utm_source=menu&simple=true&next=https%3A%2F%2Fwww.thefp.com%2Fp%2Fwhy-

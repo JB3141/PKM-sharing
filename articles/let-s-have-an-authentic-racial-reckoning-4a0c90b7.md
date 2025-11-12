@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01k1zhnj09q2xv8dqhg8xapasz
 published_date: 2025-06-27
 saved_date: 2025-08-06T11:18:38.345000+00:00
 read_date: 2025-08-13T07:07:15.372000+00:00
-imported_date: 2025-11-12T17:12:31.748503+00:00
-summary: "The author argues that focusing too much on race as a key part of identity can divide people and harm individuality. They believe that true racial justice means moving beyond race as a fixed idea and seeing everyone as unique individuals. The goal is to end racism by rejecting racial categories, not by embracing them."
+imported_date: 2025-11-12T17:20:13.139661+00:00
+summary: >
+  The author argues that focusing too much on race as a key part of identity can
+  divide people and harm individuality. They believe that true racial justice
+  means moving beyond race as a fixed idea and seeing everyone as unique
+  individuals. The goal is to end racism by rejecting racial categories, not by
+  embracing them.
 ---
 
 Photo by Madison Oren | Edited by Russell Nystrom

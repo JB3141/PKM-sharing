@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jwqpq9dr4p54vh0pz8db135c
 published_date: 2025-05-30
 saved_date: 2025-06-02T06:54:33.400000+00:00
 read_date: 2025-06-03T17:16:33.790000+00:00
-imported_date: 2025-11-12T17:12:31.887458+00:00
-summary: "The invention of the printing press by Johannes Gutenberg revolutionized the spread of ideas and spurred significant societal progress. Today, artificial intelligence is creating a similar \"Gutenberg moment,\" offering transformative potential across various fields. While fears about AI may arise, it is essential to embrace innovation and adapt rather than cling to the status quo."
+imported_date: 2025-11-12T17:20:13.346086+00:00
+summary: >
+  The invention of the printing press by Johannes Gutenberg revolutionized the
+  spread of ideas and spurred significant societal progress. Today, artificial
+  intelligence is creating a similar "Gutenberg moment," offering transformative
+  potential across various fields. While fears about AI may arise, it is
+  essential to embrace innovation and adapt rather than cling to the status quo.
 ---
 
 # 

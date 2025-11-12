@@ -7,10 +7,11 @@ readwise_url: https://read.readwise.io/read/01k633q7esx8pb9dwkjsrf9n83
 published_date: 2025-09-25
 saved_date: 2025-09-26T13:34:38.041000+00:00
 read_date: 2025-09-28T20:26:45.437000+00:00
-imported_date: 2025-11-12T17:12:31.636690+00:00
-summary: "My dad refused to pull me out of life and taught me how to live with autism.  
-He taught me social cues, how to handle bullies, and to work hard.  
-His lessons gave me confidence and helped me succeed."
+imported_date: 2025-11-12T17:20:12.988537+00:00
+summary: >
+  My dad refused to pull me out of life and taught me how to live with autism.
+  He taught me social cues, how to handle bullies, and to work hard. His lessons
+  gave me confidence and helped me succeed.
 ---
 
 Vittert and his father in 1986. (Courtesy of author)

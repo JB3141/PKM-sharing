@@ -8,8 +8,14 @@ readwise_url: https://read.readwise.io/read/01jf7z376cc70wxs6as9ttsfnt
 published_date: 2024-12-16
 saved_date: 2024-12-16T14:48:58.317000+00:00
 read_date: 2024-12-18T21:12:10.706000+00:00
-imported_date: 2025-11-12T17:12:32.247926+00:00
-summary: "The political landscape is shifting as traditional parties lose support, giving rise to populist movements and leaders like Trump. Many people are dissatisfied with the current system, questioning the legitimacy of democracies today. As populists begin to develop governing programs, they are aiming to address the public's concerns rather than just opposing the status quo."
+imported_date: 2025-11-12T17:20:13.945612+00:00
+summary: >
+  The political landscape is shifting as traditional parties lose support,
+  giving rise to populist movements and leaders like Trump. Many people are
+  dissatisfied with the current system, questioning the legitimacy of
+  democracies today. As populists begin to develop governing programs, they are
+  aiming to address the public's concerns rather than just opposing the status
+  quo.
 ---
 
 ### The failure of the Biden-Harris experiment in governance has brought elites

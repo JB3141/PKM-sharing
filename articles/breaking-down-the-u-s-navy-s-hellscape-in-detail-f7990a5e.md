@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jgh4rmgdn7vhz2pahm0vv29d
 published_date: 2024-06-16
 saved_date: 2025-01-01T14:36:54.668000+00:00
 read_date: 2025-01-17T20:02:19.394000+00:00
-imported_date: 2025-11-12T17:12:32.238542+00:00
-summary: "The U.S. Navy's 'Hellscape' concept envisions a future battlefield in the Indo-Pacific filled with thousands of unmanned ships, aircraft, and submarines working together. This strategy aims to delay enemy forces and gather intelligence during a potential conflict, particularly in the Taiwan Strait. It is closely linked to the Replicator initiative, which focuses on quickly deploying advanced unmanned systems for military operations."
+imported_date: 2025-11-12T17:20:13.929980+00:00
+summary: >
+  The U.S. Navy's 'Hellscape' concept envisions a future battlefield in the
+  Indo-Pacific filled with thousands of unmanned ships, aircraft, and submarines
+  working together. This strategy aims to delay enemy forces and gather
+  intelligence during a potential conflict, particularly in the Taiwan Strait.
+  It is closely linked to the Replicator initiative, which focuses on quickly
+  deploying advanced unmanned systems for military operations.
 ---
 
 ##  'Hellscape' is the U.S. Indo-Pacific Command's future asymmetric

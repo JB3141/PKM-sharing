@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jrb4dnajr36jv8p91dxzc92n
 published_date: 2025-04-04
 saved_date: 2025-04-08T16:41:03.057000+00:00
 read_date: 2025-05-22T03:12:58.725000+00:00
-imported_date: 2025-11-12T17:12:32.052994+00:00
-summary: "Emily Oster, an economist, challenges conventional parenting advice by analyzing medical research to provide women with accurate information about pregnancy and childrearing. While some admire her data-driven approach, others criticize her for controversial suggestions, like encouraging moderate coffee consumption during pregnancy. Despite the backlash, Oster believes parents should make informed choices based on evidence rather than fear."
+imported_date: 2025-11-12T17:20:13.593822+00:00
+summary: >
+  Emily Oster, an economist, challenges conventional parenting advice by
+  analyzing medical research to provide women with accurate information about
+  pregnancy and childrearing. While some admire her data-driven approach, others
+  criticize her for controversial suggestions, like encouraging moderate coffee
+  consumption during pregnancy. Despite the backlash, Oster believes parents
+  should make informed choices based on evidence rather than fear.
 ---
 
 open image in galleryEmily Oster ( Aisha McAdams )

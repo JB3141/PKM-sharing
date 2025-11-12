@@ -7,8 +7,11 @@ readwise_url: https://read.readwise.io/read/01k16nyfhjmjy07d8tacb6gj3g
 published_date: 2025-07-24
 saved_date: 2025-07-27T19:32:24.242000+00:00
 read_date: 2025-08-16T13:08:36.904000+00:00
-imported_date: 2025-11-12T17:12:31.821967+00:00
-summary: "India is a diverse and complex country with many challenges and opportunities. Its tech sector grows steadily but won't match China's rapid rise soon. Strong political changes and economic reforms are needed for faster growth."
+imported_date: 2025-11-12T17:20:13.252319+00:00
+summary: >
+  India is a diverse and complex country with many challenges and opportunities.
+  Its tech sector grows steadily but won't match China's rapid rise soon. Strong
+  political changes and economic reforms are needed for faster growth.
 ---
 
 ## Dispatches from India

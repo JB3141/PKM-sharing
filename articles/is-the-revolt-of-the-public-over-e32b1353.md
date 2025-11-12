@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jnartg4avsa2skv1c11pc4e7
 published_date: 2025-02-26
 saved_date: 2025-03-02T06:31:15.338000+00:00
 read_date: 2025-03-06T05:26:05.895000+00:00
-imported_date: 2025-11-12T17:12:32.081204+00:00
-summary: "The internet once empowered the public to challenge institutions, leading to a global wave of anti-establishment sentiment. However, digital media has now shifted power back to institutions, which have learned to control and censor online discourse. As a result, the current political landscape reflects a rotation of elites rather than a true revolt of the public."
+imported_date: 2025-11-12T17:20:13.645509+00:00
+summary: >
+  The internet once empowered the public to challenge institutions, leading to a
+  global wave of anti-establishment sentiment. However, digital media has now
+  shifted power back to institutions, which have learned to control and censor
+  online discourse. As a result, the current political landscape reflects a
+  rotation of elites rather than a true revolt of the public.
 ---
 
 # 

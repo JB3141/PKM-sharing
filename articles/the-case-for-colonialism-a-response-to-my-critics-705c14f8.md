@@ -6,8 +6,15 @@ source_url: https://www.nas.org/academic-questions/35/1/the-case-for-colonialism
 readwise_url: https://read.readwise.io/read/01jjetwfg3ax07t5qv9pp7n9kg
 saved_date: 2025-01-25T13:37:09.635000+00:00
 read_date: 2025-03-09T00:04:18.129000+00:00
-imported_date: 2025-11-12T17:12:32.231730+00:00
-summary: "Bruce Gilley defends his controversial article, \"The Case for Colonialism,\" which argues that colonialism had some positive impacts, despite facing criticism and being retracted by its original publisher. He claims that many critics lack a thorough understanding of the evidence and often ignore the complexities of colonial legacies. Gilley emphasizes the need for scholars to engage seriously with the economic and historical contexts of colonialism rather than dismissing it outright."
+imported_date: 2025-11-12T17:20:13.917617+00:00
+summary: >
+  Bruce Gilley defends his controversial article, "The Case for Colonialism,"
+  which argues that colonialism had some positive impacts, despite facing
+  criticism and being retracted by its original publisher. He claims that many
+  critics lack a thorough understanding of the evidence and often ignore the
+  complexities of colonial legacies. Gilley emphasizes the need for scholars to
+  engage seriously with the economic and historical contexts of colonialism
+  rather than dismissing it outright.
 ---
 
 [Download PDF](https://www.nas.org/academic-questions/35/1/the-case-for-

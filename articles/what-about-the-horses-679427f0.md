@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jkgv8ejaz0f0y5g57y6vaxa2
 published_date: 2025-02-06
 saved_date: 2025-02-07T18:37:52.586000+00:00
 read_date: 2025-03-08T23:54:58.606000+00:00
-imported_date: 2025-11-12T17:12:32.192970+00:00
-summary: "Maxwell Tabarrok argues that, unlike horses replaced by engines, human labor will not become worthless due to advancements in artificial intelligence (AI). Humans and AIs are not perfect substitutes, allowing for specialization that can increase productivity. Additionally, technological growth and the economic benefits from AI will likely lead to new demand for goods and services produced by humans, helping maintain their value in the labor market."
+imported_date: 2025-11-12T17:20:13.852717+00:00
+summary: >
+  Maxwell Tabarrok argues that, unlike horses replaced by engines, human labor
+  will not become worthless due to advancements in artificial intelligence (AI).
+  Humans and AIs are not perfect substitutes, allowing for specialization that
+  can increase productivity. Additionally, technological growth and the economic
+  benefits from AI will likely lead to new demand for goods and services
+  produced by humans, helping maintain their value in the labor market.
 ---
 
 ### And other responses to "AGI Will Not Make Labor Worthless"

@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jxcqx6genqt22hwb0fska4yd
 published_date: 2025-06-09
 saved_date: 2025-06-10T10:59:18.670000+00:00
 read_date: 2025-06-26T23:16:49.315000+00:00
-imported_date: 2025-11-12T17:12:31.861494+00:00
-summary: "Gentrification often displaces lower-income residents as higher-income people move into their neighborhoods. However, increasing the supply of housing can help absorb new residents and benefit existing communities instead of harming them. Effective anti-gentrification policies should focus on improving local conditions while allowing for new development to prevent displacement."
+imported_date: 2025-11-12T17:20:13.307334+00:00
+summary: >
+  Gentrification often displaces lower-income residents as higher-income people
+  move into their neighborhoods. However, increasing the supply of housing can
+  help absorb new residents and benefit existing communities instead of harming
+  them. Effective anti-gentrification policies should focus on improving local
+  conditions while allowing for new development to prevent displacement.
 ---
 
 # [The Works in Progress Newsletter](https://www.worksinprogress.news/)

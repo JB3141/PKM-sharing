@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jteyevg9p6knk1mx93j8pc41
 published_date: 2025-05-02
 saved_date: 2025-05-05T00:45:12.073000+00:00
 read_date: 2025-05-12T16:43:38.570000+00:00
-imported_date: 2025-11-12T17:12:32.027628+00:00
-summary: "Jesse Singal critiques the belief that \"elites\" manipulate public opinion against left-wing slogans like \"defund the police\" and \"abolish ICE.\" He argues that polling shows many Americans, especially Black Americans, actually prefer maintaining police presence and are skeptical of abolishing immigration enforcement. Singal suggests that the popularity of these slogans may reflect real concerns rather than elite manipulation."
+imported_date: 2025-11-12T17:20:13.548630+00:00
+summary: >
+  Jesse Singal critiques the belief that "elites" manipulate public opinion
+  against left-wing slogans like "defund the police" and "abolish ICE." He
+  argues that polling shows many Americans, especially Black Americans, actually
+  prefer maintaining police presence and are skeptical of abolishing immigration
+  enforcement. Singal suggests that the popularity of these slogans may reflect
+  real concerns rather than elite manipulation.
 ---
 
 # [Singal-Minded](https://jessesingal.substack.com/)

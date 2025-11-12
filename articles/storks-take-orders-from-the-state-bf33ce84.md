@@ -7,8 +7,12 @@ readwise_url: https://read.readwise.io/read/01jteyft50p6ysscppsehsehes
 published_date: 2025-05-01
 saved_date: 2025-05-05T00:45:43.456000+00:00
 read_date: 2025-05-12T16:44:11.097000+00:00
-imported_date: 2025-11-12T17:12:32.024147+00:00
-summary: "Fertility benefits can significantly increase birth rates, as shown by studies in France and Quebec. Critics often underestimate the effectiveness and potential returns of these programs. Governments should invest more in pronatal policies to boost fertility and economic growth."
+imported_date: 2025-11-12T17:20:13.543089+00:00
+summary: >
+  Fertility benefits can significantly increase birth rates, as shown by studies
+  in France and Quebec. Critics often underestimate the effectiveness and
+  potential returns of these programs. Governments should invest more in
+  pronatal policies to boost fertility and economic growth.
 ---
 
 # [Cremieux Recueil](https://www.cremieux.xyz/)

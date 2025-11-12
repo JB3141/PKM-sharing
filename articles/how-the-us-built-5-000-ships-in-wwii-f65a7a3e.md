@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jttmg5gxkjb57a5m2m843gtd
 published_date: 2025-05-07
 saved_date: 2025-05-09T13:42:02.524000+00:00
 read_date: 2025-05-12T12:24:34.704000+00:00
-imported_date: 2025-11-12T17:12:32.011800+00:00
-summary: "During WWII, the US rapidly built 5,000 ships by using both advanced military technology and new construction methods like welding. Private companies, including those new to shipbuilding, developed innovative techniques that allowed for faster production. The Maritime Commission played a key role in organizing shipyards and improving efficiency, despite challenges like worker shortages and varying ship types."
+imported_date: 2025-11-12T17:20:13.523804+00:00
+summary: >
+  During WWII, the US rapidly built 5,000 ships by using both advanced military
+  technology and new construction methods like welding. Private companies,
+  including those new to shipbuilding, developed innovative techniques that
+  allowed for faster production. The Maritime Commission played a key role in
+  organizing shipyards and improving efficiency, despite challenges like worker
+  shortages and varying ship types.
 ---
 
 Among the most impressive manufacturing achievements of the US during WWII was

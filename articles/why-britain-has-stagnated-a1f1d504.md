@@ -6,8 +6,13 @@ source_url: https://ukfoundations.co/
 readwise_url: https://read.readwise.io/read/01j87md9awa32tr0qcrwzcfxtc
 saved_date: 2024-09-21T09:07:50.617000+00:00
 read_date: 2024-09-29T22:09:41.598000+00:00
-imported_date: 2025-11-12T17:12:32.360363+00:00
-summary: "Britain's economy is struggling because it has banned investment in essential areas like housing, transport, and energy. High construction costs and rising energy prices make it hard to build infrastructure, limiting economic growth. To improve, Britain needs to remove these barriers and encourage more building and investment."
+imported_date: 2025-11-12T17:20:14.142319+00:00
+summary: >
+  Britain's economy is struggling because it has banned investment in essential
+  areas like housing, transport, and energy. High construction costs and rising
+  energy prices make it hard to build infrastructure, limiting economic growth.
+  To improve, Britain needs to remove these barriers and encourage more building
+  and investment.
 ---
 
 ### Setting the scene

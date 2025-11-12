@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jn6t7k90khrwspkcz8mfg8mg
 published_date: 2021-05-17
 saved_date: 2025-02-28T17:38:55.391000+00:00
 read_date: 2025-03-06T05:33:13.476000+00:00
-imported_date: 2025-11-12T17:12:32.091761+00:00
-summary: "Recent discoveries at sites like Göbekli Tepe suggest that civilization is much older than previously thought, predating the origins of agriculture by thousands of years. This challenges our understanding of early complex societies and their organizational capabilities. As archaeology continues to explore these ancient sites, it may reshape our views on human history and the development of civilization."
+imported_date: 2025-11-12T17:20:13.662942+00:00
+summary: >
+  Recent discoveries at sites like Göbekli Tepe suggest that civilization is
+  much older than previously thought, predating the origins of agriculture by
+  thousands of years. This challenges our understanding of early complex
+  societies and their organizational capabilities. As archaeology continues to
+  explore these ancient sites, it may reshape our views on human history and the
+  development of civilization.
 ---
 
 Sue Fleckney/Gobekli Tepe vulture stone, the world's first-known pictograph

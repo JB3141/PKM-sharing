@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jxmpt37cw436prqcsvxwggq3
 published_date: 2025-06-04
 saved_date: 2025-06-13T13:14:03.884000+00:00
 read_date: 2025-06-26T23:13:10.128000+00:00
-imported_date: 2025-11-12T17:12:31.852158+00:00
-summary: "The rise of AI may challenge our sense of humanity and competence as machines become more intelligent than us. While some fear a loss of identity, others see opportunities for growth and new roles in a digital world. The future will depend on whether we choose to actively engage with AI or passively let it dictate our lives."
+imported_date: 2025-11-12T17:20:13.293624+00:00
+summary: >
+  The rise of AI may challenge our sense of humanity and competence as machines
+  become more intelligent than us. While some fear a loss of identity, others
+  see opportunities for growth and new roles in a digital world. The future will
+  depend on whether we choose to actively engage with AI or passively let it
+  dictate our lives.
 ---
 
 [Livestream at 11am ET on Israel’s strike—and what comes

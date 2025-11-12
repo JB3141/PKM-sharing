@@ -6,8 +6,13 @@ source_url: https://heirtothethought.substack.com/p/on-armenia
 readwise_url: https://read.readwise.io/read/01j8fxsxe5b9w16jw5x6yk7tv2
 saved_date: 2024-09-23T17:10:27.525000+00:00
 read_date: 2024-09-25T11:23:36.046000+00:00
-imported_date: 2025-11-12T17:12:32.328657+00:00
-summary: "Armenia is gaining attention due to its complex history and recent geopolitical changes, especially concerning Nagorno-Karabakh. The author reflects on their visit to Armenia, praising its rich culture, civic honesty, and the resilience of its people. Despite its challenges, Armenia remains a unique and beautiful destination worth exploring."
+imported_date: 2025-11-12T17:20:14.096603+00:00
+summary: >
+  Armenia is gaining attention due to its complex history and recent
+  geopolitical changes, especially concerning Nagorno-Karabakh. The author
+  reflects on their visit to Armenia, praising its rich culture, civic honesty,
+  and the resilience of its people. Despite its challenges, Armenia remains a
+  unique and beautiful destination worth exploring.
 ---
 
 # On Armenia

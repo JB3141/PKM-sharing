@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jy1fvb8k7bms166rwrmza609
 published_date: 2025-06-17
 saved_date: 2025-06-18T12:22:32.467000+00:00
 read_date: 2025-06-26T23:11:50.861000+00:00
-imported_date: 2025-11-12T17:12:31.843923+00:00
-summary: "Modern metro systems emerged in the late 19th century due to electrification and improved tunneling technology, allowing for efficient travel across cities. Many cities still rely on extensive Victorian-era suburban railways that are not fully integrated into modern metro networks. Through-running trains can connect these legacy lines more effectively, enhancing urban growth and making travel easier."
+imported_date: 2025-11-12T17:20:13.281982+00:00
+summary: >
+  Modern metro systems emerged in the late 19th century due to electrification
+  and improved tunneling technology, allowing for efficient travel across
+  cities. Many cities still rely on extensive Victorian-era suburban railways
+  that are not fully integrated into modern metro networks. Through-running
+  trains can connect these legacy lines more effectively, enhancing urban growth
+  and making travel easier.
 ---
 
 # [The Works in Progress Newsletter](https://www.worksinprogress.news/)

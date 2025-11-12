@@ -221,6 +221,33 @@ def fetch_articles(token, updated_after=None, logger=None):
     return all_documents
 
 
+def wrap_text(text, width=80, indent=2):
+    """Wrap text at specified width with indentation for YAML folded scalars."""
+    words = text.split()
+    lines = []
+    current_line = []
+    current_length = indent  # Account for indentation
+
+    for word in words:
+        word_length = len(word)
+        # +1 for space before word (except first word)
+        needed_length = word_length + (1 if current_line else 0)
+
+        if current_length + needed_length <= width:
+            current_line.append(word)
+            current_length += needed_length
+        else:
+            if current_line:
+                lines.append(" " * indent + " ".join(current_line))
+            current_line = [word]
+            current_length = indent + word_length
+
+    if current_line:
+        lines.append(" " * indent + " ".join(current_line))
+
+    return "\n".join(lines)
+
+
 def create_article_frontmatter(doc):
     """Create YAML frontmatter from Readwise document."""
     # Extract metadata
@@ -261,7 +288,9 @@ def create_article_frontmatter(doc):
     fm.append(f"imported_date: {datetime.now(timezone.utc).isoformat()}")
 
     if summary:
-        fm.append(f'summary: "{summary.replace('"', '\\"')}"')
+        # Use YAML folded scalar style (>) for readable wrapping
+        fm.append("summary: >")
+        fm.append(wrap_text(summary))
 
     if tags:
         fm.append("tags:")
@@ -269,7 +298,9 @@ def create_article_frontmatter(doc):
             fm.append(f"  - {tag}")
 
     if notes:
-        fm.append(f'notes: "{notes.replace('"', '\\"')}"')
+        # Use YAML folded scalar style (>) for readable wrapping
+        fm.append("notes: >")
+        fm.append(wrap_text(notes))
 
     fm.append("---")
     fm.append("")  # Blank line after frontmatter

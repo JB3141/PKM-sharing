@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jghdxtsd5y0hdzfjxy13e6q9
 published_date: 2016-09-14
 saved_date: 2025-01-01T17:17:02.125000+00:00
 read_date: 2025-01-17T20:00:04.679000+00:00
-imported_date: 2025-11-12T17:12:32.235228+00:00
-summary: "Tom Holland reflects on his childhood fascination with dinosaurs and ancient empires, which initially led him to question Christianity. Over time, he realized that the ethical values he held, such as the inherent worth of every human life, were deeply influenced by Christian teachings. Ultimately, he acknowledges that his morals are rooted in Christianity, even as belief in God fades in modern society."
+imported_date: 2025-11-12T17:20:13.923341+00:00
+summary: >
+  Tom Holland reflects on his childhood fascination with dinosaurs and ancient
+  empires, which initially led him to question Christianity. Over time, he
+  realized that the ethical values he held, such as the inherent worth of every
+  human life, were deeply influenced by Christian teachings. Ultimately, he
+  acknowledges that his morals are rooted in Christianity, even as belief in God
+  fades in modern society.
 ---
 
 (Photo By Getty)

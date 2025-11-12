@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01k1epwqaetexv7eg00cf37wfd
 published_date: 2025-07-30
 saved_date: 2025-07-30T22:22:50.701000+00:00
 read_date: 2025-08-16T13:05:27.193000+00:00
-imported_date: 2025-11-12T17:12:31.803377+00:00
-summary: "Liberalism aims to reduce cruelty and abuse by promoting gradual, positive change in society. It understands human flaws and evolves by learning from past mistakes to create more fairness and freedom. Despite criticism, liberalism offers a balanced middle path that values rights and dignity for all."
+imported_date: 2025-11-12T17:20:13.223165+00:00
+summary: >
+  Liberalism aims to reduce cruelty and abuse by promoting gradual, positive
+  change in society. It understands human flaws and evolves by learning from
+  past mistakes to create more fairness and freedom. Despite criticism,
+  liberalism offers a balanced middle path that values rights and dignity for
+  all.
 ---
 
 # 

@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jv7vhw2z5rm3n5jxex4wbftd
 published_date: 2025-05-07
 saved_date: 2025-05-14T16:55:26.047000+00:00
 read_date: 2025-05-22T03:08:40.778000+00:00
-imported_date: 2025-11-12T17:12:31.978150+00:00
-summary: "The conclave of cardinals uses a two-thirds majority rule to elect a new pope, which promotes unity and compromise within the Church. This rule has historical roots and helps avoid radical shifts in leadership that could threaten the Church's stability. The supermajority principle is similar to the mechanisms in American politics, encouraging broader consensus and cooperation."
+imported_date: 2025-11-12T17:20:13.471055+00:00
+summary: >
+  The conclave of cardinals uses a two-thirds majority rule to elect a new pope,
+  which promotes unity and compromise within the Church. This rule has
+  historical roots and helps avoid radical shifts in leadership that could
+  threaten the Church's stability. The supermajority principle is similar to the
+  mechanisms in American politics, encouraging broader consensus and
+  cooperation.
 ---
 
 Cardinals at Pope Francis funeral_GettyImages-2212278080

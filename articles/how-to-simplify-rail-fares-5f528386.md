@@ -7,8 +7,15 @@ readwise_url: https://read.readwise.io/read/01jwqq1dfthdzb30jd4yd1kzgq
 published_date: 2025-05-30
 saved_date: 2025-06-02T07:00:05.241000+00:00
 read_date: 2025-06-04T12:16:02.785000+00:00
-imported_date: 2025-11-12T17:12:31.876096+00:00
-summary: "The author suggests that British public transport could benefit from a system similar to Germany's Verkehrsverbund, which integrates fares and timetables across different transport services. This model simplifies travel by creating a single fare structure based on zones and allows for better connections between trains and buses. By establishing local transport associations, Britain could improve accountability and coordination in public transport while maintaining decentralized operations."
+imported_date: 2025-11-12T17:20:13.328979+00:00
+summary: >
+  The author suggests that British public transport could benefit from a system
+  similar to Germany's Verkehrsverbund, which integrates fares and timetables
+  across different transport services. This model simplifies travel by creating
+  a single fare structure based on zones and allows for better connections
+  between trains and buses. By establishing local transport associations,
+  Britain could improve accountability and coordination in public transport
+  while maintaining decentralized operations.
 ---
 
 # [Benedict’s Substack](https://springbett.substack.com/)

@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jkvh6q28kn32zg08rhj044q9
 published_date: 2024-10-21
 saved_date: 2025-02-11T22:13:48.744000+00:00
 read_date: 2025-03-11T03:26:53.366000+00:00
-imported_date: 2025-11-12T17:12:32.180460+00:00
-summary: "The United Arab Emirates (UAE) is a remarkable country with a diverse population, where 88% of residents are foreign-born. Its success is largely due to its open immigration policies, which attract many workers to help build and run its thriving cities like Abu Dhabi and Dubai. Despite being a dictatorship, the UAE offers its citizens a generous welfare state while promoting a secular and tolerant society."
+imported_date: 2025-11-12T17:20:13.823356+00:00
+summary: >
+  The United Arab Emirates (UAE) is a remarkable country with a diverse
+  population, where 88% of residents are foreign-born. Its success is largely
+  due to its open immigration policies, which attract many workers to help build
+  and run its thriving cities like Abu Dhabi and Dubai. Despite being a
+  dictatorship, the UAE offers its citizens a generous welfare state while
+  promoting a secular and tolerant society.
 ---
 
 ### Or, "Look upon the world's most open borders and rejoice!"

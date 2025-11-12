@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01k85se6rc8s6m5x10ax7zjbfa
 published_date: 2025-10-22
 saved_date: 2025-10-22T11:04:03.596000+00:00
 read_date: 2025-10-22T23:14:03.483000+00:00
-imported_date: 2025-11-12T17:12:31.600265+00:00
-summary: "Scott Alexander humorously maps Revelation’s symbols onto 2020s Bay Area AI companies and people. He argues Anthropic fits the Beast (seven heads, blasphemous names) while other labs match Daniel’s beasts. He suggests a Dragon-like Antichrist will be an individual who seizes power amid AI rivalries."
+imported_date: 2025-11-12T17:20:12.952235+00:00
+summary: >
+  Scott Alexander humorously maps Revelation’s symbols onto 2020s Bay Area AI
+  companies and people. He argues Anthropic fits the Beast (seven heads,
+  blasphemous names) while other labs match Daniel’s beasts. He suggests a
+  Dragon-like Antichrist will be an individual who seizes power amid AI
+  rivalries.
 ---
 
 ### Forecasting transformative AI using the Book of Revelation

@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01k2v7w1ptrxewkrg55gedreq4
 published_date: 2025-08-16
 saved_date: 2025-08-17T05:26:09.279000+00:00
 read_date: 2025-08-26T17:10:06.308000+00:00
-imported_date: 2025-11-12T17:12:31.698274+00:00
-summary: "The median rent in New York City is about $1,650, and roughly 75% of renters pay under $2,400. Most cheaper apartments are rent‑regulated, in public housing, or simply not listed, so they’re invisible in market searches. This traps tenants, shifts costs onto market‑rate renters, and the real fix is building far more housing, especially market‑rate units."
+imported_date: 2025-11-12T17:20:13.069046+00:00
+summary: >
+  The median rent in New York City is about $1,650, and roughly 75% of renters
+  pay under $2,400. Most cheaper apartments are rent‑regulated, in public
+  housing, or simply not listed, so they’re invisible in market searches. This
+  traps tenants, shifts costs onto market‑rate renters, and the real fix is
+  building far more housing, especially market‑rate units.
 ---
 
 ### Quick notes on why 75% of New Yorkers pay less than $2,400 for their

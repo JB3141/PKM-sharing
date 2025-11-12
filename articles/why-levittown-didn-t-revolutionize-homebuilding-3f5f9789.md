@@ -6,8 +6,14 @@ source_url: https://www.construction-physics.com/p/why-levittown-didnt-revolutio
 readwise_url: https://read.readwise.io/read/01j9cz3zknfzdw5qh73x7xfe4k
 saved_date: 2024-10-04T23:51:24.533000+00:00
 read_date: 2024-11-07T21:14:59.245000+00:00
-imported_date: 2025-11-12T17:12:32.305427+00:00
-summary: "Levitt and Sons revolutionized homebuilding in the 1940s and 1950s with efficient construction methods, building thousands of homes quickly. However, by the late 1970s, changing market conditions and strict regulations led to the company's decline, and it eventually went out of business in 2018. Despite its early success, Levitt's mass production model did not create a lasting change in the homebuilding industry."
+imported_date: 2025-11-12T17:20:14.039807+00:00
+summary: >
+  Levitt and Sons revolutionized homebuilding in the 1940s and 1950s with
+  efficient construction methods, building thousands of homes quickly. However,
+  by the late 1970s, changing market conditions and strict regulations led to
+  the company's decline, and it eventually went out of business in 2018. Despite
+  its early success, Levitt's mass production model did not create a lasting
+  change in the homebuilding industry.
 ---
 
 # Why Levittown Didn't Revolutionize Homebuilding

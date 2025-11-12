@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jvsqbas37e8zrvx7gvzy1151
 published_date: 2025-05-21
 saved_date: 2025-05-21T15:28:17.187000+00:00
 read_date: 2025-05-25T09:10:06.425000+00:00
-imported_date: 2025-11-12T17:12:31.963556+00:00
-summary: "JD Vance praises President Trump for successfully reducing illegal immigration and believes the administration has strong legal authority to enforce immigration laws. He defends controversial policies, arguing they are aimed at dealing with serious criminals while complying with American law. Vance also mentions changes in foreign aid and concerns about the economic impact of A.I., emphasizing a careful approach to these issues."
+imported_date: 2025-11-12T17:20:13.449590+00:00
+summary: >
+  JD Vance praises President Trump for successfully reducing illegal immigration
+  and believes the administration has strong legal authority to enforce
+  immigration laws. He defends controversial policies, arguing they are aimed at
+  dealing with serious criminals while complying with American law. Vance also
+  mentions changes in foreign aid and concerns about the economic impact of
+  A.I., emphasizing a careful approach to these issues.
 ---
 
 interesting times

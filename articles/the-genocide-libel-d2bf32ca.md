@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01k755eqv4hp6k4nt1ca1tfjz1
 published_date: 2025-10-09
 saved_date: 2025-10-09T18:59:07.748000+00:00
 read_date: 2025-10-11T19:22:01.967000+00:00
-imported_date: 2025-11-12T17:12:31.616417+00:00
-summary: "A BESA study and the author argue there is no evidence Israel seeks to commit genocide in Gaza; civilian deaths result largely from urban warfare and Hamas’s tactics. Hamas reportedly uses civilians as shields and inflates casualty figures for propaganda. This view accepts possible Israeli errors but says the overall campaign aims to defeat Hamas, not to destroy the Palestinian people."
+imported_date: 2025-11-12T17:20:12.965783+00:00
+summary: >
+  A BESA study and the author argue there is no evidence Israel seeks to commit
+  genocide in Gaza; civilian deaths result largely from urban warfare and
+  Hamas’s tactics. Hamas reportedly uses civilians as shields and inflates
+  casualty figures for propaganda. This view accepts possible Israeli errors but
+  says the overall campaign aims to defeat Hamas, not to destroy the Palestinian
+  people.
 ---
 
 Woman holds a sign saying 'Genocide is never justified' at a rally against the

@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jagej9dpwxdra2p6c709h3gn
 published_date: 2024-10-15
 saved_date: 2024-10-18T18:34:47.094000+00:00
 read_date: 2024-11-07T23:29:04.189000+00:00
-imported_date: 2025-11-12T17:12:32.294558+00:00
-summary: "The author reflects on their first trip to India, highlighting the country's vibrant culture and impressive attractions like the Taj Mahal and the Golden Temple. However, they express concern over the persistent poverty, child begging, and bureaucratic challenges that hinder its development. Despite these issues, the author remains optimistic about India's potential for growth and improvement."
+imported_date: 2025-11-12T17:20:14.021655+00:00
+summary: >
+  The author reflects on their first trip to India, highlighting the country's
+  vibrant culture and impressive attractions like the Taj Mahal and the Golden
+  Temple. However, they express concern over the persistent poverty, child
+  begging, and bureaucratic challenges that hinder its development. Despite
+  these issues, the author remains optimistic about India's potential for growth
+  and improvement.
 ---
 
 I’m back from my first trip to India, where I visited Mumbai, Delhi, Agra, and

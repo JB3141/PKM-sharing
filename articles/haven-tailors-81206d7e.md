@@ -7,8 +7,15 @@ readwise_url: https://read.readwise.io/read/01jmwwc27wjy0h1chwggsbeg2n
 published_date: 2025-02-21
 saved_date: 2025-02-24T21:03:54.620000+00:00
 read_date: 2025-03-10T08:40:13.614000+00:00
-imported_date: 2025-11-12T17:12:32.116188+00:00
-summary: "The story of Haven Reach explores a community built for those abandoned by society, focusing on its tailors and the insurance market that evolves around them. The main character reflects on the changing dynamics of their tailoring business as more residents arrive, revealing the complexities of communal insurance and personal desires. Amidst the bustling activity, the narrative questions the morality of insurance practices while highlighting the dreams and struggles of the town's citizens."
+imported_date: 2025-11-12T17:20:13.706934+00:00
+summary: >
+  The story of Haven Reach explores a community built for those abandoned by
+  society, focusing on its tailors and the insurance market that evolves around
+  them. The main character reflects on the changing dynamics of their tailoring
+  business as more residents arrive, revealing the complexities of communal
+  insurance and personal desires. Amidst the bustling activity, the narrative
+  questions the morality of insurance practices while highlighting the dreams
+  and struggles of the town's citizens.
 ---
 
 # 

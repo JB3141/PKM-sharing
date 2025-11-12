@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jb4wnm8gg0hp0xcbzgqca8ad
 published_date: 2024-10-26
 saved_date: 2024-10-26T17:06:05.199000+00:00
 read_date: 2024-11-03T11:52:15.116000+00:00
-imported_date: 2025-11-12T17:12:32.281672+00:00
-summary: "The author suggests that we can solve water scarcity in the American West by using solar-powered desalination to bring water to Nevada's high desert. By moving water from the coast and leveraging cheap energy, we could terraform select valleys and create new agricultural opportunities. This ambitious plan could significantly transform the region and generate substantial economic value."
+imported_date: 2025-11-12T17:20:14.001168+00:00
+summary: >
+  The author suggests that we can solve water scarcity in the American West by
+  using solar-powered desalination to bring water to Nevada's high desert. By
+  moving water from the coast and leveraging cheap energy, we could terraform
+  select valleys and create new agricultural opportunities. This ambitious plan
+  could significantly transform the region and generate substantial economic
+  value.
 ---
 
 Why is there almost nothing on the left hand side of the USA? Water scarcity!

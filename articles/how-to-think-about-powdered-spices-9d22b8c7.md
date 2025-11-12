@@ -6,8 +6,13 @@ source_url: https://indiancooking.substack.com/p/how-to-think-about-powdered-spi
 readwise_url: https://read.readwise.io/read/01j8s7gm2dwfp1hk2ftd401q9s
 saved_date: 2024-09-27T07:53:18.669000+00:00
 read_date: 2024-09-29T21:26:19.646000+00:00
-imported_date: 2025-11-12T17:12:32.307625+00:00
-summary: "To use powdered spices effectively, add them soon after the first bulky ingredient to prevent burning and enhance flavor. It’s important to cook the spices until they no longer taste raw, and using a generous amount helps ensure their presence in the dish. Remember, heating spices is crucial for releasing their full flavor, so avoid sprinkling them in at the end."
+imported_date: 2025-11-12T17:20:14.065756+00:00
+summary: >
+  To use powdered spices effectively, add them soon after the first bulky
+  ingredient to prevent burning and enhance flavor. It’s important to cook the
+  spices until they no longer taste raw, and using a generous amount helps
+  ensure their presence in the dish. Remember, heating spices is crucial for
+  releasing their full flavor, so avoid sprinkling them in at the end.
 ---
 
 #### Discover more from Improvisational Indian Cooking

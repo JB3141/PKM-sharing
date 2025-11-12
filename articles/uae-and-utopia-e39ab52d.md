@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jkvh6v1e2zg468htt726xqhd
 published_date: 2024-10-22
 saved_date: 2025-02-11T22:13:52.814000+00:00
 read_date: 2025-03-11T03:26:58.076000+00:00
-imported_date: 2025-11-12T17:12:32.177953+00:00
-summary: "In a recent debate, Bryan Caplan argued that open borders can greatly benefit humanity by reducing poverty and boosting economies, using the UAE as a successful example. His opponent, Sohrab Ahmari, focused on the negative impacts of immigration in America, but Caplan emphasized the significant gains for immigrants. Ultimately, Caplan won the debate by highlighting the positive outcomes of mass migration in the UAE and challenging Ahmari's criticisms."
+imported_date: 2025-11-12T17:20:13.817683+00:00
+summary: >
+  In a recent debate, Bryan Caplan argued that open borders can greatly benefit
+  humanity by reducing poverty and boosting economies, using the UAE as a
+  successful example. His opponent, Sohrab Ahmari, focused on the negative
+  impacts of immigration in America, but Caplan emphasized the significant gains
+  for immigrants. Ultimately, Caplan won the debate by highlighting the positive
+  outcomes of mass migration in the UAE and challenging Ahmari's criticisms.
 ---
 
 ### Reflections on my immigration debate with Sohrab Ahmari

@@ -7,8 +7,11 @@ readwise_url: https://read.readwise.io/read/01k11my6g13bd806bezraq103t
 published_date: 2025-05-20
 saved_date: 2025-07-25T20:38:34.240000+00:00
 read_date: 2025-07-27T06:22:24.833000+00:00
-imported_date: 2025-11-12T17:12:31.828878+00:00
-summary: "The article discusses the challenges of maintaining reliable electricity. It highlights the importance of a stable energy infrastructure. The author emphasizes the need for innovation to meet future energy demands."
+imported_date: 2025-11-12T17:20:13.261317+00:00
+summary: >
+  The article discusses the challenges of maintaining reliable electricity. It
+  highlights the importance of a stable energy infrastructure. The author
+  emphasizes the need for innovation to meet future energy demands.
 ---
 
 Put a bagel in a toaster oven and push a button. In a few seconds, heating

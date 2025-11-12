@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jhn721kf49gg3waz7fb6jh5n
 published_date: 2025-01-14
 saved_date: 2025-01-15T14:49:39.695000+00:00
 read_date: 2025-01-22T22:42:59.928000+00:00
-imported_date: 2025-11-12T17:12:32.233495+00:00
-summary: "Donald Trump often criticizes neoconservatives for their aggressive foreign policy but hires hardliners to work in his administration. Although he seems to use these hawks to support a more peaceful approach, they actually undermine his peace efforts. Trump's strategy has led to a group of warmongers shaping his views on foreign affairs rather than helping him pursue diplomacy."
+imported_date: 2025-11-12T17:20:13.919686+00:00
+summary: >
+  Donald Trump often criticizes neoconservatives for their aggressive foreign
+  policy but hires hardliners to work in his administration. Although he seems
+  to use these hawks to support a more peaceful approach, they actually
+  undermine his peace efforts. Trump's strategy has led to a group of warmongers
+  shaping his views on foreign affairs rather than helping him pursue diplomacy.
 ---
 
 ### How the once and future president dooms his own foreign policy

@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jtdwwmgjkc54f4d90jshd546
 published_date: 2025-04-26
 saved_date: 2025-05-04T14:58:32.082000+00:00
 read_date: 2025-06-26T23:19:07.650000+00:00
-imported_date: 2025-11-12T17:12:32.043114+00:00
-summary: "Teotihuacan, located northeast of Mexico City, is one of the oldest and greatest cities in the Americas. It was a major trade center known for its impressive pyramids, including the Pyramid of the Sun, and had a significant cultural impact throughout Mesoamerica. Unlike an empire, Teotihuacan thrived as a city-state that controlled trade without needing to conquer other regions."
+imported_date: 2025-11-12T17:20:13.578549+00:00
+summary: >
+  Teotihuacan, located northeast of Mexico City, is one of the oldest and
+  greatest cities in the Americas. It was a major trade center known for its
+  impressive pyramids, including the Pyramid of the Sun, and had a significant
+  cultural impact throughout Mesoamerica. Unlike an empire, Teotihuacan thrived
+  as a city-state that controlled trade without needing to conquer other
+  regions.
 ---
 
 The

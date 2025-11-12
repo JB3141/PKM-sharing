@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01j9rpyttmd7jjvf9tb3n1jf9h
 published_date: 2024-10-08
 saved_date: 2024-10-09T13:19:40.371000+00:00
 read_date: 2024-10-09T23:16:20.427000+00:00
-imported_date: 2025-11-12T17:12:32.296869+00:00
-summary: "The author argues that the climate movement simplified its message to focus solely on carbon dioxide, neglecting the complex role of aerosols. This oversimplification has led to confusion and a moral framework that views climate chaos as punishment for human sins against nature. The author calls for a more nuanced conversation about climate change that reflects the full scientific reality."
+imported_date: 2025-11-12T17:20:14.026603+00:00
+summary: >
+  The author argues that the climate movement simplified its message to focus
+  solely on carbon dioxide, neglecting the complex role of aerosols. This
+  oversimplification has led to confusion and a moral framework that views
+  climate chaos as punishment for human sins against nature. The author calls
+  for a more nuanced conversation about climate change that reflects the full
+  scientific reality.
 ---
 
 Ambiguity won’t fit on a protest placard

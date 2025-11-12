@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jtdwwzsmm73ppv5ecb17dz8b
 published_date: 2025-04-15
 saved_date: 2025-05-04T14:58:43.636000+00:00
 read_date: 2025-06-04T15:45:53.981000+00:00
-imported_date: 2025-11-12T17:12:32.032895+00:00
-summary: "New regulations in New York City have made it difficult for restaurants to maintain sidewalk cafes, reducing their numbers significantly since the pandemic. The new application process is complicated and costly, leaving only a small fraction of businesses able to apply for permits. Many residents and businesses support sidewalk cafes, believing they should be allowed more easily if they meet basic health and safety standards."
+imported_date: 2025-11-12T17:20:13.559607+00:00
+summary: >
+  New regulations in New York City have made it difficult for restaurants to
+  maintain sidewalk cafes, reducing their numbers significantly since the
+  pandemic. The new application process is complicated and costly, leaving only
+  a small fraction of businesses able to apply for permits. Many residents and
+  businesses support sidewalk cafes, believing they should be allowed more
+  easily if they meet basic health and safety standards.
 ---
 
 # [NYCuriosity](https://nycuriosity.substack.com/)

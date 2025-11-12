@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jjydn7qy8tx9tps6zgg4f785
 published_date: 2025-01-29
 saved_date: 2025-01-31T14:53:51.742000+00:00
 read_date: 2025-03-08T23:58:07.766000+00:00
-imported_date: 2025-11-12T17:12:32.196990+00:00
-summary: "Freddie deBoer argues that the hype surrounding artificial intelligence (AI) is exaggerated and out of touch with reality. He compares AI to essential inventions like plumbing, emphasizing that AI mainly automates minor tasks without significantly improving our lives. Ultimately, he believes that the focus should be on more impactful technologies, such as biomedical advancements, rather than on AI."
+imported_date: 2025-11-12T17:20:13.861194+00:00
+summary: >
+  Freddie deBoer argues that the hype surrounding artificial intelligence (AI)
+  is exaggerated and out of touch with reality. He compares AI to essential
+  inventions like plumbing, emphasizing that AI mainly automates minor tasks
+  without significantly improving our lives. Ultimately, he believes that the
+  focus should be on more impactful technologies, such as biomedical
+  advancements, rather than on AI.
 ---
 
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)

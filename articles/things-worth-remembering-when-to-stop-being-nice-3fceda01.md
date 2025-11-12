@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jwqpdqnyta0dv46499y3j5zz
 published_date: 2025-06-01
 saved_date: 2025-06-02T06:49:20.318000+00:00
 read_date: 2025-06-04T11:25:54.683000+00:00
-imported_date: 2025-11-12T17:12:31.891110+00:00
-summary: "Spencer Klavan discusses the importance of knowing when to be nice and when to stand your ground, drawing inspiration from the movie \"Road House.\" He emphasizes that kindness should not make people vulnerable to manipulation or cruelty, and that true strength lies in maintaining self-control and responding with goodness instead of anger. Ultimately, Klavan advocates for a balance: \"Be nice. Until it’s time. . . to not be nice.\""
+imported_date: 2025-11-12T17:20:13.352168+00:00
+summary: >
+  Spencer Klavan discusses the importance of knowing when to be nice and when to
+  stand your ground, drawing inspiration from the movie "Road House." He
+  emphasizes that kindness should not make people vulnerable to manipulation or
+  cruelty, and that true strength lies in maintaining self-control and
+  responding with goodness instead of anger. Ultimately, Klavan advocates for a
+  balance: "Be nice. Until it’s time. . . to not be nice."
 ---
 
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)[Upgrade](https://www.thefp.com/subscribe?utm_source=menu&simple=true&next=https%3A%2F%2Fwww.thefp.com%2Fp%2Fthings-

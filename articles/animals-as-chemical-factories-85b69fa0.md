@@ -7,8 +7,12 @@ readwise_url: https://read.readwise.io/read/01jvz99ezdy3x7z3adttrkjvdd
 published_date: 2025-05-23
 saved_date: 2025-05-23T19:18:02.477000+00:00
 read_date: 2025-08-16T14:20:20.947000+00:00
-imported_date: 2025-11-12T17:12:31.927320+00:00
-summary: "Biotechnology allows scientists to create medicines like insulin using engineered bacteria instead of animals. This method is more efficient and ethical, as it reduces reliance on animal products. However, some vaccines and antibodies are still made from animals due to cost and complexity."
+imported_date: 2025-11-12T17:20:13.396482+00:00
+summary: >
+  Biotechnology allows scientists to create medicines like insulin using
+  engineered bacteria instead of animals. This method is more efficient and
+  ethical, as it reduces reliance on animal products. However, some vaccines and
+  antibodies are still made from animals due to cost and complexity.
 ---
 
 # [The Works in Progress Newsletter](https://www.worksinprogress.news/)

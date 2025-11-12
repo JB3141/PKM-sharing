@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jf07hdbmy5y4wpa8fvmafn5b
 published_date: 2024-12-11
 saved_date: 2024-12-13T14:42:36.532000+00:00
 read_date: 2024-12-18T22:07:44.364000+00:00
-imported_date: 2025-11-12T17:12:32.259820+00:00
-summary: "The soundtrack of Sid Meier's Civilization deeply connects players to the history and cultures of empire-building. Composers like Christopher Tin and Hans Zimmer create music that not only enhances gameplay but also invites reflection on progress and legacy. Ultimately, this music challenges us to consider the ethical implications of our decisions and the stories we build."
+imported_date: 2025-11-12T17:20:13.964534+00:00
+summary: >
+  The soundtrack of Sid Meier's Civilization deeply connects players to the
+  history and cultures of empire-building. Composers like Christopher Tin and
+  Hans Zimmer create music that not only enhances gameplay but also invites
+  reflection on progress and legacy. Ultimately, this music challenges us to
+  consider the ethical implications of our decisions and the stories we build.
 ---
 
 ### The Music of Sid Meier's Civilization

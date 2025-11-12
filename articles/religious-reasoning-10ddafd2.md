@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jwdfrc54z753z77n383jfjym
 published_date: 2025-05-28
 saved_date: 2025-05-29T07:40:24.611000+00:00
 read_date: 2025-06-04T14:30:34.335000+00:00
-imported_date: 2025-11-12T17:12:31.912088+00:00
-summary: "Ross Douthat's book, *Believe: Why Everyone Should Be Religious*, argues that belief in God is beneficial for society and individuals. Despite a history of decline in religious adherence, recent trends show some revival, especially among younger generations. Douthat presents strong arguments for religion, including the fine-tuning of the universe, but his claims are critiqued for oversimplifying complex philosophical issues."
+imported_date: 2025-11-12T17:20:13.378054+00:00
+summary: >
+  Ross Douthat's book, *Believe: Why Everyone Should Be Religious*, argues that
+  belief in God is beneficial for society and individuals. Despite a history of
+  decline in religious adherence, recent trends show some revival, especially
+  among younger generations. Douthat presents strong arguments for religion,
+  including the fine-tuning of the universe, but his claims are critiqued for
+  oversimplifying complex philosophical issues.
 ---
 
 Ross Douthat speaking to Ezra Klein about his new book, Believe: Why Everyone

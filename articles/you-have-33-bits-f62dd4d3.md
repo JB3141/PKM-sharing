@@ -7,10 +7,13 @@ readwise_url: https://read.readwise.io/read/01k4wjx5bn1528m7ckyd3shqk1
 published_date: 2025-09-10
 saved_date: 2025-09-11T14:29:38.293000+00:00
 read_date: 2025-09-15T23:59:10.638000+00:00
-imported_date: 2025-11-12T17:12:31.661539+00:00
-summary: "Dating is mostly selection — you have limited \"bits\" to narrow a huge pool to one partner.  
-Easy filters (age, location, height) use bits fast; deep traits (values, curiosity, character) take time to find.  
-Spend bits on complementarities: be your real self, do the hard work first, and join communities that pre‑select who you want."
+imported_date: 2025-11-12T17:20:13.020261+00:00
+summary: >
+  Dating is mostly selection — you have limited "bits" to narrow a huge pool to
+  one partner. Easy filters (age, location, height) use bits fast; deep traits
+  (values, curiosity, character) take time to find. Spend bits on
+  complementarities: be your real self, do the hard work first, and join
+  communities that pre‑select who you want.
 ---
 
 ### All the work of dating is selection. If you don't do it, it will be done to

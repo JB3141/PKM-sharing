@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jg7q0j0jpn4fn7089ptffdf0
 published_date: 2011-10-27
 saved_date: 2024-12-28T22:43:24.306000+00:00
 read_date: 2024-12-29T23:09:00.535000+00:00
-imported_date: 2025-11-12T17:12:32.242776+00:00
-summary: "The author laments the decline in society's ability to achieve significant innovations like those seen in the past. He highlights the importance of taking risks and accepting failure in order to drive true innovation forward. The text calls for a shift towards a more optimistic and practical approach to inspiring groundbreaking advancements in science and engineering."
+imported_date: 2025-11-12T17:20:13.937805+00:00
+summary: >
+  The author laments the decline in society's ability to achieve significant
+  innovations like those seen in the past. He highlights the importance of
+  taking risks and accepting failure in order to drive true innovation forward.
+  The text calls for a shift towards a more optimistic and practical approach to
+  inspiring groundbreaking advancements in science and engineering.
 ---
 
 ## My lifespan encompasses the era when the United States of America was capable

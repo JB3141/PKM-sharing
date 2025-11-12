@@ -6,8 +6,11 @@ source_url: http://gnosis.org/library/actthom.htm
 readwise_url: https://read.readwise.io/read/01jmwgchpnep4gakcey2zqn1wd
 saved_date: 2025-02-24T17:34:27.541000+00:00
 read_date: 2025-02-27T15:23:36.894000+00:00
-imported_date: 2025-11-12T17:12:32.161448+00:00
-summary: "\"The Acts of Thomas\" is an early Christian text attributed to the Apostle Thomas. It tells the story of his missionary journeys and the miracles he performed. The text emphasizes faith and the transformative power of belief."
+imported_date: 2025-11-12T17:20:13.788330+00:00
+summary: >
+  "The Acts of Thomas" is an early Christian text attributed to the Apostle
+  Thomas. It tells the story of his missionary journeys and the miracles he
+  performed. The text emphasizes faith and the transformative power of belief.
 ---
 
 |  

@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jbansn8fwbrrfz3jwa010046
 published_date: 2024-10-28
 saved_date: 2024-10-28T23:01:23.855000+00:00
 read_date: 2024-10-29T12:57:37.005000+00:00
-imported_date: 2025-11-12T17:12:32.274716+00:00
-summary: "Some Republicans believe that Democrats are using immigration to manipulate elections and turn red states blue. However, many experts argue there is no conspiracy and that the impact of new immigrants on voting trends is complex and uncertain. The debate continues, with strong feelings and fears about immigration affecting political discourse in America."
+imported_date: 2025-11-12T17:20:13.988073+00:00
+summary: >
+  Some Republicans believe that Democrats are using immigration to manipulate
+  elections and turn red states blue. However, many experts argue there is no
+  conspiracy and that the impact of new immigrants on voting trends is complex
+  and uncertain. The debate continues, with strong feelings and fears about
+  immigration affecting political discourse in America.
 ---
 
 Immigrants from Guinea enter Lukeville, Arizona, after crossing the U.S.-Mexico

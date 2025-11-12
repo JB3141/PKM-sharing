@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jkgv8kjzgshfr4c9zz5jp99r
 published_date: 2025-02-07
 saved_date: 2025-02-07T18:37:57.727000+00:00
 read_date: 2025-03-11T03:26:39.590000+00:00
-imported_date: 2025-11-12T17:12:32.188684+00:00
-summary: "America’s air-traffic control system is outdated and poorly managed, leading to safety risks like recent near-collisions. The system still relies on old technology, such as paper flight strips, while other countries use advanced methods. Reform efforts have stalled due to political opposition, but there is hope for change to improve safety and efficiency."
+imported_date: 2025-11-12T17:20:13.845365+00:00
+summary: >
+  America’s air-traffic control system is outdated and poorly managed, leading
+  to safety risks like recent near-collisions. The system still relies on old
+  technology, such as paper flight strips, while other countries use advanced
+  methods. Reform efforts have stalled due to political opposition, but there is
+  hope for change to improve safety and efficiency.
 ---
 
 [Newsletters](https://www.thefp.com/newsletters)[Sign

@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01k65wvqhwxhmte0xq7nafcfmb
 published_date: 2025-09-26
 saved_date: 2025-09-27T15:32:28.860000+00:00
 read_date: 2025-10-11T19:08:19.017000+00:00
-imported_date: 2025-11-12T17:12:31.630703+00:00
-summary: "The author went to Ukraine after the 2022 invasion and thought about joining the many foreign volunteers. He found a strongly patriotic society, lots of well-meaning but chaotic NGOs, and a mix of professional and amateur fighters. Frontline life was gritty and dangerous, leaving him awed by Ukrainian courage and shaken by the human cost."
+imported_date: 2025-11-12T17:20:12.981012+00:00
+summary: >
+  The author went to Ukraine after the 2022 invasion and thought about joining
+  the many foreign volunteers. He found a strongly patriotic society, lots of
+  well-meaning but chaotic NGOs, and a mix of professional and amateur fighters.
+  Frontline life was gritty and dangerous, leaving him awed by Ukrainian courage
+  and shaken by the human cost.
 ---
 
 ### Finalist #13 in the Review Contest

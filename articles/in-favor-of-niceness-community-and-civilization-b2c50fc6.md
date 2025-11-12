@@ -7,8 +7,16 @@ readwise_url: https://read.readwise.io/read/01k2zeqcfjq2cc90agp2q2d4f1
 published_date: 2014-02-23
 saved_date: 2025-08-18T20:42:54.322000+00:00
 read_date: 2025-08-26T16:56:08.404000+00:00
-imported_date: 2025-11-12T17:12:31.693836+00:00
-summary: "In this document, the author argues in favor of kindness, community, and civilization in discussions and debates. They criticize the notion of using lies and insults to enforce preferred social norms, instead advocating for honest and rational discussion. The author also highlights the importance of reciprocal communitarianism and creating a walled garden of people who want to discuss things charitably and compassionately. Overall, the author defends the principle of \"It is not okay to use lies, insults, and harassment against people, even if it would help you enforce your preferred social norms.\""
+imported_date: 2025-11-12T17:20:13.063202+00:00
+summary: >
+  In this document, the author argues in favor of kindness, community, and
+  civilization in discussions and debates. They criticize the notion of using
+  lies and insults to enforce preferred social norms, instead advocating for
+  honest and rational discussion. The author also highlights the importance of
+  reciprocal communitarianism and creating a walled garden of people who want to
+  discuss things charitably and compassionately. Overall, the author defends the
+  principle of "It is not okay to use lies, insults, and harassment against
+  people, even if it would help you enforce your preferred social norms."
 ---
 
 _[Content warning: Discussion of social justice, discussion of violence,

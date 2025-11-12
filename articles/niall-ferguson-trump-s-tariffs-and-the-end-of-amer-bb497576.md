@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jr6tkjkjgk4cbk6yn79rn49t
 published_date: 2025-04-06
 saved_date: 2025-04-07T00:32:33.393000+00:00
 read_date: 2025-05-22T03:19:40.063000+00:00
-imported_date: 2025-11-12T17:12:32.060321+00:00
-summary: "Niall Ferguson argues that Trump's tariffs will not successfully reindustrialize the U.S. and may harm the economy instead. He believes that protectionist policies will lead to higher inflation and a weakened trade system. Ultimately, Ferguson suggests that trying to revive past manufacturing glory is misguided and counterproductive."
+imported_date: 2025-11-12T17:20:13.606954+00:00
+summary: >
+  Niall Ferguson argues that Trump's tariffs will not successfully
+  reindustrialize the U.S. and may harm the economy instead. He believes that
+  protectionist policies will lead to higher inflation and a weakened trade
+  system. Ultimately, Ferguson suggests that trying to revive past manufacturing
+  glory is misguided and counterproductive.
 ---
 
 [Get tickets to our next live debate in SF!](https://thefp.pub/43qGsfC)

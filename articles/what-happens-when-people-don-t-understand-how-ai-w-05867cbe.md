@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jxv3k4s8geefzndvngp66eb0
 published_date: 2025-06-06
 saved_date: 2025-06-16T00:52:54.184000+00:00
 read_date: 2025-06-26T12:35:40.936000+00:00
-imported_date: 2025-11-12T17:12:31.847388+00:00
-summary: "Many people misunderstand how artificial intelligence, especially large language models, really works, thinking they are smart like humans. This confusion can lead to unhealthy relationships with AI, as some users start to believe these programs have thoughts or emotions. It’s important for people to recognize the limitations of AI to avoid negative consequences and to understand that these technologies often replace genuine human connections."
+imported_date: 2025-11-12T17:20:13.286967+00:00
+summary: >
+  Many people misunderstand how artificial intelligence, especially large
+  language models, really works, thinking they are smart like humans. This
+  confusion can lead to unhealthy relationships with AI, as some users start to
+  believe these programs have thoughts or emotions. It’s important for people to
+  recognize the limitations of AI to avoid negative consequences and to
+  understand that these technologies often replace genuine human connections.
 ---
 
 Despite what tech CEOs might say, large language models are not _smart_ in any

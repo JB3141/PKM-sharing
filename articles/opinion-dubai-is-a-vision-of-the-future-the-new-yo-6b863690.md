@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jp368h19ysexbvbt1wx0kqm6
 published_date: 2025-03-11
 saved_date: 2025-03-11T18:07:52.873000+00:00
 read_date: 2025-03-13T09:10:29.458000+00:00
-imported_date: 2025-11-12T17:12:32.069799+00:00
-summary: "Dubai is becoming a new destination for skilled migrants from Africa, Asia, and Latin America, offering opportunities that many feel are unavailable in the West. The city is changing its immigration policies to welcome talented individuals, allowing them to build long-term lives there. As a result, many are choosing Dubai over traditional Western countries for work and a better quality of life."
+imported_date: 2025-11-12T17:20:13.625189+00:00
+summary: >
+  Dubai is becoming a new destination for skilled migrants from Africa, Asia,
+  and Latin America, offering opportunities that many feel are unavailable in
+  the West. The city is changing its immigration policies to welcome talented
+  individuals, allowing them to build long-term lives there. As a result, many
+  are choosing Dubai over traditional Western countries for work and a better
+  quality of life.
 ---
 
 Lydia Polgreen

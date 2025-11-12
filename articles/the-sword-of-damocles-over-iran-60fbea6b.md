@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jan0y8e6qgmwpg18z6ms88rt
 published_date: 2024-10-14
 saved_date: 2024-10-20T13:12:51.398000+00:00
 read_date: 2024-11-05T04:09:57.782000+00:00
-imported_date: 2025-11-12T17:12:32.282689+00:00
-summary: "On October 1, Iran launched missiles targeting Israel, but they caused no serious damage and no casualties. The U.S. is sending advanced missile defense systems to help Israel prepare for future attacks. Israel is delaying its response due to ongoing discussions with the U.S. about how to handle the situation."
+imported_date: 2025-11-12T17:20:14.002864+00:00
+summary: >
+  On October 1, Iran launched missiles targeting Israel, but they caused no
+  serious damage and no casualties. The U.S. is sending advanced missile defense
+  systems to help Israel prepare for future attacks. Israel is delaying its
+  response due to ongoing discussions with the U.S. about how to handle the
+  situation.
 ---
 
 Central Israel. 2 Oct 2024. A man inspects a building that was destroyed by an

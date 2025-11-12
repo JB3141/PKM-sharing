@@ -7,8 +7,12 @@ readwise_url: https://read.readwise.io/read/01k1dz9cjx2w7afaabt338a3p4
 published_date: 2025-07-29
 saved_date: 2025-07-30T15:30:19.869000+00:00
 read_date: 2025-07-30T20:00:38.200000+00:00
-imported_date: 2025-11-12T17:12:31.806291+00:00
-summary: "Spite is a hidden but powerful force that drives people to create excellent work aimed at one specific target. It turns feelings of rejection into energy for achieving something technically superior and lasting. This secret motivation often shapes great art, even if the artist never reveals it."
+imported_date: 2025-11-12T17:20:13.227456+00:00
+summary: >
+  Spite is a hidden but powerful force that drives people to create excellent
+  work aimed at one specific target. It turns feelings of rejection into energy
+  for achieving something technically superior and lasting. This secret
+  motivation often shapes great art, even if the artist never reveals it.
 ---
 
 # [Anecdotal Value](https://hollisrobbinsanecdotal.substack.com/)

@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jwqewv0hvq3jek0cw9phgv12
 published_date: 2020-07-15
 saved_date: 2025-06-02T04:37:46.641000+00:00
 read_date: 2025-06-03T17:26:38.595000+00:00
-imported_date: 2025-11-12T17:12:31.897156+00:00
-summary: "Turkish President Erdoğan announced that the Hagia Sophia would be converted from a museum back into a mosque, leading to widespread international condemnation. The Hagia Sophia has been a significant symbol for over 1,500 years, representing both sacred and secular ideals across different empires. Its transformation reflects a shift away from the secular legacy established by Mustafa Kemal Atatürk in the early 20th century."
+imported_date: 2025-11-12T17:20:13.360571+00:00
+summary: >
+  Turkish President Erdoğan announced that the Hagia Sophia would be converted
+  from a museum back into a mosque, leading to widespread international
+  condemnation. The Hagia Sophia has been a significant symbol for over 1,500
+  years, representing both sacred and secular ideals across different empires.
+  Its transformation reflects a shift away from the secular legacy established
+  by Mustafa Kemal Atatürk in the early 20th century.
 ---
 
 ## Sign up for Quillette

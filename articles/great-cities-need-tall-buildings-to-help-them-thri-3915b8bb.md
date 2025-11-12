@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jepavqfryhra11520qcx26rf
 published_date: 2024-05-13
 saved_date: 2024-12-09T18:28:15.992000+00:00
 read_date: 2024-12-10T21:37:16.651000+00:00
-imported_date: 2025-11-12T17:12:32.262488+00:00
-summary: "Tall buildings, like skyscrapers, are essential for the success and growth of cities, as they maximize land use and support economic activity. Despite some criticism, urban areas benefit from high-rise construction by accommodating more people and businesses in a limited space. To enhance city life, it's important to balance skyscraper development with good urban planning and environmental policies."
+imported_date: 2025-11-12T17:20:13.968934+00:00
+summary: >
+  Tall buildings, like skyscrapers, are essential for the success and growth of
+  cities, as they maximize land use and support economic activity. Despite some
+  criticism, urban areas benefit from high-rise construction by accommodating
+  more people and businesses in a limited space. To enhance city life, it's
+  important to balance skyscraper development with good urban planning and
+  environmental policies.
 ---
 
 # ["Great cities need tall buildings to help them

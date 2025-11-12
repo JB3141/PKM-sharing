@@ -7,10 +7,12 @@ readwise_url: https://read.readwise.io/read/01k3c5jjz92945h7hp4ph9d3vz
 published_date: 2025-08-22
 saved_date: 2025-08-23T19:13:07.561000+00:00
 read_date: 2025-08-25T13:18:33.144000+00:00
-imported_date: 2025-11-12T17:12:31.681254+00:00
-summary: "FIRE long criticized progressive campus culture and defended conservatives and other dissenters.  
-Recently it has also defended universities like Harvard against the Trump administration, saying it protects free speech for everyone.  
-That stance has made strange allies and drawn both praise and criticism."
+imported_date: 2025-11-12T17:20:13.046418+00:00
+summary: >
+  FIRE long criticized progressive campus culture and defended conservatives and
+  other dissenters. Recently it has also defended universities like Harvard
+  against the Trump administration, saying it protects free speech for everyone.
+  That stance has made strange allies and drawn both praise and criticism.
 ---
 
 The Foundation for Individual Rights and Expression has long been a critic of

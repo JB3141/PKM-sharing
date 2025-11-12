@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jn3c1v18h1g2bxny0d696mbh
 published_date: 2025-01-01
 saved_date: 2025-02-27T09:33:23.368000+00:00
 read_date: 2025-02-27T14:36:42.588000+00:00
-imported_date: 2025-11-12T17:12:32.111209+00:00
-summary: "Singapore has a unique political economy where a single party dominates elections despite implementing policies that would be unpopular elsewhere. This situation is not due to a dictatorship but rather a combination of voter loyalty and a preference for economic reasoning. Ultimately, Singapore's case challenges traditional views of democracy and suggests that similar dynamics may exist in other democracies."
+imported_date: 2025-11-12T17:20:13.698294+00:00
+summary: >
+  Singapore has a unique political economy where a single party dominates
+  elections despite implementing policies that would be unpopular elsewhere.
+  This situation is not due to a dictatorship but rather a combination of voter
+  loyalty and a preference for economic reasoning. Ultimately, Singapore's case
+  challenges traditional views of democracy and suggests that similar dynamics
+  may exist in other democracies.
 ---
 
 _ETHOS Issue 06, July 2009_

@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jmmehjjesr58c9vm64pkm8kv
 published_date: 2023-06-01
 saved_date: 2025-02-21T14:28:19.662000+00:00
 read_date: 2025-02-22T20:30:39.279000+00:00
-imported_date: 2025-11-12T17:12:32.175935+00:00
-summary: "The emphasis on diversity over competency in organizations is leading to a decline in overall performance and quality. As diversity becomes prioritized, qualified individuals are often overlooked, causing frustration and disengagement among competent employees. This trend threatens the stability and effectiveness of complex systems in society."
+imported_date: 2025-11-12T17:20:13.814647+00:00
+summary: >
+  The emphasis on diversity over competency in organizations is leading to a
+  decline in overall performance and quality. As diversity becomes prioritized,
+  qualified individuals are often overlooked, causing frustration and
+  disengagement among competent employees. This trend threatens the stability
+  and effectiveness of complex systems in society.
 ---
 
 Ilya Mirnyy/Firefighter in field, 2020

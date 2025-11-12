@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jb9h3sv980an73mfh7d5edpt
 published_date: 2017-03-08
 saved_date: 2024-10-28T12:20:18.921000+00:00
 read_date: 2024-11-07T23:23:29.686000+00:00
-imported_date: 2025-11-12T17:12:32.276840+00:00
-summary: "Five hundred years ago, China had the world's largest navy but chose to destroy it due to fears of trade and the rising power of merchants. This decision led to a long period of isolation and missed opportunities for global influence. Today, parallels are drawn between this historical moment and current trends in the West towards protectionism and trade barriers."
+imported_date: 2025-11-12T17:20:13.991284+00:00
+summary: >
+  Five hundred years ago, China had the world's largest navy but chose to
+  destroy it due to fears of trade and the rising power of merchants. This
+  decision led to a long period of isolation and missed opportunities for global
+  influence. Today, parallels are drawn between this historical moment and
+  current trends in the West towards protectionism and trade barriers.
 ---
 
 ##

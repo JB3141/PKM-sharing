@@ -7,10 +7,13 @@ readwise_url: https://read.readwise.io/read/01k2n59ky2yjggfarqa7tqwfdv
 published_date: 2025-08-14
 saved_date: 2025-08-14T20:45:41.698000+00:00
 read_date: 2025-08-15T12:04:49.682000+00:00
-imported_date: 2025-11-12T17:12:31.737217+00:00
-summary: "Amyloid builds up for 15–20 years but the pattern of brain damage and symptoms matches tau more closely.  
-Many studies show amyloid triggers tau to spread, so removing amyloid early would likely prevent most tau and symptoms, while late treatment only slows decline.  
-Genetic, animal, biomarker, and drug evidence therefore support the amyloid → tau → neurodegeneration model."
+imported_date: 2025-11-12T17:20:13.122633+00:00
+summary: >
+  Amyloid builds up for 15–20 years but the pattern of brain damage and symptoms
+  matches tau more closely. Many studies show amyloid triggers tau to spread, so
+  removing amyloid early would likely prevent most tau and symptoms, while late
+  treatment only slows decline. Genetic, animal, biomarker, and drug evidence
+  therefore support the amyloid → tau → neurodegeneration model.
 ---
 
 ### A guest post by David Schneider-Joseph

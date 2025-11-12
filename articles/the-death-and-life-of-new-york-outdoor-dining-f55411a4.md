@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jf2q4gr030q8fbzd5g1cvfyp
 published_date: 2024-12-14
 saved_date: 2024-12-14T13:53:40.096000+00:00
 read_date: 2024-12-18T22:06:54.073000+00:00
-imported_date: 2025-11-12T17:12:32.256526+00:00
-summary: "New York City's outdoor dining experiment, which thrived during the pandemic, has ended due to new regulations and fees. The new program, Dining Out NYC, imposes strict rules and costs that may hurt small restaurants and reduce outdoor dining options. This shift highlights the tension between city regulations and innovative solutions for businesses."
+imported_date: 2025-11-12T17:20:13.959374+00:00
+summary: >
+  New York City's outdoor dining experiment, which thrived during the pandemic,
+  has ended due to new regulations and fees. The new program, Dining Out NYC,
+  imposes strict rules and costs that may hurt small restaurants and reduce
+  outdoor dining options. This shift highlights the tension between city
+  regulations and innovative solutions for businesses.
 ---
 
 On November 30, one of the COVID-19 pandemic's few positive influences on New

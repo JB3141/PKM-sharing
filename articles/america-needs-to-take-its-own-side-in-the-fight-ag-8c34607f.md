@@ -7,8 +7,12 @@ readwise_url: https://read.readwise.io/read/01jg5eqawr95ds0bczy1dmn1y2
 published_date: 2024-11-23
 saved_date: 2024-12-28T01:40:04.631000+00:00
 read_date: 2024-12-31T16:58:08.626000+00:00
-imported_date: 2025-11-12T17:12:32.243650+00:00
-summary: "The United States should take action against the Houthis, who have become a stronger military force with support from Iran and China. The group poses a significant threat to maritime security and global trade. Additionally, there are signs that the Houthis are expanding their influence into Somalia."
+imported_date: 2025-11-12T17:20:13.939248+00:00
+summary: >
+  The United States should take action against the Houthis, who have become a
+  stronger military force with support from Iran and China. The group poses a
+  significant threat to maritime security and global trade. Additionally, there
+  are signs that the Houthis are expanding their influence into Somalia.
 ---
 
 Protesters, mainly Houthi supporters, shout slogans as they rally to show

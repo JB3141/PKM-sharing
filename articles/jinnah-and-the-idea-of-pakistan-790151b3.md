@@ -7,10 +7,12 @@ readwise_url: https://read.readwise.io/read/01k2n5btsh2bcrbvymf7jnxa8p
 published_date: 2025-08-13
 saved_date: 2025-08-14T20:46:54.257000+00:00
 read_date: 2025-08-15T12:01:28.787000+00:00
-imported_date: 2025-11-12T17:12:31.714260+00:00
-summary: "Jinnah began as a leading Indian nationalist who wanted Hindu–Muslim unity.  
-He grew disillusioned with Gandhi and Congress and feared Hindu majoritarian rule.  
-He then led the demand for Pakistan and remains a revered founder in Pakistan but a controversial figure in India."
+imported_date: 2025-11-12T17:20:13.090421+00:00
+summary: >
+  Jinnah began as a leading Indian nationalist who wanted Hindu–Muslim unity. He
+  grew disillusioned with Gandhi and Congress and feared Hindu majoritarian
+  rule. He then led the demand for Pakistan and remains a revered founder in
+  Pakistan but a controversial figure in India.
 ---
 
 Muhammad

@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jtdwwvp25qsrqnaqc7nkwkav
 published_date: 2025-04-24
 saved_date: 2025-05-04T14:58:39.425000+00:00
 read_date: 2025-05-22T03:09:35.261000+00:00
-imported_date: 2025-11-12T17:12:32.036342+00:00
-summary: "Federal regulations have increasingly controlled universities due to past progressive efforts, leading to unintended consequences. This control allows the government to threaten funding based on individual departments' actions, which can stifle autonomy and open debates on campuses. The original push for strong civil rights laws has come back to challenge the very institutions that sought to benefit from them."
+imported_date: 2025-11-12T17:20:13.566104+00:00
+summary: >
+  Federal regulations have increasingly controlled universities due to past
+  progressive efforts, leading to unintended consequences. This control allows
+  the government to threaten funding based on individual departments' actions,
+  which can stifle autonomy and open debates on campuses. The original push for
+  strong civil rights laws has come back to challenge the very institutions that
+  sought to benefit from them.
 ---
 
 The main entrance to the campus of Grove City College in...

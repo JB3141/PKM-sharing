@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jvd56cs53t3fcrbze204d831
 published_date: 2025-05-16
 saved_date: 2025-05-16T18:20:07.845000+00:00
 read_date: 2025-05-22T02:59:59.956000+00:00
-imported_date: 2025-11-12T17:12:31.967240+00:00
-summary: "Francis Fukuyama emphasizes that the world of liberal democracy is facing challenges and that the hope for its future should not be abandoned. He reflects on Poland's journey to democracy and the need to resist rising authoritarianism together. Fukuyama urges citizens to appreciate and protect their democratic freedoms, especially in light of recent political changes."
+imported_date: 2025-11-12T17:20:13.454832+00:00
+summary: >
+  Francis Fukuyama emphasizes that the world of liberal democracy is facing
+  challenges and that the hope for its future should not be abandoned. He
+  reflects on Poland's journey to democracy and the need to resist rising
+  authoritarianism together. Fukuyama urges citizens to appreciate and protect
+  their democratic freedoms, especially in light of recent political changes.
 ---
 
 # 

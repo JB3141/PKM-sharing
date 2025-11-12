@@ -7,8 +7,12 @@ readwise_url: https://read.readwise.io/read/01k1x9f6dz1h3y9bptegyya3j4
 published_date: 2025-08-01
 saved_date: 2025-08-05T14:16:52.415000+00:00
 read_date: 2025-08-16T12:52:36.363000+00:00
-imported_date: 2025-11-12T17:12:31.790381+00:00
-summary: "Joan of Arc was a peasant girl who inspired French troops to fight and win against the English. Her leadership changed the army's behavior, helping them succeed without magic or training. The stories about her are mixed with legend, and much of the original evidence is hard to read today."
+imported_date: 2025-11-12T17:20:13.201521+00:00
+summary: >
+  Joan of Arc was a peasant girl who inspired French troops to fight and win
+  against the English. Her leadership changed the army's behavior, helping them
+  succeed without magic or training. The stories about her are mixed with
+  legend, and much of the original evidence is hard to read today.
 ---
 
 # [Astral Codex Ten](https://www.astralcodexten.com/)

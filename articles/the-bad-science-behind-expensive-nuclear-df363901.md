@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jw91gyfye79df4mpcn4em4pd
 published_date: 2025-05-27
 saved_date: 2025-05-27T14:14:43.453000+00:00
 read_date: 2025-08-16T13:50:00.961000+00:00
-imported_date: 2025-11-12T17:12:31.915292+00:00
-summary: "The article discusses how new regulations on nuclear power in the U.S. may be based on a controversial hypothesis called Linear No Threshold (LNT), which suggests any exposure to radiation increases cancer risk. This assumption leads to costly and unnecessary safety requirements that make nuclear energy expensive. Critics argue that these regulations are unscientific and hinder the development of affordable nuclear power."
+imported_date: 2025-11-12T17:20:13.380272+00:00
+summary: >
+  The article discusses how new regulations on nuclear power in the U.S. may be
+  based on a controversial hypothesis called Linear No Threshold (LNT), which
+  suggests any exposure to radiation increases cancer risk. This assumption
+  leads to costly and unnecessary safety requirements that make nuclear energy
+  expensive. Critics argue that these regulations are unscientific and hinder
+  the development of affordable nuclear power.
 ---
 
 _Today we released the first article from our next issue, Issue 19, of which the

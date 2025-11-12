@@ -7,8 +7,15 @@ readwise_url: https://read.readwise.io/read/01jxb1y9s46n0hjgh50pk9hn34
 published_date: 2025-06-09
 saved_date: 2025-06-09T19:16:11.684000+00:00
 read_date: 2025-06-13T10:12:28.149000+00:00
-imported_date: 2025-11-12T17:12:31.865565+00:00
-summary: "The book \"Empty Vessel\" by Ian Kumekawa explores the complex life of a barge called Jascon 27, highlighting how ships like it reflect the interconnectedness of global capitalism. It reveals how the ship's journeys and transformations illustrate the influence of geopolitical forces on the maritime world and local economies. Overall, the book emphasizes that the offshore economy shapes both global and local realities, making ships crucial to understanding our modern world."
+imported_date: 2025-11-12T17:20:13.313238+00:00
+summary: >
+  The book "Empty Vessel" by Ian Kumekawa explores the complex life of a barge
+  called Jascon 27, highlighting how ships like it reflect the
+  interconnectedness of global capitalism. It reveals how the ship's journeys
+  and transformations illustrate the influence of geopolitical forces on the
+  maritime world and local economies. Overall, the book emphasizes that the
+  offshore economy shapes both global and local realities, making ships crucial
+  to understanding our modern world.
 ---
 
 Illustration by Liam Eisenberg.

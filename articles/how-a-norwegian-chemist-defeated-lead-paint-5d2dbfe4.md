@@ -7,10 +7,12 @@ readwise_url: https://read.readwise.io/read/01k3gazcn19weamjjxabfh4kam
 published_date: 2025-08-20
 saved_date: 2025-08-25T10:04:27.680000+00:00
 read_date: 2025-08-26T03:53:49.078000+00:00
-imported_date: 2025-11-12T17:12:31.676111+00:00
-summary: "Lead paint dried fast and protected surfaces, but it is highly poisonous.  
-In 1910 Norwegian chemist Peder Farup made a safe white pigment from titanium that could be mass-produced.  
-As production improved, titanium white became cheaper and more opaque, replaced lead paint, and helped prompt bans on lead."
+imported_date: 2025-11-12T17:20:13.039538+00:00
+summary: >
+  Lead paint dried fast and protected surfaces, but it is highly poisonous. In
+  1910 Norwegian chemist Peder Farup made a safe white pigment from titanium
+  that could be mass-produced. As production improved, titanium white became
+  cheaper and more opaque, replaced lead paint, and helped prompt bans on lead.
 ---
 
 [Notes on Progress](https://www.worksinprogress.news/s/notes-on-

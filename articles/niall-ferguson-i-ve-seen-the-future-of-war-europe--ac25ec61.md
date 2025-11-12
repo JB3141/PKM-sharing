@@ -7,8 +7,12 @@ readwise_url: https://read.readwise.io/read/01k633p9wwxrnny2przc29ryxs
 published_date: 2025-09-24
 saved_date: 2025-09-26T13:34:07.772000+00:00
 read_date: 2025-09-28T20:32:28.776000+00:00
-imported_date: 2025-11-12T17:12:31.644973+00:00
-summary: "The future of war is here: cheap, mass-produced drones are changing combat. Ukraine leads in drone quality but lacks money, parts, and enough infantry against Russia’s larger forces. Europe and the UK must urgently fund rearmament and supply weapons or push for a diplomatic compromise."
+imported_date: 2025-11-12T17:20:12.999209+00:00
+summary: >
+  The future of war is here: cheap, mass-produced drones are changing combat.
+  Ukraine leads in drone quality but lacks money, parts, and enough infantry
+  against Russia’s larger forces. Europe and the UK must urgently fund
+  rearmament and supply weapons or push for a diplomatic compromise.
 ---
 
 A Ukrainian serviceman fires a grenade launcher during training on October 22,

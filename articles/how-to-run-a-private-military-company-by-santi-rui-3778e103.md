@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jn6ef8ajtkqj9vn1bpebpa8s
 published_date: 2025-02-28
 saved_date: 2025-02-28T14:13:23.410000+00:00
 read_date: 2025-03-06T05:37:09.287000+00:00
-imported_date: 2025-11-12T17:12:32.105280+00:00
-summary: "Santi Ruiz's book explores the Wagner Group, a Russian private military company involved in conflicts in Africa and Syria. He discusses how the Kremlin supports these groups while navigating international challenges. The book highlights the complex dynamics between private military contractors and the Russian state."
+imported_date: 2025-11-12T17:20:13.688078+00:00
+summary: >
+  Santi Ruiz's book explores the Wagner Group, a Russian private military
+  company involved in conflicts in Africa and Syria. He discusses how the
+  Kremlin supports these groups while navigating international challenges. The
+  book highlights the complex dynamics between private military contractors and
+  the Russian state.
 ---
 
 # 

@@ -7,8 +7,13 @@ readwise_url: https://read.readwise.io/read/01jxq9v922bphw65x1vzere85v
 published_date: 2025-06-13
 saved_date: 2025-06-14T13:25:14.434000+00:00
 read_date: 2025-06-26T12:36:27.016000+00:00
-imported_date: 2025-11-12T17:12:31.848677+00:00
-summary: "Shyam Sankar, the CTO of Palantir, is joining the Army as a lieutenant colonel in the new Executive Innovation Corps. Alongside him are other top tech leaders who feel a strong call to serve their country. This marks a significant shift, as tech experts are now aligning more closely with the military to contribute their skills."
+imported_date: 2025-11-12T17:20:13.288841+00:00
+summary: >
+  Shyam Sankar, the CTO of Palantir, is joining the Army as a lieutenant colonel
+  in the new Executive Innovation Corps. Alongside him are other top tech
+  leaders who feel a strong call to serve their country. This marks a
+  significant shift, as tech experts are now aligning more closely with the
+  military to contribute their skills.
 ---
 
 [Livestream at 11am ET on Israel’s strike—and what comes

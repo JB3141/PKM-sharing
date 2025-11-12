@@ -7,8 +7,14 @@ readwise_url: https://read.readwise.io/read/01jwqewn6gvj8x39y9n6n9051v
 published_date: 2025-05-29
 saved_date: 2025-06-02T04:37:40.688000+00:00
 read_date: 2025-06-03T17:22:52.642000+00:00
-imported_date: 2025-11-12T17:12:31.901875+00:00
-summary: "The Gaza Humanitarian Foundation aims to provide aid directly to Gazans, bypassing Hamas and the UN, which have been criticized for mishandling aid distribution. The foundation has started delivering food to those in need, despite Hamas threatening those who seek outside assistance. Critics are concerned about Israel's involvement, but the initiative seeks to ensure that aid reaches the people without interference from Hamas."
+imported_date: 2025-11-12T17:20:13.367601+00:00
+summary: >
+  The Gaza Humanitarian Foundation aims to provide aid directly to Gazans,
+  bypassing Hamas and the UN, which have been criticized for mishandling aid
+  distribution. The foundation has started delivering food to those in need,
+  despite Hamas threatening those who seek outside assistance. Critics are
+  concerned about Israel's involvement, but the initiative seeks to ensure that
+  aid reaches the people without interference from Hamas.
 ---
 
 [Newsletters](https://www.thefp.com/newsletters)[Account](https://www.thefp.com/account)[Upgrade](https://www.thefp.com/subscribe?utm_source=menu&simple=true&next=https%3A%2F%2Fwww.thefp.com%2Fp%2Fnew-

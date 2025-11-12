@@ -7,10 +7,12 @@ readwise_url: https://read.readwise.io/read/01k3h7jpce8q3d1hwn4b5bv2df
 published_date: 2025-08-25
 saved_date: 2025-08-25T18:24:20.366000+00:00
 read_date: 2025-08-26T16:39:48.766000+00:00
-imported_date: 2025-11-12T17:12:31.672976+00:00
-summary: "Rickover said management cannot be taught by books or simple rules.  
-Success depends on skilled, committed people who own their jobs and mind the details.  
-He pushed long training, real responsibility, and strict oversight instead of managerial fads."
+imported_date: 2025-11-12T17:20:13.035436+00:00
+summary: >
+  Rickover said management cannot be taught by books or simple rules. Success
+  depends on skilled, committed people who own their jobs and mind the details.
+  He pushed long training, real responsibility, and strict oversight instead of
+  managerial fads.
 ---
 
 ##  Charles Yang
