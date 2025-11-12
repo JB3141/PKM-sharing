@@ -6,6 +6,8 @@ imports/snipd/exports/*.md
 # Config with secrets
 config.json
 .metadata/*-token.txt
+.metadata/*-api-key.txt
+.metadata/youtube-playlist-id.txt
 .metadata/sync-logs/
 
 # Logs

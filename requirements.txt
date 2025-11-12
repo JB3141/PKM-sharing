@@ -13,3 +13,7 @@ ebooklib>=0.18
 # For Readwise Reader sync (REQUIRED for article collection)
 requests>=2.31.0
 html2text>=2020.1.16
+
+# For YouTube sync (REQUIRED for video collection)
+google-api-python-client>=2.108.0
+youtube-transcript-api>=0.6.0

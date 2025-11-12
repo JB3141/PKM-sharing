@@ -8,13 +8,16 @@ A comprehensive PKM system that syncs highlights and content from Readwise Reade
 PKM/
 ├── articles/          # Full-text articles from Readwise Reader
 ├── podcasts/          # Podcast highlights from Snipd (via Readwise)
+├── videos/            # YouTube videos with transcripts
 ├── books/             # Kindle highlights from My Clippings.txt
 ├── papers/            # Research papers (future)
 ├── library/           # eBooks and documents (future)
 ├── imports/           # Raw import files
 │   └── kindle/        # Put your My Clippings.txt here
 ├── scripts/           # Sync and import scripts
-└── .metadata/         # Sync state, logs, and mappings
+├── docs/              # Documentation and setup guides
+├── .metadata/         # Sync state, logs, and mappings
+└── PKM Sync.app/      # URL launcher for quick syncing
 
 ## Content Sources
 
@@ -42,7 +45,21 @@ Creates one file per podcast with:
 
 **Note:** Only syncs highlights with `source=snipd` to avoid importing audiobook highlights you didn't create.
 
-### 3. Books (Kindle)
+### 3. Videos (YouTube)
+**Source:** Custom YouTube playlist
+**Frequency:** Run manually or set up automation
+**Command:** `python scripts/sync_youtube.py`
+
+Syncs videos from your YouTube playlist with:
+- Full video transcripts (when available)
+- Video metadata (title, channel, duration)
+- Publication dates and descriptions
+- Collision-proof filenames based on video ID
+- Incremental sync support
+
+**Setup:** See [docs/YOUTUBE_SETUP.md](docs/YOUTUBE_SETUP.md) for YouTube Data API configuration.
+
+### 4. Books (Kindle)
 **Source:** My Clippings.txt from Kindle device
 **Frequency:** Weekly via USB connection
 **Command:** `python scripts/import_kindle.py`
@@ -85,13 +102,15 @@ echo 'your-token-here' > .metadata/readwise-token.txt
 # Run initial syncs
 python scripts/sync_readwise.py
 python scripts/sync_podcasts.py
+python scripts/sync_youtube.py  # After YouTube API setup
 ```
 
 ### Weekly Routine
 ```bash
-# 1. Sync articles and podcasts
+# 1. Sync articles, podcasts, and videos
 python scripts/sync_readwise.py
 python scripts/sync_podcasts.py
+python scripts/sync_youtube.py
 
 # 2. Connect Kindle and copy clippings
 cp /Volumes/Kindle/documents/My\ Clippings.txt imports/kindle/My\ Clippings.txt
@@ -101,9 +120,25 @@ python scripts/import_kindle.py
 
 # 4. Commit changes
 git add .
-git commit -m "Weekly sync: articles, podcasts, kindle highlights"
+git commit -m "Weekly sync: articles, podcasts, videos, kindle highlights"
 git push
 ```
+
+### Quick Sync with URL Launcher
+
+For instant syncing from anywhere, use the PKM Sync URL launcher:
+```bash
+open "pkmsync://sync"
+```
+
+This opens iTerm2 and runs Claude Code to sync all sources (Readwise, podcasts,
+YouTube) automatically. Perfect for:
+- Browser bookmarks
+- Alfred/Raycast shortcuts
+- Siri Shortcuts
+- Menu bar apps
+
+See [URL_LAUNCHER_SETUP.md](docs/URL_LAUNCHER_SETUP.md) for full setup and usage.
 
 ## File Naming Convention
 
