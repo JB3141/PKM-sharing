@@ -78,17 +78,18 @@ Track completion of each phase. Update this file as work progresses.
 
 ---
 
-## Phase 4: Podcast & Audio ❌ NOT STARTED
+## Phase 4: Podcast & Audio ✅ COMPLETE
 
 **Goal:** Snipd integration for podcast/audiobook highlights
 
-13. ❌ Build Snipd → Readwise → PKM pipeline:
-    - Sync from Readwise API (podcasts/audiobooks)
+13. ✅ Build Snipd → Readwise → PKM pipeline:
+    - Sync from Readwise v2 API (podcasts/audiobooks)
     - Store transcripts with timestamps in `podcasts/`
     - Preserve episode metadata
-14. ❌ Test: Import Snipd exports, verify formatting
+14. ✅ Test: Import Snipd exports, verify formatting
 
-**Status:** 0/2 complete
+**Status:** 2/2 complete ✅
+**Completed:** 2024-11-12
 
 ---
 
@@ -137,12 +138,12 @@ Track completion of each phase. Update this file as work progresses.
 
 - **Phase 1:** ✅ 100% complete (5/5 tasks)
 - **Phase 2:** ✅ 100% complete (4/4 tasks)
-- **Phase 3:** 0% complete (0/3 tasks)
-- **Phase 4:** 0% complete (0/2 tasks)
+- **Phase 3:** 0% complete (0/3 tasks) - SKIPPED
+- **Phase 4:** ✅ 100% complete (2/2 tasks)
 - **Phase 5:** 0% complete (0/5 tasks)
 - **Phase 6:** 0% complete (0/6 tasks)
 
-**Total:** 9/25 tasks complete (36%)
+**Total:** 11/25 tasks complete (44%)
 
 ---
 
@@ -177,7 +178,19 @@ Track completion of each phase. Update this file as work progresses.
 - ✅ Updated requirements.txt and .gitignore
 - ✅ Committed and pushed to GitHub
 - ✅ **Phase 2 Complete!**
-- 💡 Next: Optional Friday automation (launchd) or Phase 3 (Calibre MCP)
+
+### 2024-11-12 (Evening)
+- ✅ Discovered Snipd highlights in Readwise v2 API (not Reader v3)
+- ✅ Created sync_podcasts.py script:
+  - Fetches from Readwise v2 export API
+  - One file per podcast/audiobook with all highlights
+  - Timestamps formatted as MM:SS with Snipd clip links
+  - Full transcripts and metadata
+  - Same deduplication pattern as articles
+- ✅ First sync: Successfully imported 13 podcasts/audiobooks
+- ✅ Verified podcast quality (timestamps, transcripts, frontmatter)
+- ✅ **Phase 4 Complete!** (Skipped Phase 3 - no space for Calibre library)
+- 💡 Next: Phase 5 (Automation & Intelligence) or sync all content types
 
 ---
 
