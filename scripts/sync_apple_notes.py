@@ -142,6 +142,11 @@ def parse_note_content(content):
     content = content.replace('&nbsp;', ' ')
     content = content.strip()
 
+    # Remove the title line if it's present (Apple Notes includes it in body)
+    lines = content.split('\n')
+    if lines and lines[0].strip() == NOTE_NAME:
+        content = '\n'.join(lines[1:]).strip()
+
     # Find separator positions
     # Items to sync are BEFORE the top separator (more intuitive)
     if SEPARATOR_TOP in content:
@@ -210,6 +215,7 @@ def reconstruct_note(new_items_text, synced_section):
 
     # Build synced history with new items
     synced_with_new = f"""[Synced on {timestamp}]
+
 {new_items_text}"""
 
     if synced_section:
@@ -217,8 +223,9 @@ def reconstruct_note(new_items_text, synced_section):
 
     synced_with_new = synced_with_new.strip()
 
-    # Reconstruct full note - empty top section, separators, synced history
-    reconstructed = f"""
+    # Reconstruct full note - MUST start with title, then empty top section, separators, synced history
+    reconstructed = f"""{NOTE_NAME}
+
 {SEPARATOR_TOP}
 
 {SEPARATOR_BOTTOM}
