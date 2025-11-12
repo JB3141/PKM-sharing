@@ -1,0 +1,443 @@
+#!/usr/bin/env python3
+"""
+PKM CLI - Command-line interface for Personal Knowledge Management system.
+
+A fast, simple CLI for searching and reading your knowledge base with
+automatic access tracking.
+
+Usage:
+    pkm query <term>           Search for files matching term
+    pkm read <file>            Read file content
+    pkm cat <file>             Read file without logging (alias: c)
+    pkm stats                  Show access statistics
+    pkm recent [limit]         Show recently accessed files
+    pkm top [limit]            Show most accessed files
+    pkm sync                   Run all sync scripts
+    pkm list [type]            List all files (articles/books/podcasts/videos)
+    pkm help                   Show this help message
+
+Examples:
+    pkm query "artificial intelligence"
+    pkm read articles/some-article.md
+    pkm recent 20
+    pkm top 10
+    pkm list articles
+"""
+
+import sys
+import os
+import json
+import re
+from pathlib import Path
+from datetime import datetime
+
+# Ensure we can import from scripts directory
+SCRIPT_DIR = Path(__file__).parent
+PKM_ROOT = SCRIPT_DIR.parent
+sys.path.insert(0, str(SCRIPT_DIR))
+
+from access_logger import (
+    log_access,
+    get_recent_accesses,
+    get_top_accessed_files,
+    get_stats,
+    get_file_access_count
+)
+
+
+# Terminal colors
+class Colors:
+    HEADER = '\033[95m'
+    BLUE = '\033[94m'
+    CYAN = '\033[96m'
+    GREEN = '\033[92m'
+    YELLOW = '\033[93m'
+    RED = '\033[91m'
+    ENDC = '\033[0m'
+    BOLD = '\033[1m'
+    DIM = '\033[2m'
+
+
+def print_header(text):
+    """Print a colored header."""
+    print(f"\n{Colors.BOLD}{Colors.CYAN}{text}{Colors.ENDC}")
+
+
+def print_file(file_path, highlight_term=None):
+    """Print a file path with optional highlighting."""
+    # Make relative to PKM root
+    try:
+        rel_path = Path(file_path).relative_to(PKM_ROOT)
+    except ValueError:
+        rel_path = file_path
+
+    if highlight_term:
+        # Highlight the search term
+        path_str = str(rel_path)
+        highlighted = re.sub(
+            f"({re.escape(highlight_term)})",
+            f"{Colors.YELLOW}\\1{Colors.ENDC}",
+            path_str,
+            flags=re.IGNORECASE
+        )
+        print(f"  {Colors.BLUE}•{Colors.ENDC} {highlighted}")
+    else:
+        print(f"  {Colors.BLUE}•{Colors.ENDC} {rel_path}")
+
+
+def search_files(query, content_dir=None):
+    """
+    Search for files matching query in filename or content.
+
+    Args:
+        query: Search term
+        content_dir: Directory to search in (None = all)
+
+    Returns:
+        List of matching file paths
+    """
+    query_lower = query.lower()
+    matches = []
+
+    # Determine which directories to search
+    if content_dir:
+        search_dirs = [PKM_ROOT / content_dir]
+    else:
+        search_dirs = [
+            PKM_ROOT / "articles",
+            PKM_ROOT / "books",
+            PKM_ROOT / "podcasts",
+            PKM_ROOT / "videos"
+        ]
+
+    for search_dir in search_dirs:
+        if not search_dir.exists():
+            continue
+
+        for md_file in search_dir.glob("**/*.md"):
+            # Check filename
+            if query_lower in md_file.name.lower():
+                matches.append(md_file)
+                continue
+
+            # Check content
+            try:
+                content = md_file.read_text(encoding='utf-8').lower()
+                if query_lower in content:
+                    matches.append(md_file)
+            except Exception:
+                pass
+
+    return matches
+
+
+def cmd_query(args):
+    """Search for files matching query."""
+    if len(args) < 1:
+        print(f"{Colors.RED}Error: query requires a search term{Colors.ENDC}")
+        print("Usage: pkm query <term>")
+        return 1
+
+    query = " ".join(args)
+    print_header(f"Searching for: '{query}'")
+
+    matches = search_files(query)
+
+    if not matches:
+        print(f"\n{Colors.DIM}No matches found.{Colors.ENDC}")
+        return 0
+
+    # Sort by modification time (most recent first)
+    matches.sort(key=lambda f: f.stat().st_mtime, reverse=True)
+
+    print(f"\n{Colors.GREEN}Found {len(matches)} matches:{Colors.ENDC}\n")
+
+    for i, file_path in enumerate(matches, 1):
+        print(f"{Colors.DIM}{i:2d}.{Colors.ENDC} ", end="")
+        print_file(file_path, highlight_term=query)
+
+    # Interactive selection
+    print(f"\n{Colors.DIM}Enter number to read, or press Enter to exit:{Colors.ENDC} ", end="")
+    try:
+        selection = input().strip()
+        if selection and selection.isdigit():
+            idx = int(selection) - 1
+            if 0 <= idx < len(matches):
+                return cmd_read([str(matches[idx])], query_type="search", query=query)
+    except (KeyboardInterrupt, EOFError):
+        print()
+
+    return 0
+
+
+def cmd_read(args, query_type="direct", query=None):
+    """Read a file with access logging."""
+    if len(args) < 1:
+        print(f"{Colors.RED}Error: read requires a file path{Colors.ENDC}")
+        print("Usage: pkm read <file>")
+        return 1
+
+    file_path = Path(args[0])
+
+    # Make it relative to PKM root if not already
+    if not file_path.is_absolute():
+        file_path = PKM_ROOT / file_path
+
+    if not file_path.exists():
+        print(f"{Colors.RED}Error: File not found: {file_path}{Colors.ENDC}")
+        return 1
+
+    # Log the access
+    try:
+        rel_path = file_path.relative_to(PKM_ROOT)
+        log_access(str(rel_path), query_type=query_type, query=query, source="cli")
+    except Exception:
+        pass
+
+    # Read and display content
+    try:
+        content = file_path.read_text(encoding='utf-8')
+
+        # Use a pager if content is long
+        if content.count('\n') > 50:
+            try:
+                import subprocess
+                subprocess.run(['less', '-R'], input=content.encode('utf-8'))
+                return 0
+            except Exception:
+                pass
+
+        print(content)
+        return 0
+
+    except Exception as e:
+        print(f"{Colors.RED}Error reading file: {e}{Colors.ENDC}")
+        return 1
+
+
+def cmd_cat(args):
+    """Read a file without logging (for quick checks)."""
+    if len(args) < 1:
+        print(f"{Colors.RED}Error: cat requires a file path{Colors.ENDC}")
+        print("Usage: pkm cat <file>")
+        return 1
+
+    file_path = Path(args[0])
+
+    # Make it relative to PKM root if not already
+    if not file_path.is_absolute():
+        file_path = PKM_ROOT / file_path
+
+    if not file_path.exists():
+        print(f"{Colors.RED}Error: File not found: {file_path}{Colors.ENDC}")
+        return 1
+
+    try:
+        content = file_path.read_text(encoding='utf-8')
+        print(content)
+        return 0
+    except Exception as e:
+        print(f"{Colors.RED}Error reading file: {e}{Colors.ENDC}")
+        return 1
+
+
+def cmd_stats(args):
+    """Show access statistics."""
+    print_header("Access Statistics")
+
+    stats = get_stats()
+
+    print(f"\n{Colors.BOLD}Overall:{Colors.ENDC}")
+    print(f"  Total accesses: {Colors.GREEN}{stats.get('total_accesses', 0)}{Colors.ENDC}")
+    print(f"  Unique files: {Colors.GREEN}{stats.get('unique_files', 0)}{Colors.ENDC}")
+
+    by_type = stats.get('by_type', {})
+    if by_type:
+        print(f"\n{Colors.BOLD}By Query Type:{Colors.ENDC}")
+        for qtype, count in sorted(by_type.items(), key=lambda x: x[1], reverse=True):
+            print(f"  {qtype:12s}: {Colors.CYAN}{count:4d}{Colors.ENDC}")
+
+    by_source = stats.get('by_source', {})
+    if by_source:
+        print(f"\n{Colors.BOLD}By Source:{Colors.ENDC}")
+        for source, count in sorted(by_source.items(), key=lambda x: x[1], reverse=True):
+            print(f"  {source:12s}: {Colors.CYAN}{count:4d}{Colors.ENDC}")
+
+    print()
+    return 0
+
+
+def cmd_recent(args):
+    """Show recently accessed files."""
+    limit = 20
+    if len(args) > 0 and args[0].isdigit():
+        limit = int(args[0])
+
+    print_header(f"Recent {limit} Accesses")
+
+    recent = get_recent_accesses(limit)
+
+    if not recent:
+        print(f"\n{Colors.DIM}No access history yet.{Colors.ENDC}")
+        return 0
+
+    print()
+    for entry in recent:
+        timestamp = entry.get("timestamp", "")[:19].replace("T", " ")
+        file_path = entry.get("file", "")
+        query_type = entry.get("query_type", "")
+        query = entry.get("query")
+
+        # Format: timestamp | [type] | file | query
+        print(f"{Colors.DIM}{timestamp}{Colors.ENDC} ", end="")
+        print(f"{Colors.CYAN}[{query_type:8s}]{Colors.ENDC} ", end="")
+        print(f"{file_path}", end="")
+        if query:
+            print(f" {Colors.DIM}| query: '{query}'{Colors.ENDC}", end="")
+        print()
+
+    print()
+    return 0
+
+
+def cmd_top(args):
+    """Show most accessed files."""
+    limit = 20
+    if len(args) > 0 and args[0].isdigit():
+        limit = int(args[0])
+
+    print_header(f"Top {limit} Most Accessed Files")
+
+    top_files = get_top_accessed_files(limit)
+
+    if not top_files:
+        print(f"\n{Colors.DIM}No access history yet.{Colors.ENDC}")
+        return 0
+
+    print()
+    for file_path, count in top_files:
+        print(f"{Colors.GREEN}{count:4d}{Colors.ENDC} accesses  {file_path}")
+
+    print()
+    return 0
+
+
+def cmd_list(args):
+    """List all files of a given type."""
+    content_type = args[0] if len(args) > 0 else None
+
+    if content_type and content_type not in ["articles", "books", "podcasts", "videos"]:
+        print(f"{Colors.RED}Error: Invalid type. Use: articles, books, podcasts, or videos{Colors.ENDC}")
+        return 1
+
+    if content_type:
+        dirs = [PKM_ROOT / content_type]
+        print_header(f"{content_type.capitalize()}")
+    else:
+        dirs = [PKM_ROOT / d for d in ["articles", "books", "podcasts", "videos"]]
+        print_header("All Content")
+
+    total = 0
+    for directory in dirs:
+        if not directory.exists():
+            continue
+
+        files = sorted(directory.glob("**/*.md"))
+
+        if content_type:
+            # Single type - just list files
+            print()
+            for f in files:
+                print_file(f)
+                total += 1
+        else:
+            # Multiple types - group by type
+            if files:
+                print(f"\n{Colors.BOLD}{directory.name.capitalize()}:{Colors.ENDC} {len(files)} files")
+                total += len(files)
+
+    print(f"\n{Colors.DIM}Total: {total} files{Colors.ENDC}\n")
+    return 0
+
+
+def cmd_sync(args):
+    """Run all sync scripts."""
+    print_header("Running PKM Sync")
+    print(f"\n{Colors.DIM}Launching sync scripts...{Colors.ENDC}\n")
+
+    import subprocess
+
+    scripts = [
+        ("Readwise Articles", "scripts/sync_readwise.py"),
+        ("Snipd Podcasts", "scripts/sync_podcasts.py"),
+        ("YouTube Videos", "scripts/sync_youtube.py")
+    ]
+
+    for name, script in scripts:
+        print(f"{Colors.CYAN}→ {name}...{Colors.ENDC}")
+        try:
+            result = subprocess.run(
+                [sys.executable, str(PKM_ROOT / script)],
+                cwd=PKM_ROOT,
+                capture_output=False
+            )
+            if result.returncode == 0:
+                print(f"{Colors.GREEN}✓ {name} complete{Colors.ENDC}\n")
+            else:
+                print(f"{Colors.RED}✗ {name} failed{Colors.ENDC}\n")
+        except Exception as e:
+            print(f"{Colors.RED}✗ Error: {e}{Colors.ENDC}\n")
+
+    print(f"{Colors.GREEN}Sync complete!{Colors.ENDC}\n")
+    return 0
+
+
+def cmd_help(args):
+    """Show help message."""
+    print(__doc__)
+    return 0
+
+
+def main():
+    """Main CLI entry point."""
+    if len(sys.argv) < 2:
+        cmd_help([])
+        return 0
+
+    command = sys.argv[1].lower()
+    args = sys.argv[2:]
+
+    commands = {
+        "query": cmd_query,
+        "q": cmd_query,
+        "search": cmd_query,
+        "read": cmd_read,
+        "r": cmd_read,
+        "cat": cmd_cat,
+        "c": cmd_cat,
+        "stats": cmd_stats,
+        "recent": cmd_recent,
+        "top": cmd_top,
+        "list": cmd_list,
+        "ls": cmd_list,
+        "sync": cmd_sync,
+        "help": cmd_help,
+        "h": cmd_help,
+        "--help": cmd_help,
+        "-h": cmd_help
+    }
+
+    if command in commands:
+        try:
+            return commands[command](args)
+        except KeyboardInterrupt:
+            print(f"\n{Colors.DIM}Interrupted.{Colors.ENDC}")
+            return 130
+    else:
+        print(f"{Colors.RED}Unknown command: {command}{Colors.ENDC}")
+        print(f"Run '{Colors.CYAN}pkm help{Colors.ENDC}' for usage information.")
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

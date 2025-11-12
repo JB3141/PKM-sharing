@@ -127,10 +127,17 @@ Track completion of each phase. Update this file as work progresses.
     - Query functions (recent, top, stats, count)
     - Built-in CLI for testing
     - Comprehensive documentation (ACCESS_TRACKING.md)
-16. ❌ Build `pkm` CLI tool:
-    - `pkm query <term>` - Find matching files
-    - `pkm read <file>` - Read file content
-    - `pkm stats` - Usage statistics
+16. ✅ Build `pkm` CLI tool:
+    - `pkm query <term>` - Search files by content/name with logging
+    - `pkm read <file>` - Read file content with access logging
+    - `pkm cat <file>` - Read without logging (for quick checks)
+    - `pkm stats` - View access statistics
+    - `pkm recent [N]` - Show N recent accesses
+    - `pkm top [N]` - Show N most accessed files
+    - `pkm list [type]` - List all files by type
+    - `pkm sync` - Run all sync scripts
+    - Color-coded output, interactive search results
+    - Installed to ~/.local/bin for global access
 17. ❌ Create auto-sync daemon:
     - Daily sync (Readwise, Kindle if present, Snipd)
     - Auto-commit to git after sync
@@ -142,7 +149,7 @@ Track completion of each phase. Update this file as work progresses.
     - `SYNC.md` - How syncing works
     - `ACCESS.md` - How to query from different tools
 
-**Status:** 1/5 complete
+**Status:** 2/5 complete
 
 ---
 
@@ -168,10 +175,10 @@ Track completion of each phase. Update this file as work progresses.
 - **Phase 3:** 0% complete (0/3 tasks) - SKIPPED
 - **Phase 4:** ✅ 100% complete (2/2 tasks)
 - **Phase 4.5:** ✅ 100% complete (3/3 tasks)
-- **Phase 5:** ⏳ 20% complete (1/5 tasks)
+- **Phase 5:** ⏳ 40% complete (2/5 tasks)
 - **Phase 6:** 0% complete (0/6 tasks)
 
-**Total:** 15/28 tasks complete (54%)
+**Total:** 16/28 tasks complete (57%)
 
 ---
 
@@ -250,7 +257,17 @@ Track completion of each phase. Update this file as work progresses.
   - Test script validates all functionality
   - Comprehensive documentation (ACCESS_TRACKING.md)
 - ✅ **Phase 5 Task 15 Complete!** Access tracking infrastructure ready
-- 💡 Next: Build PKM CLI tool (Task 16) to actually use the logging
+- ✅ Built PKM CLI tool (Phase 5, Task 16):
+  - `pkm` command installed to ~/.local/bin
+  - 8 commands: query, read, cat, stats, recent, top, list, sync
+  - Color-coded terminal output with ANSI colors
+  - Interactive search results with numbered selection
+  - Automatic access logging on file reads
+  - Pager support for long files (uses `less`)
+  - Command aliases (q, r, c, ls for common operations)
+  - All tests passing (search, read, stats, recent, top)
+- ✅ **Phase 5 Task 16 Complete!** PKM now fully usable from command line
+- 💡 Next: Auto-sync daemon (Task 17) or access aggregation (Task 18)
 
 ---
 
