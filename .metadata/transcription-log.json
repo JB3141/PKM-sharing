@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2025-11-13T00:44:32.171619+00:00",
+    "file": "Audio Recording 2025-11-12 at 7.30.58\u202fPM.wav",
+    "duration_seconds": 6.117664,
+    "cost": 0.0,
+    "service": "local"
+  },
+  {
+    "timestamp": "2025-11-13T00:44:33.579950+00:00",
+    "file": "Audio Recording 2025-11-12 at 7.31.25\u202fPM.wav",
+    "duration_seconds": 8.256667,
+    "cost": 0.0,
+    "service": "local"
+  }
+]

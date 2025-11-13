@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+#!/usr/bin/env python3.13
 """
 Sync and transcribe voice memos from iCloud Drive to PKM system.
 
@@ -6,11 +6,13 @@ Watches for voice memos in iCloud Drive, transcribes them with Whisper API,
 and saves transcriptions to inbox/. Includes cost estimation and confirmation.
 
 Usage:
-    python scripts/sync_voice_memos.py [--dry-run] [--service whisper|groq]
+    python scripts/sync_voice_memos.py [--dry-run] [--service whisper|local]
 
 Options:
     --dry-run       Show what would be transcribed without doing it
-    --service NAME  Transcription service to use (default: whisper)
+    --service NAME  Transcription service to use (default: local)
+                    - local: Free, runs on your Mac (recommended)
+                    - whisper: OpenAI API ($0.006/min)
 """
 
 import os
@@ -38,20 +40,23 @@ VOICE_ARCHIVE.mkdir(exist_ok=True)
 
 # Transcription service rates ($/minute)
 TRANSCRIPTION_RATES = {
-    "whisper": 0.006,
+    "local": 0.0,  # Free - runs on your Mac
+    "whisper": 0.006,  # OpenAI API
     "groq": 0.0,  # Free tier (for future)
     "assembly": 0.015,  # For future
 }
 
 
-def load_api_key():
-    """Load OpenAI API key."""
+def load_api_key(required=True):
+    """Load OpenAI API key (only needed for whisper service)."""
     if not API_KEY_FILE.exists():
-        raise FileNotFoundError(
-            f"No API key found at {API_KEY_FILE}\n"
-            "Get your OpenAI API key from: https://platform.openai.com/api-keys\n"
-            "Then: echo 'YOUR_KEY' > .metadata/openai-api-key.txt"
-        )
+        if required:
+            raise FileNotFoundError(
+                f"No API key found at {API_KEY_FILE}\n"
+                "Get your OpenAI API key from: https://platform.openai.com/api-keys\n"
+                "Then: echo 'YOUR_KEY' > .metadata/openai-api-key.txt"
+            )
+        return None
     return API_KEY_FILE.read_text().strip()
 
 
@@ -107,6 +112,29 @@ def estimate_costs(audio_files, service="whisper"):
     return total_minutes, estimated_cost, durations
 
 
+def transcribe_with_local_whisper(audio_path):
+    """Transcribe audio with local Whisper model (FREE)."""
+    try:
+        import whisper
+    except ImportError:
+        print("\n❌ Local Whisper not installed!")
+        print("   Install with: pip install openai-whisper")
+        print("   Or use OpenAI API: --service whisper")
+        sys.exit(1)
+
+    print(f"  Transcribing with local Whisper...")
+
+    # Load model (base is good balance of speed/accuracy)
+    # First time will download ~150MB model
+    try:
+        model = whisper.load_model("base")
+        result = model.transcribe(str(audio_path))
+        return result["text"].strip()
+    except Exception as e:
+        print(f"Error transcribing with local Whisper: {e}")
+        return None
+
+
 def transcribe_with_whisper(audio_path, api_key):
     """Transcribe audio using OpenAI Whisper API."""
     try:
@@ -130,12 +158,15 @@ def transcribe_with_whisper(audio_path, api_key):
         return None
 
 
-def transcribe_audio(audio_path, service="whisper"):
+def transcribe_audio(audio_path, service="local"):
     """Transcribe audio file - abstracted for future services."""
-    api_key = load_api_key()
+    if service == "local":
+        return transcribe_with_local_whisper(audio_path)
 
-    if service == "whisper":
+    elif service == "whisper":
+        api_key = load_api_key(required=True)
         return transcribe_with_whisper(audio_path, api_key)
+
     # Future: add other services
     # elif service == "groq":
     #     return transcribe_with_groq(audio_path, api_key)
@@ -251,7 +282,7 @@ def main():
 
     # Parse arguments
     dry_run = "--dry-run" in sys.argv
-    service = "whisper"
+    service = "local"  # Default to free local transcription
 
     for arg in sys.argv:
         if arg.startswith("--service="):

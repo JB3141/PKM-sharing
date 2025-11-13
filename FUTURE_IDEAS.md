@@ -1,0 +1,184 @@
+# Future Ideas & Enhancements
+
+Ideas for future polish and integrations. Review after 2-3 weeks of usage.
+
+**Last Updated:** 2024-11-12
+
+---
+
+## Usage-Based Review Plan
+
+**Timeline:** After 2-3 weeks of active use
+
+**Questions to Answer:**
+- Which sources do I actually use? (Check with `pkm stats`)
+- What's missing from my workflow?
+- What's too manual/annoying?
+- What content do I capture outside this system?
+
+**Then:** Prioritize from the lists below based on actual usage patterns.
+
+---
+
+## Worth Considering
+
+### 1. RSS Feeds Integration
+
+**Description:** Auto-import blog posts from RSS feeds
+
+**Why it could be valuable:**
+- Many quality blogs/substacks have RSS but no email newsletter
+- Catch posts from writers you follow without checking manually
+- Examples: Marginal Revolution, Astral Codex Ten, etc.
+
+**How it would work:**
+- Point to OPML file (list of RSS feeds)
+- Daily/weekly check for new posts
+- Auto-save to Readwise or directly to `articles/`
+
+**Decision criteria:** If you follow 5+ blogs that aren't in Readwise already, worth building. Otherwise skip.
+
+**Effort:** Low-Medium
+**Priority:** TBD after usage review
+
+---
+
+### 2. Weekly Digest Email
+
+**Description:** Sunday email tracking your knowledge work
+
+**What it would include:**
+- Stats: "This week you saved 12 articles, 5 tweets, 3 podcasts"
+- Top 3 most-accessed files from `pkm recent`
+- Themes detected (e.g., "Vienna travel planning", "AI/ML", "fitness")
+
+**Why it could be valuable:**
+- Reflection on attention and interests
+- Spot trends in your thinking
+- Weekly review prompt
+
+**Effort:** Medium (needs email sending, stats aggregation)
+**Priority:** Nice-to-have for reflection, not critical
+**Status:** Consider after usage review
+
+---
+
+### 3. Link Rot Protection
+
+**Description:** Archive web page snapshots when you save articles
+
+**Problem:** Web pages disappear or change over time
+
+**Solution options:**
+- Save to archive.org automatically
+- Keep local HTML snapshots in `.metadata/archives/`
+
+**Decision criteria:** Only if you've had important links die on you
+
+**Effort:** Medium
+**Priority:** Low unless link rot becomes a problem
+**Status:** Monitor during usage
+
+---
+
+### 4. Photo OCR for Handwritten Notes
+
+**Description:** Take photo of handwritten notes → OCR → inbox
+
+**Use case:** Capture notes from physical books, whiteboards, notebooks
+
+**How it would work:**
+- iOS Shortcut: Photo → OCR (Apple Vision/Tesseract) → Save to inbox/
+- Or: Save photos to iCloud folder → batch OCR weekly
+
+**Decision criteria:** Only if you regularly take handwritten notes
+
+**Effort:** Medium
+**Priority:** Consider if handwriting remains part of workflow
+**Status:** Mentioned by user - revisit if needed
+
+---
+
+## Explicitly Not Interested
+
+*(Documented for future reference - don't reconsider unless context changes)*
+
+### Not Building
+
+1. **Web clipper extension** - Not interested in browser extensions
+2. **GitHub stars/repos integration** - Don't use GitHub enough to justify
+3. **Goodreads integration** - Don't use Goodreads
+4. **Meeting transcripts** - Not needed now (maybe when employed)
+5. **Email newsletters** - Will continue saving to Readwise manually
+6. **Substack API** - Would be interesting if they build an API, but not manually scraping
+7. **Browser history integration** - Not interested
+8. **Obsidian plugin** - Not using Obsidian
+9. **Alfred/Raycast workflow** - Not interested in these tools
+10. **Deduplication across sources** - Claude will handle when analyzing, OK with duplicates
+11. **Smart tagging** - Claude will read context and summarize, not worried about it
+
+### Rationale
+
+- Focus on content capture, not organization
+- Claude will handle analysis, connections, and summarization
+- Manual processes (like Readwise saves) are acceptable
+- Prefer simplicity over automation where automation isn't clearly valuable
+
+---
+
+## Previously Considered (Phase 6 from PROGRESS.md)
+
+**Status:** Low priority, revisit only if specific need emerges
+
+1. **Web interface** (Flask/Hugo for visual browsing) - Not needed, CLI sufficient
+2. **Voice assistant integration** - Not needed now
+3. **Enhanced cross-referencing** (auto-link related content) - Claude handles this
+4. **Export formats** (PDF, HTML, etc.) - Not needed, markdown is universal
+5. **Validation script** (check schema compliance) - Low priority
+6. **Migration scripts** (convert existing book files to new schema) - Not needed
+
+---
+
+## Implementation Notes
+
+**Before building anything new:**
+
+1. Use the system for 2-3 weeks as-is
+2. Track actual usage with `pkm stats`
+3. Note what you wish existed during real use
+4. Review this document with usage data
+5. Pick max 1-2 features to add
+
+**Avoid feature creep:**
+- Only build what directly solves a pain point
+- Prefer manual processes over complex automation
+- Keep the system simple and maintainable
+
+---
+
+## Decision Log
+
+| Date | Decision | Rationale |
+|------|----------|-----------|
+| 2024-11-12 | Defer all new features | Use system as-is for 2-3 weeks to understand real needs |
+| 2024-11-12 | RSS feeds: Maybe | Depends on blog reading habits, review after usage period |
+| 2024-11-12 | Weekly digest: Maybe | Depends on desire for email-based reflection |
+| 2024-11-12 | Everything else: No | See "Explicitly Not Interested" section |
+
+---
+
+## Next Review
+
+**When:** ~2024-12-03 (after 3 weeks of usage)
+
+**Bring to review:**
+- Output of `pkm stats`
+- Notes on what felt manual/annoying
+- Any content captured outside the system
+- This document for decision-making
+
+**Questions to answer:**
+- Did RSS feeds come up? How many blogs would benefit?
+- Would a weekly digest be useful based on actual usage?
+- Any pain points worth solving?
+- Is the system complete as-is?

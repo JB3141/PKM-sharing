@@ -25,7 +25,7 @@ tell application "iTerm"
         write text "claude"
         delay 3.0
         -- Send the sync request to Claude
-        write text "Please run sync_readwise.py, sync_podcasts.py, and sync_youtube.py sequentially using python3. Show me a summary of what was synced from each source."
+        write text "Please run sync_readwise.py, sync_podcasts.py, sync_youtube.py, and sync_twitter_bookmarks.py sequentially using python3. Show me a summary of what was synced from each source."
     end tell
     -- Press Enter to submit using System Events
     delay 0.2

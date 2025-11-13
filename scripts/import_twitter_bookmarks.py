@@ -21,15 +21,19 @@ import re
 from datetime import datetime, timezone
 from pathlib import Path
 import subprocess
+import urllib.request
+import urllib.error
 
 # Paths
 PKM_ROOT = Path(__file__).parent.parent
 TWITTER_DIR = PKM_ROOT / "bookmarks" / "twitter"
+TWITTER_MEDIA_DIR = PKM_ROOT / "media" / "twitter"
 METADATA_DIR = PKM_ROOT / ".metadata"
 TWEET_ID_MAP_FILE = METADATA_DIR / "twitter-id-to-filename.json"
 
 # Ensure directories exist
 TWITTER_DIR.mkdir(parents=True, exist_ok=True)
+TWITTER_MEDIA_DIR.mkdir(parents=True, exist_ok=True)
 
 
 def load_tweet_id_map():
@@ -67,6 +71,17 @@ def generate_filename(tweet_text, tweet_id):
     return f"{slug}-{tweet_id}.md"
 
 
+def extract_username_from_author(author_str):
+    """Extract username from author string like 'Name@username·Date'."""
+    if '@' in author_str:
+        # Split by @ and take the part after it
+        parts = author_str.split('@', 1)[1]
+        # Remove date part (everything after ·)
+        username = parts.split('·')[0].strip()
+        return username
+    return author_str.strip()
+
+
 def extract_tweet_data(tweet_obj):
     """Extract relevant data from different JSON formats."""
     # Different extensions use different formats, try to handle them all
@@ -85,14 +100,20 @@ def extract_tweet_data(tweet_obj):
             "favorite_count": tweet_obj.get("favorite_count", 0),
         }
 
-    # Try simpler format (some extensions)
+    # Try simpler format (some extensions) - includes Twitter Bookmark Exporter
     elif "text" in tweet_obj:
+        # Twitter Bookmark Exporter format: {"text": "...", "author": "Name@username·Date", ...}
+        raw_author = tweet_obj.get("author", "")
+        username = extract_username_from_author(raw_author) if raw_author else (
+            tweet_obj.get("username", "unknown")
+        )
+
         return {
             "id": tweet_obj.get("id") or tweet_obj.get("tweet_id", ""),
             "text": tweet_obj.get("text", ""),
-            "author": tweet_obj.get("username", "") or tweet_obj.get("author", ""),
-            "author_name": tweet_obj.get("name", "") or tweet_obj.get("author_name", ""),
-            "created_at": tweet_obj.get("created_at", "") or tweet_obj.get("date", ""),
+            "author": username,
+            "author_name": raw_author.split('@')[0].strip() if '@' in raw_author else raw_author,
+            "created_at": tweet_obj.get("timestamp", "") or tweet_obj.get("created_at", "") or tweet_obj.get("date", ""),
             "urls": tweet_obj.get("urls", []),
             "media": tweet_obj.get("media", []),
             "retweet_count": tweet_obj.get("retweets", 0),
@@ -135,7 +156,38 @@ def parse_twitter_date(date_str):
             return date_str
 
 
-def create_tweet_frontmatter(tweet_data):
+def download_media(media_url, tweet_id, media_index):
+    """Download media file and return local path."""
+    try:
+        # Get file extension from URL
+        ext = media_url.split('.')[-1].split('?')[0]  # Remove query params
+        if ext not in ['jpg', 'jpeg', 'png', 'gif', 'webp']:
+            ext = 'jpg'  # Default to jpg
+
+        # Create filename: tweet-id-index.ext
+        filename = f"{tweet_id}-{media_index}.{ext}"
+        filepath = TWITTER_MEDIA_DIR / filename
+
+        # Skip if already downloaded
+        if filepath.exists():
+            return str(filepath.relative_to(PKM_ROOT))
+
+        # Download with user agent (Twitter might block without it)
+        headers = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36'}
+        req = urllib.request.Request(media_url, headers=headers)
+
+        with urllib.request.urlopen(req, timeout=10) as response:
+            filepath.write_bytes(response.read())
+
+        print(f"  📥 Downloaded image {media_index + 1}")
+        return str(filepath.relative_to(PKM_ROOT))
+
+    except Exception as e:
+        print(f"  ⚠️  Failed to download media: {e}")
+        return None
+
+
+def create_tweet_frontmatter(tweet_data, local_media_paths=None):
     """Create YAML frontmatter from tweet data."""
     tweet_id = tweet_data["id"]
     author = tweet_data["author"]
@@ -176,6 +228,12 @@ def create_tweet_frontmatter(tweet_data):
             if media_url:
                 fm.append(f"  - {media_url}")
 
+    if local_media_paths:
+        fm.append("local_media:")
+        for path in local_media_paths:
+            if path:
+                fm.append(f"  - {path}")
+
     fm.append("---")
     fm.append("")
 
@@ -199,18 +257,34 @@ def import_tweet(tweet_obj, tweet_map):
                 print(f"Already imported: {tweet_id}")
                 return False
 
+        # Download media files
+        local_media_paths = []
+        if tweet_data["media"]:
+            print(f"📸 Downloading {len(tweet_data['media'])} image(s)...")
+            for i, media_url in enumerate(tweet_data["media"]):
+                if media_url:
+                    local_path = download_media(media_url, tweet_id, i)
+                    if local_path:
+                        local_media_paths.append(local_path)
+
         # Generate filename
         filename = generate_filename(tweet_data["text"], tweet_id)
         filepath = TWITTER_DIR / filename
 
         # Create content
-        frontmatter = create_tweet_frontmatter(tweet_data)
+        frontmatter = create_tweet_frontmatter(tweet_data, local_media_paths)
         tweet_text = tweet_data["text"]
 
         # Build full content
         content_parts = [frontmatter]
         content_parts.append("## Tweet\n")
         content_parts.append(f"{tweet_text}\n")
+
+        # Add media images
+        if local_media_paths:
+            content_parts.append("\n## Media\n")
+            for i, media_path in enumerate(local_media_paths, 1):
+                content_parts.append(f"![Image {i}](../../{media_path})\n")
 
         # Add linked content section if URLs present
         if tweet_data["urls"]:

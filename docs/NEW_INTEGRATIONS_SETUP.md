@@ -40,31 +40,44 @@ pkm query "tag:Vienna"  # All bookmarks tagged with Vienna
 
 ---
 
-## 2. Twitter Bookmarks Setup (10 minutes)
+## 2. Twitter Bookmarks Setup (5 minutes)
 
-### Install Browser Extension
+### Install Chrome Extension
 
-**Recommended Extensions:**
-- **Twitter Web Exporter** (GitHub, open source): https://github.com/prinsss/twitter-web-exporter
-- **BookmarkSave** (Chrome): Search "BookmarkSave" in Chrome Web Store
-- **Export Twitter Bookmarks** (Chrome): Search in Chrome Web Store
+**Recommended Extension:**
+- **Twitter Bookmark Exporter**: https://chromewebstore.google.com/detail/twitter-bookmark-exporter/aggiedibmjnhcjlngcffegdhfdmfjodc
+  - Exports bookmarks to JSON format
+  - Simple one-click export
+  - Install from Chrome Web Store
 
-### Export Workflow
+**How to install:**
+1. Click the link above in Chrome
+2. Click "Add to Chrome"
+3. Pin the extension (click puzzle icon → pin Twitter Bookmark Exporter)
 
-1. **In Browser:**
-   - Click extension icon
+### Automated Export Workflow
+
+The sync is now fully automated! During your weekly `pkmsync://sync`:
+
+1. **Chrome opens automatically** to Twitter bookmarks page
+2. **Notification appears**: "Scroll bookmarks → Click extension → Export JSON"
+3. **You perform these manual steps:**
+   - Scroll through bookmarks (extension captures automatically)
+   - Click extension icon in toolbar
    - Click "Export Bookmarks"
    - Choose JSON format
    - Save to Downloads folder
+4. **Script auto-detects** the export file and imports it
+5. **Done!** Tweets saved to `bookmarks/twitter/`
 
-2. **Import to PKM:**
-   ```bash
-   python3 scripts/import_twitter_bookmarks.py ~/Downloads/twitter-bookmarks.json
-   ```
+**Manual Import (if needed):**
+```bash
+python3 scripts/import_twitter_bookmarks.py ~/Downloads/twitter-bookmarks.json
+```
 
-3. **Result:** Tweets saved to `bookmarks/twitter/` with author, links, media URLs, and engagement stats!
+**Result:** Tweets saved to `bookmarks/twitter/` with author, links, media URLs, and engagement stats!
 
-**Frequency:** Weekly export and import (manual process, takes 2 minutes)
+**Frequency:** Weekly export during automated sync (takes 2 minutes)
 
 ---
 
@@ -186,6 +199,13 @@ open "pkmsync://sync"
 - ✅ Raindrop bookmarks
 - ✅ Apple Notes
 - ✅ Voice memos (with confirmation)
+- ✅ Twitter bookmarks (opens Chrome, waits for export, auto-imports)
+
+**What happens during Twitter sync:**
+- Chrome opens to bookmarks page
+- You scroll, click extension, export JSON
+- Script auto-detects and imports
+- Takes ~2 minutes
 
 ### Manual Workflow
 
@@ -197,18 +217,16 @@ python3 scripts/sync_youtube.py
 python3 scripts/sync_raindrop.py
 python3 scripts/sync_apple_notes.py
 python3 scripts/sync_voice_memos.py
+python3 scripts/sync_twitter_bookmarks.py
 
-# 2. Twitter (if you exported this week)
-python3 scripts/import_twitter_bookmarks.py ~/Downloads/twitter-bookmarks.json
-
-# 3. Kindle (if connected)
+# 2. Kindle (if connected)
 cp /Volumes/Kindle/documents/My\ Clippings.txt imports/kindle/My\ Clippings.txt
 python3 scripts/import_kindle.py
 
-# 4. Process inbox
+# 3. Process inbox
 python3 scripts/process_inbox.py
 
-# 5. Commit
+# 4. Commit
 git add .
 git commit -m "Weekly sync: all sources"
 git push

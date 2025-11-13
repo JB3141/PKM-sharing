@@ -108,17 +108,23 @@ Syncs all your Raindrop bookmarks with:
 **Setup:** Get test token from https://app.raindrop.io/settings/integrations → Create app → Copy test token → Save to `.metadata/raindrop-token.txt`
 
 ### 6. Twitter Bookmarks
-**Source:** Twitter bookmarks via browser extension export
-**Frequency:** Weekly manual export
-**Command:** `python scripts/import_twitter_bookmarks.py path/to/bookmarks.json`
+**Source:** Twitter bookmarks via Chrome extension export
+**Frequency:** Weekly automated sync
+**Command:** `python scripts/sync_twitter_bookmarks.py`
+
+Automated workflow that:
+- Opens Chrome to Twitter bookmarks page
+- Waits for you to export bookmarks via extension
+- Auto-detects export file in Downloads
+- Automatically imports to `bookmarks/twitter/`
 
 Imports Twitter bookmarks with:
 - Tweet text and author
 - Links and media URLs
 - Timestamps and engagement stats
-- Saves to `bookmarks/twitter/`
+- Deduplication by tweet ID
 
-**Setup:** Install browser extension (Twitter Web Exporter, BookmarkSave, or similar) → Export bookmarks as JSON → Run import script
+**Setup:** Install Chrome extension "Twitter Bookmark Exporter" from Chrome Web Store: https://chromewebstore.google.com/detail/twitter-bookmark-exporter/aggiedibmjnhcjlngcffegdhfdmfjodc
 
 ### 7. Apple Notes Quick Capture
 **Source:** Single "PKM Inbox" note in Apple Notes
@@ -189,7 +195,7 @@ python scripts/sync_raindrop.py
 # One command to sync everything!
 open "pkmsync://sync"
 ```
-This runs ALL syncs automatically: Readwise, podcasts, YouTube, Raindrop, Apple Notes, and voice memos.
+This runs ALL syncs automatically: Readwise, podcasts, YouTube, Raindrop, Apple Notes, voice memos, and Twitter bookmarks. The Twitter sync will open Chrome and wait for you to export (takes ~2 minutes).
 
 **Option B: Manual Sync**
 ```bash
@@ -200,11 +206,9 @@ python scripts/sync_youtube.py
 python scripts/sync_raindrop.py
 python scripts/sync_apple_notes.py
 python scripts/sync_voice_memos.py  # Transcribes voice notes with cost confirmation
+python scripts/sync_twitter_bookmarks.py  # Opens Chrome, waits for export, auto-imports
 
-# 2. Import Twitter bookmarks (if you have new export)
-python scripts/import_twitter_bookmarks.py ~/Downloads/twitter-bookmarks.json
-
-# 3. Connect Kindle and copy clippings (if available)
+# 2. Connect Kindle and copy clippings (if available)
 cp /Volumes/Kindle/documents/My\ Clippings.txt imports/kindle/My\ Clippings.txt
 python scripts/import_kindle.py
 
@@ -225,7 +229,7 @@ open "pkmsync://sync"
 ```
 
 This opens iTerm2 and runs Claude Code to sync all sources (Readwise, podcasts,
-YouTube, Raindrop, Apple Notes, voice memos) automatically. Perfect for:
+YouTube, Raindrop, Apple Notes, voice memos, Twitter bookmarks) automatically. Perfect for:
 - Browser bookmarks
 - Alfred/Raycast shortcuts
 - Siri Shortcuts
