@@ -24,7 +24,7 @@ on open location this_URL
 				delay 0.5
 				write text "claude"
 				delay 5.0
-				write text "Please run the following sync scripts sequentially: sync_readwise.py, sync_kindle.py, sync_podcasts.py, sync_youtube.py, sync_twitter_bookmarks.py, sync_raindrop.py, sync_apple_notes.py, and sync_voice_memos.py. The Twitter sync will open Chrome to the bookmarks page and wait for you to export - just follow the on-screen instructions. Show me a summary of what was synced from each source, grouped by source then entry then highlights."
+				write text "Run sync scripts in TWO PHASES: PHASE 1 - Start ALL in PARALLEL (background): python3 scripts/sync_readwise.py, python3 scripts/sync_kindle.py, python3 scripts/sync_podcasts.py, python3 scripts/sync_youtube.py, python3 scripts/sync_apple_notes.py, python3 scripts/sync_voice_memos.py, python3 scripts/sync_twitter_bookmarks.py (opens Chrome for manual export). Wait for ALL Phase 1 to complete. PHASE 2 - Run after Phase 1: python3 scripts/sync_raindrop.py (depends on Twitter completion). Show consolidated summary grouped by source → entry → highlights."
 				delay 0.3
 				-- Send return key to execute the prompt
 				write text ""
@@ -62,7 +62,7 @@ on run
 				delay 0.5
 				write text "claude"
 				delay 5.0
-				write text "Please run the following sync scripts sequentially: sync_readwise.py, sync_kindle.py, sync_podcasts.py, sync_youtube.py, sync_twitter_bookmarks.py, sync_raindrop.py, sync_apple_notes.py, and sync_voice_memos.py. The Twitter sync will open Chrome to the bookmarks page and wait for you to export - just follow the on-screen instructions. Show me a summary of what was synced from each source, grouped by source then entry then highlights."
+				write text "Run sync scripts in TWO PHASES: PHASE 1 - Start ALL in PARALLEL (background): python3 scripts/sync_readwise.py, python3 scripts/sync_kindle.py, python3 scripts/sync_podcasts.py, python3 scripts/sync_youtube.py, python3 scripts/sync_apple_notes.py, python3 scripts/sync_voice_memos.py, python3 scripts/sync_twitter_bookmarks.py (opens Chrome for manual export). Wait for ALL Phase 1 to complete. PHASE 2 - Run after Phase 1: python3 scripts/sync_raindrop.py (depends on Twitter completion). Show consolidated summary grouped by source → entry → highlights."
 				delay 0.3
 				-- Send return key to execute the prompt
 				write text ""
