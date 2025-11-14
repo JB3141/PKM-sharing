@@ -241,21 +241,21 @@ def create_tweet_frontmatter(tweet_data, local_media_paths=None):
 
 
 def import_tweet(tweet_obj, tweet_map):
-    """Import a single tweet."""
+    """Import a single tweet and return tweet details if successful."""
     try:
         tweet_data = extract_tweet_data(tweet_obj)
         tweet_id = tweet_data["id"]
 
         if not tweet_id or tweet_id == "unknown":
-            print(f"⚠️  Skipping tweet with no ID")
-            return False
+            print(f"⚠️  Skipping tweet with no ID", file=sys.stderr)
+            return None
 
         # Check if already imported
         if tweet_id in tweet_map:
             existing_file = TWITTER_DIR / tweet_map[tweet_id]
             if existing_file.exists():
-                print(f"Already imported: {tweet_id}")
-                return False
+                print(f"Already imported: {tweet_id}", file=sys.stderr)
+                return None
 
         # Download media files
         local_media_paths = []
@@ -298,12 +298,21 @@ def import_tweet(tweet_obj, tweet_map):
         # Write file
         filepath.write_text(full_content)
         tweet_map[tweet_id] = filename
-        print(f"✓ Imported: @{tweet_data['author']} - {tweet_data['text'][:50]}...")
-        return True
+        print(f"✓ Imported: @{tweet_data['author']} - {tweet_data['text'][:50]}...", file=sys.stderr)
+
+        # Return tweet details for summary
+        return {
+            "author": tweet_data["author"],
+            "author_name": tweet_data["author_name"],
+            "text": tweet_data["text"],
+            "tweet_id": tweet_id,
+            "tweet_url": f"https://twitter.com/{tweet_data['author']}/status/{tweet_id}",
+            "created_at": tweet_data["created_at"]
+        }
 
     except Exception as e:
-        print(f"❌ Error importing tweet: {e}")
-        return False
+        print(f"❌ Error importing tweet: {e}", file=sys.stderr)
+        return None
 
 
 def send_notification(title, message, success=True):
@@ -356,29 +365,30 @@ def main():
             print(f"Error: Unexpected JSON structure")
             sys.exit(1)
 
-        print(f"Found {len(tweets)} tweets to import")
+        print(f"Found {len(tweets)} tweets to import", file=sys.stderr)
 
         # Load existing map
         tweet_map = load_tweet_id_map()
 
         # Import each tweet
-        imported_count = 0
-        skipped_count = 0
+        imported_tweets = []
 
         for tweet_obj in tweets:
-            if import_tweet(tweet_obj, tweet_map):
-                imported_count += 1
-            else:
-                skipped_count += 1
+            result = import_tweet(tweet_obj, tweet_map)
+            if result:
+                imported_tweets.append(result)
 
         # Save map
         save_tweet_id_map(tweet_map)
 
-        # Summary
-        print("\n=== Import Complete ===")
-        print(f"Imported: {imported_count} new tweets")
-        print(f"Skipped: {skipped_count} (already imported or errors)")
-        print(f"Total tweets in collection: {len(tweet_map)}")
+        imported_count = len(imported_tweets)
+        skipped_count = len(tweets) - imported_count
+
+        # Summary to stderr
+        print("\n=== Import Complete ===", file=sys.stderr)
+        print(f"Imported: {imported_count} new tweets", file=sys.stderr)
+        print(f"Skipped: {skipped_count} (already imported or errors)", file=sys.stderr)
+        print(f"Total tweets in collection: {len(tweet_map)}", file=sys.stderr)
 
         # Notification
         if imported_count > 0:
@@ -394,12 +404,27 @@ def main():
                 success=True
             )
 
+        # Output JSON summary to stdout
+        output = {
+            "source": "Twitter Bookmarks",
+            "new": imported_count,
+            "updated": 0,
+            "errors": 0,
+            "warnings": 0,
+            "items": imported_tweets
+        }
+        print(json.dumps(output, indent=2))
+
     except json.JSONDecodeError as e:
-        print(f"Error: Invalid JSON file: {e}")
+        print(f"Error: Invalid JSON file: {e}", file=sys.stderr)
+        output = {"source": "Twitter Bookmarks", "new": 0, "updated": 0, "errors": 1, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         sys.exit(1)
     except Exception as e:
-        print(f"Error: {e}")
+        print(f"Error: {e}", file=sys.stderr)
         send_notification("Twitter Import Failed", str(e), success=False)
+        output = {"source": "Twitter Bookmarks", "new": 0, "updated": 0, "errors": 1, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         sys.exit(1)
 
 

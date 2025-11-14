@@ -2,7 +2,7 @@
 
 Ideas for future polish and integrations. Review after 2-3 weeks of usage.
 
-**Last Updated:** 2024-11-12
+**Last Updated:** 2025-11-12
 
 ---
 
@@ -43,7 +43,41 @@ Ideas for future polish and integrations. Review after 2-3 weeks of usage.
 
 ---
 
-### 2. Weekly Digest Email
+### 2. Shareable PKM Template
+
+**Description:** Strip actual data from PKM system to create shareable template
+
+**What would be included:**
+- All scripts and automation (sync scripts, voice memos, etc.)
+- Directory structure and schema
+- Documentation (README, setup guides)
+- Configuration templates
+- Example files showing data structure
+
+**What would be excluded:**
+- Personal content (articles, books, highlights, tweets, voice memos)
+- API tokens and credentials
+- Specific personal metadata
+
+**Why it could be valuable:**
+- Share the PKM system structure with others
+- Help others set up similar workflows
+- Demonstrate the architecture without exposing personal data
+- Create template for future instances
+
+**How it would work:**
+- Script to create sanitized copy
+- Replace actual content with example/template content
+- Keep all automation and structure intact
+- Include setup instructions for new users
+
+**Effort:** Medium (need careful data filtering, documentation)
+**Priority:** TBD - depends on desire to share publicly
+**Status:** Requested 2025-11-14 via voice memo
+
+---
+
+### 3. Weekly Digest Email
 
 **Description:** Sunday email tracking your knowledge work
 
@@ -63,7 +97,7 @@ Ideas for future polish and integrations. Review after 2-3 weeks of usage.
 
 ---
 
-### 3. Link Rot Protection
+### 4. Link Rot Protection
 
 **Description:** Archive web page snapshots when you save articles
 
@@ -81,7 +115,7 @@ Ideas for future polish and integrations. Review after 2-3 weeks of usage.
 
 ---
 
-### 4. Photo OCR for Handwritten Notes
+### 5. Photo OCR for Handwritten Notes
 
 **Description:** Take photo of handwritten notes → OCR → inbox
 
@@ -96,6 +130,38 @@ Ideas for future polish and integrations. Review after 2-3 weeks of usage.
 **Effort:** Medium
 **Priority:** Consider if handwriting remains part of workflow
 **Status:** Mentioned by user - revisit if needed
+
+---
+
+### 6. MCP Server for Claude Desktop
+
+**Description:** Custom MCP server exposing PKM query tools to Claude Desktop
+
+**Problem:** Claude Desktop Projects have size limits - your PKM is 5x too large to upload
+
+**What it would provide:**
+- `search_highlights` - Search across all highlights
+- `get_recent_notes` - See what you've imported recently
+- `summarize_book` - Analyze highlights from a specific book
+- `find_themes` - Find patterns across notes
+- Live file access as Claude Code updates files
+
+**Why it could be valuable:**
+- Desktop conversations have better continuity than Code
+- You want full PKM context without manual file path references
+- Bypass Projects size limits with query-based access
+
+**How it would work:**
+- Build MCP server with read-only file system access
+- Register with Claude Desktop config
+- Query tools appear in Desktop conversations
+- Desktop reads current file state (sees Claude Code changes)
+
+**Decision criteria:** If you frequently want to discuss PKM content in longer Desktop conversations
+
+**Effort:** Medium (MCP protocol setup, query tool implementation)
+**Priority:** TBD - reconsider in a few weeks after trying Desktop workflows
+**Status:** Consider after determining how much you use Desktop vs Code for PKM analysis
 
 ---
 
@@ -164,21 +230,25 @@ Ideas for future polish and integrations. Review after 2-3 weeks of usage.
 | 2024-11-12 | RSS feeds: Maybe | Depends on blog reading habits, review after usage period |
 | 2024-11-12 | Weekly digest: Maybe | Depends on desire for email-based reflection |
 | 2024-11-12 | Everything else: No | See "Explicitly Not Interested" section |
+| 2025-11-12 | MCP server: Reconsider | Added to review list - depends on Desktop vs Code usage patterns |
 
 ---
 
 ## Next Review
 
-**When:** ~2024-12-03 (after 3 weeks of usage)
+**When:** ~2025-12-03 (after a few more weeks of usage)
 
 **Bring to review:**
 - Output of `pkm stats`
 - Notes on what felt manual/annoying
 - Any content captured outside the system
+- Desktop vs Code usage patterns
 - This document for decision-making
 
 **Questions to answer:**
 - Did RSS feeds come up? How many blogs would benefit?
 - Would a weekly digest be useful based on actual usage?
+- Are you using Desktop or Code more for PKM analysis?
+- Would MCP server improve Desktop workflow?
 - Any pain points worth solving?
 - Is the system complete as-is?

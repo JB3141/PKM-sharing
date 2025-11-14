@@ -34,8 +34,10 @@ SYNC_STATE_FILE = METADATA_DIR / "sync-state.json"
 LOG_DIR = METADATA_DIR / "sync-logs"
 
 # API Configuration
-READWISE_API_BASE = "https://readwise.io/api/v3"
-READER_ENDPOINT = f"{READWISE_API_BASE}/list/"
+READWISE_API_V3_BASE = "https://readwise.io/api/v3"
+READWISE_API_V2_BASE = "https://readwise.io/api/v2"
+READER_ENDPOINT = f"{READWISE_API_V3_BASE}/list/"
+EXPORT_ENDPOINT = f"{READWISE_API_V2_BASE}/export/"
 
 # Ensure directories exist
 ARTICLES_DIR.mkdir(exist_ok=True)
@@ -53,6 +55,7 @@ class SyncLogger:
         self.warnings = []
         self.new_articles = 0
         self.updated_articles = 0
+        self.synced_items = []  # Track detailed item info for summary
 
     def log(self, message, level="INFO"):
         """Log message to file and console."""
@@ -63,8 +66,8 @@ class SyncLogger:
         with open(self.log_file, "a") as f:
             f.write(log_line + "\n")
 
-        # Print to console
-        print(log_line)
+        # Print to console (stderr to keep stdout clean for JSON)
+        print(log_line, file=sys.stderr)
 
         # Track errors/warnings
         if level == "ERROR":
@@ -83,7 +86,8 @@ class SyncLogger:
             "new_articles": self.new_articles,
             "updated_articles": self.updated_articles,
             "errors": len(self.errors),
-            "warnings": len(self.warnings)
+            "warnings": len(self.warnings),
+            "items": self.synced_items
         }
 
 
@@ -221,6 +225,134 @@ def fetch_articles(token, updated_after=None, logger=None):
     return all_documents
 
 
+def fetch_article_highlights(token, updated_after=None, logger=None):
+    """Fetch article highlights from Readwise v2 Export API."""
+    headers = {"Authorization": f"Token {token}"}
+    all_articles_with_highlights = []
+    next_page_cursor = None
+    page_count = 0
+
+    while True:
+        page_count += 1
+        params = {"category": "articles"}
+
+        if updated_after:
+            params["updatedAfter"] = updated_after
+
+        if next_page_cursor:
+            params["pageCursor"] = next_page_cursor
+
+        if logger:
+            logger.log(f"Fetching article highlights page {page_count}...")
+
+        response = requests.get(EXPORT_ENDPOINT, headers=headers, params=params)
+
+        if response.status_code != 200:
+            error_msg = f"API error: {response.status_code} - {response.text}"
+            if logger:
+                logger.log(error_msg, "ERROR")
+            raise Exception(error_msg)
+
+        data = response.json()
+        articles = data.get("results", [])
+        all_articles_with_highlights.extend(articles)
+
+        if logger:
+            logger.log(f"Retrieved {len(articles)} articles with highlights from page {page_count}")
+
+        next_page_cursor = data.get("nextPageCursor")
+        if not next_page_cursor:
+            break
+
+        # Rate limiting
+        time.sleep(0.5)
+
+    if logger:
+        logger.log(f"Total articles with highlights: {len(all_articles_with_highlights)}")
+
+    return all_articles_with_highlights
+
+
+def add_highlights_to_article(article_file, highlights, title, logger):
+    """Add Reader highlights to an existing article file."""
+    if not highlights:
+        return 0
+
+    with open(article_file, 'r', encoding='utf-8') as f:
+        content = f.read()
+
+    # Check if Reader Highlights section already exists
+    new_highlights = highlights  # Default to all highlights
+    if "## Reader Highlights" in content:
+        # Find existing highlight texts to avoid duplicates
+        existing_highlights = set()
+        # Extract existing highlights (between > markers)
+        for match in re.finditer(r'> (.+?)(?:\n|$)', content):
+            existing_highlights.add(match.group(1).strip())
+
+        # Filter out existing highlights
+        new_highlights = [h for h in highlights if h['text'].strip() not in existing_highlights]
+
+        if not new_highlights:
+            logger.log(f"  No new Reader highlights for '{title}' (all already exist)")
+            return 0
+
+        # Find Reader Highlights section and append
+        reader_section_match = re.search(r'(## Reader Highlights.*?)(?=\n##|\Z)', content, re.DOTALL)
+        if reader_section_match:
+            reader_section = reader_section_match.group(1)
+
+            # Build new highlights markdown
+            new_highlights_md = ""
+            for h in new_highlights:
+                highlight_text = h['text'].strip()
+                note = h.get('note', '').strip()
+                highlighted_at = h.get('highlighted_at', '')
+
+                new_highlights_md += f"> {highlight_text}\n\n"
+                if note:
+                    new_highlights_md += f"**Note:** {note}\n\n"
+                if highlighted_at:
+                    new_highlights_md += f"*Highlighted: {highlighted_at}*\n\n"
+                new_highlights_md += "---\n\n"
+
+            # Replace the Reader Highlights section with updated content
+            updated_section = reader_section + new_highlights_md
+            content = content.replace(reader_section, updated_section)
+
+        logger.log(f"  Added {len(new_highlights)} new Reader highlights to '{title}'")
+    else:
+        # No Reader Highlights section yet, add it after frontmatter
+        frontmatter_end = content.find('---', 3)
+        if frontmatter_end == -1:
+            logger.log(f"  Could not find frontmatter end in '{title}'", "WARNING")
+            return 0
+
+        # Build highlights markdown
+        highlights_md = "\n\n## Reader Highlights\n\n"
+        for h in new_highlights:
+            highlight_text = h['text'].strip()
+            note = h.get('note', '').strip()
+            highlighted_at = h.get('highlighted_at', '')
+
+            highlights_md += f"> {highlight_text}\n\n"
+            if note:
+                highlights_md += f"**Note:** {note}\n\n"
+            if highlighted_at:
+                highlights_md += f"*Highlighted: {highlighted_at}*\n\n"
+            highlights_md += "---\n\n"
+
+        # Insert after frontmatter
+        content = content[:frontmatter_end + 3] + highlights_md + content[frontmatter_end + 3:]
+        logger.log(f"  Added {len(new_highlights)} Reader highlights to '{title}'")
+
+    # Write updated content
+    with open(article_file, 'w', encoding='utf-8') as f:
+        f.write(content)
+
+    return len(new_highlights)
+
+
 def wrap_text(text, width=80, indent=2):
     """Wrap text at specified width with indentation for YAML folded scalars."""
     words = text.split()
@@ -309,12 +441,12 @@ def create_article_frontmatter(doc):
 
 
 def sync_article(doc, url_map, logger):
-    """Sync a single article."""
+    """Sync a single article and return item details if successful."""
     # Use Readwise URL as deduplication key (stable and unique)
     readwise_url = doc.get("url", "")
     if not readwise_url:
         logger.log("Skipping document with no URL", "WARNING")
-        return False
+        return None
 
     title = doc.get("title", "Untitled")
 
@@ -323,21 +455,21 @@ def sync_article(doc, url_map, logger):
         existing_file = ARTICLES_DIR / url_map[readwise_url]
         if existing_file.exists():
             logger.log(f"Already synced: {title}", "INFO")
-            return False
+            return None
 
     # Get HTML content (field name is 'html_content' when using withHtmlContent=true)
     html_content = doc.get("html_content") or doc.get("content")
     if not html_content:
         logger.log(f"No content for: {title}", "WARNING")
         logger.warnings.append(f"No content: {title}")
-        return False
+        return None
 
     # Convert to markdown
     try:
         markdown_content = html_to_markdown(html_content)
     except Exception as e:
         logger.log(f"Failed to convert HTML for '{title}': {e}", "ERROR")
-        return False
+        return None
 
     # Generate filename (using Readwise URL for hash stability)
     filename = generate_filename(title, readwise_url)
@@ -353,10 +485,22 @@ def sync_article(doc, url_map, logger):
         url_map[readwise_url] = filename
         logger.log(f"✓ Synced: {title}", "INFO")
         logger.new_articles += 1
-        return True
+
+        # Extract content preview (first 200 chars of markdown, no newlines)
+        content_preview = markdown_content.replace('\n', ' ')[:200].strip()
+        if len(markdown_content) > 200:
+            content_preview += "..."
+
+        # Return item details for summary
+        return {
+            "title": title,
+            "author": doc.get("author", "Unknown"),
+            "url": doc.get("source_url", readwise_url),
+            "content_preview": content_preview
+        }
     except Exception as e:
         logger.log(f"Failed to write '{filename}': {e}", "ERROR")
-        return False
+        return None
 
 
 def send_notification(title, message, success=True):
@@ -407,12 +551,82 @@ def main():
             logger.log("No new articles to sync")
             summary = logger.finalize()
             send_notification("Readwise Sync", "No new articles", success=True)
+            # Output JSON summary to stdout
+            output = {
+                "source": "Readwise Articles",
+                "new": 0,
+                "updated": 0,
+                "errors": 0,
+                "warnings": 0,
+                "items": []
+            }
+            print(json.dumps(output, indent=2))
             return
 
         # Sync each article
         logger.log(f"Processing {len(documents)} articles...")
         for doc in documents:
-            sync_article(doc, url_map, logger)
+            item_details = sync_article(doc, url_map, logger)
+            if item_details:
+                logger.synced_items.append(item_details)
+
+        # Fetch and sync article highlights from v2 API
+        logger.log("Fetching article highlights from Readwise...")
+        try:
+            articles_with_highlights = fetch_article_highlights(
+                token,
+                updated_after=updated_after if not full_sync else None,
+                logger=logger
+            )
+
+            if articles_with_highlights:
+                logger.log(f"Processing highlights for {len(articles_with_highlights)} articles...")
+
+                # Build mapping of article title -> file for matching
+                title_to_file = {}
+                for article_file in ARTICLES_DIR.glob("*.md"):
+                    try:
+                        with open(article_file, 'r', encoding='utf-8') as f:
+                            content = f.read()
+                            match = re.search(r'^title: ["\']?(.+?)["\']?\s*$', content, re.MULTILINE)
+                            if match:
+                                title = match.group(1).strip()
+                                title_to_file[title] = article_file
+                    except Exception:
+                        continue
+
+                # Process highlights for each article
+                total_highlights_added = 0
+                for article_data in articles_with_highlights:
+                    article_title = article_data.get('title', '')
+                    highlights = article_data.get('highlights', [])
+
+                    if article_title in title_to_file and highlights:
+                        count = add_highlights_to_article(
+                            title_to_file[article_title],
+                            highlights,
+                            article_title,
+                            logger
+                        )
+                        total_highlights_added += count
+
+                        # Update the synced item if it exists
+                        for item in logger.synced_items:
+                            if item.get('title') == article_title:
+                                item['highlights_count'] = count
+                                item['highlights'] = [
+                                    {
+                                        'text': h['text'],
+                                        'note': h.get('note', ''),
+                                        'highlighted_at': h.get('highlighted_at', '')
+                                    }
+                                    for h in highlights[:5]  # First 5 highlights for summary
+                                ]
+                                break
+
+                logger.log(f"Added {total_highlights_added} highlights across articles")
+        except Exception as e:
+            logger.log(f"Error fetching highlights: {e}", "WARNING")
 
         # Save state
         save_url_map(url_map)
@@ -441,10 +655,31 @@ def main():
                 success=True
             )
 
+        # Output JSON summary to stdout for cmd_sync to parse
+        output = {
+            "source": "Readwise Articles",
+            "new": summary['new_articles'],
+            "updated": summary.get('updated_articles', 0),
+            "errors": summary['errors'],
+            "warnings": summary['warnings'],
+            "items": summary['items']
+        }
+        print(json.dumps(output, indent=2))
+
     except Exception as e:
         logger.log(f"Fatal error: {e}", "ERROR")
         logger.finalize()
         send_notification("Readwise Sync Failed", str(e), success=False)
+        # Output error JSON
+        output = {
+            "source": "Readwise Articles",
+            "new": 0,
+            "updated": 0,
+            "errors": 1,
+            "warnings": 0,
+            "items": []
+        }
+        print(json.dumps(output, indent=2))
         sys.exit(1)
 
 

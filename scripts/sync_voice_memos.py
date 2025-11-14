@@ -176,6 +176,167 @@ def transcribe_audio(audio_path, service="local"):
         raise ValueError(f"Unknown transcription service: {service}")
 
 
+def load_books_and_articles_index():
+    """Load index of existing books and articles for matching."""
+    index = {
+        'books': {},
+        'articles': {}
+    }
+
+    # Load books
+    books_dir = PKM_ROOT / "books"
+    if books_dir.exists():
+        for book_file in books_dir.glob("*.md"):
+            try:
+                with open(book_file, 'r', encoding='utf-8') as f:
+                    content = f.read()
+                    # Extract title and author from frontmatter
+                    title_match = re.search(r'^title: ["\']?(.+?)["\']?\s*$', content, re.MULTILINE)
+                    author_match = re.search(r'^author: ["\']?(.+?)["\']?\s*$', content, re.MULTILINE)
+
+                    if title_match:
+                        title = title_match.group(1).strip()
+                        author = author_match.group(1).strip() if author_match else None
+
+                        # Normalize for matching
+                        normalized_title = re.sub(r'[^\w\s]', '', title.lower()).strip()
+
+                        index['books'][normalized_title] = {
+                            'file': book_file,
+                            'title': title,
+                            'author': author
+                        }
+            except Exception:
+                continue
+
+    # Load articles
+    articles_dir = PKM_ROOT / "articles"
+    if articles_dir.exists():
+        for article_file in articles_dir.glob("*.md"):
+            try:
+                with open(article_file, 'r', encoding='utf-8') as f:
+                    content = f.read()
+                    title_match = re.search(r'^title: ["\']?(.+?)["\']?\s*$', content, re.MULTILINE)
+                    author_match = re.search(r'^author: ["\']?(.+?)["\']?\s*$', content, re.MULTILINE)
+
+                    if title_match:
+                        title = title_match.group(1).strip()
+                        author = author_match.group(1).strip() if author_match else None
+
+                        normalized_title = re.sub(r'[^\w\s]', '', title.lower()).strip()
+
+                        index['articles'][normalized_title] = {
+                            'file': article_file,
+                            'title': title,
+                            'author': author
+                        }
+            except Exception:
+                continue
+
+    return index
+
+
+def detect_book_or_article_reference(transcription, index):
+    """Detect if transcription is about a book or article.
+
+    Returns: (type, match_info, confidence) where:
+    - type: 'book', 'article', or None
+    - match_info: dict with 'file', 'title', 'author', 'detected_phrase'
+    - confidence: 'high', 'medium', 'low'
+    """
+    text_lower = transcription.lower()
+
+    # Keywords that indicate book/article notes
+    book_indicators = [
+        'voice note for',
+        'notes on',
+        'reading',
+        'book',
+        'highlights from',
+        'thoughts on',
+        'introduction to'
+    ]
+
+    # Check if this looks like book/article notes
+    has_indicator = any(indicator in text_lower for indicator in book_indicators)
+
+    if not has_indicator:
+        return None, None, None
+
+    # Try to match against existing books
+    best_match = None
+    best_score = 0
+    match_type = None
+
+    for normalized_title, book_info in index['books'].items():
+        # Check if normalized title appears in text
+        if normalized_title in text_lower:
+            score = len(normalized_title)  # Longer matches are better
+            if score > best_score:
+                best_score = score
+                best_match = book_info
+                match_type = 'book'
+
+        # Check author name
+        if book_info['author']:
+            author_lower = book_info['author'].lower()
+            if author_lower in text_lower and len(author_lower) > 3:
+                score = len(author_lower) + 5  # Bonus for author match
+                if score > best_score:
+                    best_score = score
+                    best_match = book_info
+                    match_type = 'book'
+
+    # Try to match against existing articles
+    for normalized_title, article_info in index['articles'].items():
+        if normalized_title in text_lower:
+            score = len(normalized_title)
+            if score > best_score:
+                best_score = score
+                best_match = article_info
+                match_type = 'article'
+
+        if article_info['author']:
+            author_lower = article_info['author'].lower()
+            if author_lower in text_lower and len(author_lower) > 3:
+                score = len(author_lower) + 5
+                if score > best_score:
+                    best_score = score
+                    best_match = article_info
+                    match_type = 'article'
+
+    if best_match:
+        # Determine confidence based on match quality
+        if best_score > 20:
+            confidence = 'high'
+        elif best_score > 10:
+            confidence = 'medium'
+        else:
+            confidence = 'low'
+
+        # Find the detected phrase for logging
+        detected_phrase = None
+        for indicator in book_indicators:
+            if indicator in text_lower:
+                # Extract ~50 chars around the indicator
+                idx = text_lower.index(indicator)
+                start = max(0, idx - 10)
+                end = min(len(transcription), idx + 60)
+                detected_phrase = transcription[start:end].strip()
+                break
+
+        match_info = {
+            'file': best_match['file'],
+            'title': best_match['title'],
+            'author': best_match['author'],
+            'detected_phrase': detected_phrase or transcription[:100]
+        }
+
+        return match_type, match_info, confidence
+
+    return None, None, None
+
+
 def parse_filename_context(filename):
     """Extract context from filename (e.g., book name)."""
     # Format: pkm-voice-{context}-{timestamp}.m4a
@@ -194,6 +355,62 @@ def parse_filename_context(filename):
         return "book", context
 
     return None, None
+
+
+def add_voice_note_to_book_or_article(transcription, audio_file, target_file, title):
+    """Add voice note to existing book or article file."""
+    try:
+        with open(target_file, 'r', encoding='utf-8') as f:
+            content = f.read()
+
+        # Format timestamp
+        now = datetime.now()
+        timestamp_str = now.strftime("%Y-%m-%d %I:%M %p")
+
+        # Create voice note entry
+        voice_note = f"\n**{timestamp_str}** - Voice note\n\n{transcription}\n\n---\n"
+
+        # Find Voice Notes section or add it
+        if "## Voice Notes" in content:
+            # Add to existing section
+            # Find the section and append
+            voice_notes_match = re.search(r'(## Voice Notes.*?)(?=\n##|\Z)', content, re.DOTALL)
+            if voice_notes_match:
+                voice_notes_section = voice_notes_match.group(1)
+
+                # Remove placeholder text if present
+                if "*Voice notes will appear here" in voice_notes_section:
+                    voice_notes_section = re.sub(
+                        r'\*Voice notes will appear here.*?\n\n',
+                        '',
+                        voice_notes_section,
+                        flags=re.DOTALL
+                    )
+
+                updated_section = voice_notes_section + voice_note
+                content = content.replace(voice_notes_match.group(1), updated_section)
+        else:
+            # Add Voice Notes section before any existing content sections
+            # Try to add after frontmatter and title
+            frontmatter_end = content.find('---', 3)
+            if frontmatter_end != -1:
+                # Find where to insert (after title/header)
+                insert_pos = content.find('\n## ', frontmatter_end)
+                if insert_pos == -1:
+                    # No sections yet, add at end
+                    content += f"\n\n## Voice Notes\n{voice_note}"
+                else:
+                    # Insert before first section
+                    content = content[:insert_pos] + f"\n\n## Voice Notes\n{voice_note}" + content[insert_pos:]
+
+        # Write updated content
+        with open(target_file, 'w', encoding='utf-8') as f:
+            f.write(content)
+
+        return True
+    except Exception as e:
+        print(f"Error adding voice note to {target_file}: {e}", file=sys.stderr)
+        return False
 
 
 def save_transcription_to_inbox(transcription, audio_file, context_type=None, context_value=None):
@@ -228,7 +445,7 @@ def save_transcription_to_inbox(transcription, audio_file, context_type=None, co
         filepath.write_text(full_content)
         return True
     except Exception as e:
-        print(f"Error saving transcription: {e}")
+        print(f"Error saving transcription: {e}", file=sys.stderr)
         return False
 
 
@@ -278,10 +495,14 @@ def send_notification(title, message, success=True):
 
 def main():
     """Main transcription function."""
-    print("=== Voice Memos Transcription ===")
+    print("=== Voice Memos Transcription ===", file=sys.stderr)
+
+    # Track synced items for summary
+    synced_items = []
 
     # Parse arguments
     dry_run = "--dry-run" in sys.argv
+    auto_yes = "--yes" in sys.argv or "-y" in sys.argv or not sys.stdin.isatty()
     service = "local"  # Default to free local transcription
 
     for arg in sys.argv:
@@ -291,75 +512,141 @@ def main():
     # Check if voice inbox exists
     if not VOICE_INBOX.exists():
         error_msg = f"Voice inbox not found: {VOICE_INBOX}"
-        print(f"\nError: {error_msg}")
-        print("\nCreate the folder:")
-        print(f"  mkdir -p '{VOICE_INBOX}'")
-        print("\nOr see: docs/VOICE_MEMOS_SETUP.md")
+        print(f"\nError: {error_msg}", file=sys.stderr)
+        print("\nCreate the folder:", file=sys.stderr)
+        print(f"  mkdir -p '{VOICE_INBOX}'", file=sys.stderr)
+        print("\nOr see: docs/VOICE_MEMOS_SETUP.md", file=sys.stderr)
         send_notification("Voice Memos Sync Failed", "Voice inbox folder not found", success=False)
+        # Output error JSON
+        output = {"source": "Voice Memos", "new": 0, "updated": 0, "errors": 1, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         sys.exit(1)
 
     # Find audio files
     audio_files = list(VOICE_INBOX.glob("*.m4a")) + list(VOICE_INBOX.glob("*.wav"))
 
     if not audio_files:
-        print("No voice memos found")
+        print("No voice memos found", file=sys.stderr)
         send_notification("Voice Memos Sync", "No voice memos to transcribe", success=True)
+        # Output JSON summary
+        output = {"source": "Voice Memos", "new": 0, "updated": 0, "errors": 0, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         return
 
-    print(f"Found {len(audio_files)} voice memo(s)\n")
+    print(f"Found {len(audio_files)} voice memo(s)\n", file=sys.stderr)
 
     # Estimate costs
     total_minutes, estimated_cost, durations = estimate_costs(audio_files, service)
 
-    print(f"Total duration: {total_minutes:.1f} minutes")
-    print(f"Estimated cost: ${estimated_cost:.3f} ({service} API)")
+    print(f"Total duration: {total_minutes:.1f} minutes", file=sys.stderr)
+    print(f"Estimated cost: ${estimated_cost:.3f} ({service} API)", file=sys.stderr)
 
     if dry_run:
-        print("\n[DRY RUN] No transcription performed")
-        print("\nFiles to transcribe:")
+        print("\n[DRY RUN] No transcription performed", file=sys.stderr)
+        print("\nFiles to transcribe:", file=sys.stderr)
         for audio_file in audio_files:
             duration = durations.get(audio_file, 0)
-            print(f"  - {audio_file.name} ({duration:.1f}s)")
+            print(f"  - {audio_file.name} ({duration:.1f}s)", file=sys.stderr)
+        # Output JSON for dry run
+        output = {"source": "Voice Memos", "new": 0, "updated": 0, "errors": 0, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         return
 
-    # Ask for confirmation
-    print(f"\nProceed with transcription? [y/N]: ", end="", flush=True)
-    response = input().strip().lower()
+    # Ask for confirmation (unless auto-confirmed)
+    if not auto_yes:
+        print(f"\nProceed with transcription? [y/N]: ", end="", flush=True, file=sys.stderr)
+        response = input().strip().lower()
 
-    if response != 'y':
-        print("Transcription cancelled")
-        return
+        if response != 'y':
+            print("Transcription cancelled", file=sys.stderr)
+            # Output JSON for cancelled
+            output = {"source": "Voice Memos", "new": 0, "updated": 0, "errors": 0, "warnings": 0, "items": []}
+            print(json.dumps(output, indent=2))
+            return
+    else:
+        print("\nAuto-confirmed, proceeding with transcription...", file=sys.stderr)
 
-    print("\nTranscribing...")
+    print("\nTranscribing...", file=sys.stderr)
+
+    # Load book/article index for intelligent routing
+    print("Loading book/article index for content detection...", file=sys.stderr)
+    index = load_books_and_articles_index()
+    print(f"Loaded {len(index['books'])} books, {len(index['articles'])} articles\n", file=sys.stderr)
 
     # Transcribe each file
     transcribed_count = 0
     failed_count = 0
     total_cost = 0
+    routed_to_books = []
+    routed_to_articles = []
 
     for i, audio_file in enumerate(audio_files, 1):
-        print(f"\n[{i}/{len(audio_files)}] {audio_file.name}")
+        print(f"\n[{i}/{len(audio_files)}] {audio_file.name}", file=sys.stderr)
 
         # Extract context from filename
         context_type, context_value = parse_filename_context(audio_file)
         if context_type:
-            print(f"  Context: {context_type}={context_value}")
+            print(f"  Context: {context_type}={context_value}", file=sys.stderr)
 
         # Transcribe
-        print("  Transcribing...", end="", flush=True)
+        print("  Transcribing...", end="", flush=True, file=sys.stderr)
         transcription = transcribe_audio(audio_file, service)
 
         if transcription:
-            print(" ✓")
-            print(f"  Preview: {transcription[:100]}...")
+            print(" ✓", file=sys.stderr)
+            print(f"  Preview: {transcription[:100]}...", file=sys.stderr)
 
-            # Save to inbox
-            if save_transcription_to_inbox(transcription, audio_file, context_type, context_value):
-                print("  Saved to inbox/ ✓")
+            # Detect if this is about a book or article
+            ref_type, match_info, confidence = detect_book_or_article_reference(transcription, index)
 
+            saved = False
+            destination = "inbox"
+
+            if ref_type and match_info:
+                # Route to book or article
+                print(f"  Detected {ref_type}: '{match_info['title']}' (confidence: {confidence})", file=sys.stderr)
+                if add_voice_note_to_book_or_article(transcription, audio_file, match_info['file'], match_info['title']):
+                    print(f"  Added to {ref_type}: {match_info['file'].name} ✓", file=sys.stderr)
+                    saved = True
+                    destination = ref_type
+
+                    # Track routing
+                    routing_info = {
+                        "filename": audio_file.name,
+                        "transcription": transcription,
+                        "detected_type": ref_type,
+                        "detected_title": match_info['title'],
+                        "detected_author": match_info['author'],
+                        "detected_phrase": match_info['detected_phrase'],
+                        "confidence": confidence,
+                        "routed_to": str(match_info['file'])
+                    }
+
+                    if ref_type == 'book':
+                        routed_to_books.append(routing_info)
+                    else:
+                        routed_to_articles.append(routing_info)
+                else:
+                    print(f"  Failed to add to {ref_type}, falling back to inbox", file=sys.stderr)
+
+            # Fallback to inbox if not routed or failed
+            if not saved:
+                if save_transcription_to_inbox(transcription, audio_file, context_type, context_value):
+                    print("  Saved to inbox/ ✓", file=sys.stderr)
+                    saved = True
+                    destination = "inbox"
+
+                    # Add to synced items
+                    synced_items.append({
+                        "filename": audio_file.name,
+                        "transcription": transcription,
+                        "destination": "inbox"
+                    })
+
+            if saved:
                 # Archive audio
                 if archive_audio_file(audio_file):
-                    print("  Archived ✓")
+                    print("  Archived ✓", file=sys.stderr)
 
                 # Log transcription
                 duration = durations.get(audio_file, 0)
@@ -369,19 +656,19 @@ def main():
 
                 transcribed_count += 1
             else:
-                print("  Failed to save ✗")
+                print("  Failed to save ✗", file=sys.stderr)
                 failed_count += 1
         else:
-            print(" ✗ Failed")
+            print(" ✗ Failed", file=sys.stderr)
             failed_count += 1
 
     # Summary
-    print("\n=== Transcription Complete ===")
-    print(f"Transcribed: {transcribed_count} voice memo(s)")
-    print(f"Failed: {failed_count}")
-    print(f"Actual cost: ${total_cost:.3f}")
-    print(f"\nTranscriptions saved to: {INBOX_DIR}/")
-    print(f"Audio files archived to: {VOICE_ARCHIVE}/")
+    print("\n=== Transcription Complete ===", file=sys.stderr)
+    print(f"Transcribed: {transcribed_count} voice memo(s)", file=sys.stderr)
+    print(f"Failed: {failed_count}", file=sys.stderr)
+    print(f"Actual cost: ${total_cost:.3f}", file=sys.stderr)
+    print(f"\nTranscriptions saved to: {INBOX_DIR}/", file=sys.stderr)
+    print(f"Audio files archived to: {VOICE_ARCHIVE}/", file=sys.stderr)
 
     # Notification
     if transcribed_count > 0:
@@ -396,6 +683,19 @@ def main():
             "No memos transcribed",
             success=False
         )
+
+    # Output JSON summary to stdout for cmd_sync to parse
+    output = {
+        "source": "Voice Memos",
+        "new": transcribed_count,
+        "updated": 0,
+        "errors": failed_count,
+        "warnings": 0,
+        "items": synced_items,
+        "routed_to_books": routed_to_books,
+        "routed_to_articles": routed_to_articles
+    }
+    print(json.dumps(output, indent=2))
 
 
 if __name__ == "__main__":

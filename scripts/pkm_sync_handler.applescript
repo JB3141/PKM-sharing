@@ -22,7 +22,12 @@ on open location this_URL
 			tell current session of current window
 				write text "cd /Users/jonathan/Code/PKM"
 				delay 0.5
-				write text "claude -m 'Please run the following sync scripts sequentially: sync_readwise.py, sync_podcasts.py, sync_youtube.py, sync_raindrop.py, sync_apple_notes.py, sync_voice_memos.py, and sync_twitter_bookmarks.py. The Twitter sync will open Chrome to the bookmarks page and wait for you to export - just follow the on-screen instructions. Show me a summary of what was synced from each source.'"
+				write text "claude"
+				delay 5.0
+				write text "Please run the following sync scripts sequentially: sync_readwise.py, sync_kindle.py, sync_podcasts.py, sync_youtube.py, sync_twitter_bookmarks.py, sync_raindrop.py, sync_apple_notes.py, and sync_voice_memos.py. The Twitter sync will open Chrome to the bookmarks page and wait for you to export - just follow the on-screen instructions. Show me a summary of what was synced from each source, grouped by source then entry then highlights."
+				delay 0.3
+				-- Send return key to execute the prompt
+				write text ""
 			end tell
 		end tell
 	on error errMsg
@@ -55,7 +60,12 @@ on run
 			tell current session of current window
 				write text "cd /Users/jonathan/Code/PKM"
 				delay 0.5
-				write text "claude -m 'Please run the following sync scripts sequentially: sync_readwise.py, sync_podcasts.py, sync_youtube.py, sync_raindrop.py, sync_apple_notes.py, sync_voice_memos.py, and sync_twitter_bookmarks.py. The Twitter sync will open Chrome to the bookmarks page and wait for you to export - just follow the on-screen instructions. Show me a summary of what was synced from each source.'"
+				write text "claude"
+				delay 5.0
+				write text "Please run the following sync scripts sequentially: sync_readwise.py, sync_kindle.py, sync_podcasts.py, sync_youtube.py, sync_twitter_bookmarks.py, sync_raindrop.py, sync_apple_notes.py, and sync_voice_memos.py. The Twitter sync will open Chrome to the bookmarks page and wait for you to export - just follow the on-screen instructions. Show me a summary of what was synced from each source, grouped by source then entry then highlights."
+				delay 0.3
+				-- Send return key to execute the prompt
+				write text ""
 			end tell
 		end tell
 	on error errMsg
