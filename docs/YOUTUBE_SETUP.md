@@ -72,7 +72,7 @@ Your Watch Later playlist ID is: `WL`
 ### Save Your Playlist ID
 
 ```bash
-cd /Users/jonathan/Code/PKM
+cd ~/Code/PKM  # Or wherever you cloned the repository
 
 # For Watch Later
 echo 'WL' > .metadata/youtube-playlist-id.txt
@@ -84,7 +84,7 @@ echo 'PLxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx' > .metadata/youtube-playlist-id.txt
 ## Step 3: Install Dependencies
 
 ```bash
-cd /Users/jonathan/Code/PKM
+cd ~/Code/PKM  # Or wherever you cloned the repository
 pip3 install -r requirements.txt
 ```
 
