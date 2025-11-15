@@ -2,6 +2,9 @@ on open location this_URL
 	-- Handler for pkmsync:// URLs
 	-- Launches iTerm2 in PKM directory and runs Claude Code sync
 
+	-- CONFIGURATION: Update this path to your PKM directory
+	set pkmDirectory to (system attribute "HOME") & "/Code/PKM"
+
 	try
 		tell application "iTerm"
 			activate
@@ -20,7 +23,7 @@ on open location this_URL
 
 			delay 0.3
 			tell current session of current window
-				write text "cd /Users/jonathan/Code/PKM"
+				write text "cd " & quoted form of pkmDirectory
 				delay 0.5
 				write text "claude"
 				delay 5.0
@@ -40,6 +43,9 @@ end open location
 
 -- Also handle direct app launch (double-click)
 on run
+	-- CONFIGURATION: Update this path to your PKM directory
+	set pkmDirectory to (system attribute "HOME") & "/Code/PKM"
+
 	try
 		tell application "iTerm"
 			activate
@@ -58,7 +64,7 @@ on run
 
 			delay 0.3
 			tell current session of current window
-				write text "cd /Users/jonathan/Code/PKM"
+				write text "cd " & quoted form of pkmDirectory
 				delay 0.5
 				write text "claude"
 				delay 5.0

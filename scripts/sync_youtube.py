@@ -49,6 +49,7 @@ class SyncLogger:
         self.new_videos = 0
         self.updated_videos = 0
         self.skipped_videos = 0
+        self.synced_items = []  # Track detailed item info for summary
 
     def log(self, message, level="INFO"):
         """Log message to file and console."""
@@ -59,8 +60,8 @@ class SyncLogger:
         with open(self.log_file, "a") as f:
             f.write(log_line + "\n")
 
-        # Print to console
-        print(log_line)
+        # Print to console (stderr to keep stdout clean for JSON)
+        print(log_line, file=sys.stderr)
 
         # Track errors/warnings
         if level == "ERROR":
@@ -80,7 +81,8 @@ class SyncLogger:
             "updated_videos": self.updated_videos,
             "skipped_videos": self.skipped_videos,
             "errors": len(self.errors),
-            "warnings": len(self.warnings)
+            "warnings": len(self.warnings),
+            "items": self.synced_items
         }
 
 
@@ -377,7 +379,7 @@ def process_video(video_info, video_map, api_key, logger):
     # Check if already synced
     if video_id in video_map:
         logger.log(f"Skipping already synced video: {title}", "INFO")
-        return None, True
+        return None, True, None
 
     logger.log(f"Processing video: {title}")
 
@@ -398,7 +400,15 @@ def process_video(video_info, video_map, api_key, logger):
     filepath.write_text(markdown_content, encoding='utf-8')
 
     logger.log(f"Created: {filename}")
-    return filename, False
+
+    # Return video details for summary
+    video_details = {
+        "title": title,
+        "video_id": video_id,
+        "url": f"https://www.youtube.com/watch?v={video_id}",
+        "duration_minutes": duration_minutes
+    }
+    return filename, False, video_details
 
 
 def send_notification(title, message):
@@ -438,7 +448,7 @@ def main():
         # Process each video
         for video_info in videos:
             try:
-                filename, skipped = process_video(video_info, video_map, api_key, logger)
+                filename, skipped, video_details = process_video(video_info, video_map, api_key, logger)
 
                 if skipped:
                     logger.skipped_videos += 1
@@ -446,6 +456,9 @@ def main():
                     # Update video map
                     video_map[video_info['video_id']] = filename
                     logger.new_videos += 1
+                    # Add to synced items if we have details
+                    if video_details:
+                        logger.synced_items.append(video_details)
 
                 # Rate limiting
                 time.sleep(0.5)
@@ -480,12 +493,26 @@ def main():
                 f"Added {summary['new_videos']} videos, skipped {summary['skipped_videos']}"
             )
 
+        # Output JSON summary to stdout for cmd_sync to parse
+        output = {
+            "source": "YouTube Videos",
+            "new": summary['new_videos'],
+            "updated": summary.get('updated_videos', 0),
+            "errors": summary['errors'],
+            "warnings": summary['warnings'],
+            "items": summary['items']
+        }
+        print(json.dumps(output, indent=2))
+
         return 0 if summary['errors'] == 0 else 1
 
     except Exception as e:
         logger.log(f"Fatal error: {e}", "ERROR")
         logger.finalize()
         send_notification("YouTube Sync Failed", str(e))
+        # Output error JSON
+        output = {"source": "YouTube Videos", "new": 0, "updated": 0, "errors": 1, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         return 1
 
 

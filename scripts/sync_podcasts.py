@@ -51,6 +51,7 @@ class SyncLogger:
         self.warnings = []
         self.new_podcasts = 0
         self.updated_podcasts = 0
+        self.synced_items = []  # Track detailed item info for summary
 
     def log(self, message, level="INFO"):
         """Log message to file and console."""
@@ -61,8 +62,8 @@ class SyncLogger:
         with open(self.log_file, "a") as f:
             f.write(log_line + "\n")
 
-        # Print to console
-        print(log_line)
+        # Print to console (stderr to keep stdout clean for JSON)
+        print(log_line, file=sys.stderr)
 
         # Track errors/warnings
         if level == "ERROR":
@@ -81,7 +82,8 @@ class SyncLogger:
             "new_podcasts": self.new_podcasts,
             "updated_podcasts": self.updated_podcasts,
             "errors": len(self.errors),
-            "warnings": len(self.warnings)
+            "warnings": len(self.warnings),
+            "items": self.synced_items
         }
 
 
@@ -292,13 +294,13 @@ def format_highlights(highlights):
 
 
 def sync_podcast(podcast, url_map, logger):
-    """Sync a single podcast with all its highlights."""
+    """Sync a single podcast with all its highlights and return item details if successful."""
     # Only sync podcasts from Snipd (not supplemental books or other sources)
     source = podcast.get("source", "")
     if source != "snipd":
         title = podcast.get("title", "Untitled")
         logger.log(f"Skipping non-Snipd source '{source}': {title}", "INFO")
-        return False
+        return None
 
     readwise_url = podcast.get("readwise_url", "")
     source_url = podcast.get("source_url", "")
@@ -308,7 +310,7 @@ def sync_podcast(podcast, url_map, logger):
 
     if not dedup_key:
         logger.log("Skipping podcast with no URL", "WARNING")
-        return False
+        return None
 
     title = podcast.get("title", "Untitled Podcast")
     highlights = podcast.get("highlights", [])
@@ -318,7 +320,7 @@ def sync_podcast(podcast, url_map, logger):
         existing_file = PODCASTS_DIR / url_map[dedup_key]
         if existing_file.exists():
             logger.log(f"Already synced: {title}", "INFO")
-            return False
+            return None
 
     # Generate filename
     filename = generate_filename(title, dedup_key)
@@ -335,10 +337,27 @@ def sync_podcast(podcast, url_map, logger):
         url_map[dedup_key] = filename
         logger.log(f"✓ Synced: {title} ({len(highlights)} highlights)", "INFO")
         logger.new_podcasts += 1
-        return True
+
+        # Format highlights for summary
+        formatted_highlights = []
+        sorted_highlights = sorted(highlights, key=lambda h: h.get("location", 0) or 0)
+        for h in sorted_highlights:
+            text = h.get("text", "").strip()
+            location = h.get("location", 0)
+            timestamp = format_timestamp(location)
+            formatted_highlights.append(f"[{timestamp}] {text}")
+
+        # Return item details for summary
+        return {
+            "title": title,
+            "show": podcast.get("author", "Unknown Show"),
+            "url": source_url or readwise_url,
+            "num_highlights": len(highlights),
+            "highlights": formatted_highlights
+        }
     except Exception as e:
         logger.log(f"Failed to write '{filename}': {e}", "ERROR")
-        return False
+        return None
 
 
 def send_notification(title, message, success=True):
@@ -389,12 +408,24 @@ def main():
             logger.log("No new podcasts to sync")
             summary = logger.finalize()
             send_notification("Podcast Sync", "No new podcasts", success=True)
+            # Output JSON summary to stdout
+            output = {
+                "source": "Snipd Podcasts",
+                "new": 0,
+                "updated": 0,
+                "errors": 0,
+                "warnings": 0,
+                "items": []
+            }
+            print(json.dumps(output, indent=2))
             return
 
         # Sync each podcast
         logger.log(f"Processing {len(podcasts)} podcasts...")
         for podcast in podcasts:
-            sync_podcast(podcast, url_map, logger)
+            item_details = sync_podcast(podcast, url_map, logger)
+            if item_details:
+                logger.synced_items.append(item_details)
 
         # Save state
         save_url_map(url_map)
@@ -423,10 +454,31 @@ def main():
                 success=True
             )
 
+        # Output JSON summary to stdout for cmd_sync to parse
+        output = {
+            "source": "Snipd Podcasts",
+            "new": summary['new_podcasts'],
+            "updated": summary.get('updated_podcasts', 0),
+            "errors": summary['errors'],
+            "warnings": summary['warnings'],
+            "items": summary['items']
+        }
+        print(json.dumps(output, indent=2))
+
     except Exception as e:
         logger.log(f"Fatal error: {e}", "ERROR")
         logger.finalize()
         send_notification("Podcast Sync Failed", str(e), success=False)
+        # Output error JSON
+        output = {
+            "source": "Snipd Podcasts",
+            "new": 0,
+            "updated": 0,
+            "errors": 1,
+            "warnings": 0,
+            "items": []
+        }
+        print(json.dumps(output, indent=2))
         sys.exit(1)
 
 

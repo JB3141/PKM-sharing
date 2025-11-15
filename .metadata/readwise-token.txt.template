@@ -1,0 +1,10 @@
+# Get your Readwise API token:
+# 1. Go to https://readwise.io/access_token
+# 2. Copy your access token
+# 3. Save it here:
+#
+#    echo 'YOUR_TOKEN_HERE' > .metadata/readwise-token.txt
+#
+# This token gives access to both:
+# - Readwise Reader (v3 API) for full-text articles
+# - Readwise Library (v2 API) for podcast highlights from Snipd

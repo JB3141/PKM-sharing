@@ -19,6 +19,7 @@ Usage:
 import os
 import sys
 import subprocess
+import json
 from datetime import datetime, timezone
 from pathlib import Path
 import hashlib
@@ -249,65 +250,83 @@ def reconstruct_note(new_items_text, synced_section):
 
 def main():
     """Main sync function."""
-    print("=== Apple Notes Sync Started ===")
+    print("=== Apple Notes Sync Started ===", file=sys.stderr)
+
+    # Track synced items for summary
+    synced_items = []
 
     # Read note content
-    print(f"Reading '{NOTE_NAME}' note...")
+    print(f"Reading '{NOTE_NAME}' note...", file=sys.stderr)
     content = read_note_content()
 
     if content is None:
         error_msg = f"Note '{NOTE_NAME}' not found. Please create it in Apple Notes."
-        print(f"Error: {error_msg}")
-        print("\nTo set up:")
-        print(f"1. Open Apple Notes")
-        print(f"2. Create a new note named '{NOTE_NAME}'")
-        print(f"3. Add this structure:")
-        print(f"   {SEPARATOR_TOP}")
-        print(f"   [Your items here]")
-        print(f"   {SEPARATOR_BOTTOM}")
+        print(f"Error: {error_msg}", file=sys.stderr)
+        print("\nTo set up:", file=sys.stderr)
+        print(f"1. Open Apple Notes", file=sys.stderr)
+        print(f"2. Create a new note named '{NOTE_NAME}'", file=sys.stderr)
+        print(f"3. Add this structure:", file=sys.stderr)
+        print(f"   {SEPARATOR_TOP}", file=sys.stderr)
+        print(f"   [Your items here]", file=sys.stderr)
+        print(f"   {SEPARATOR_BOTTOM}", file=sys.stderr)
         send_notification("Apple Notes Sync Failed", error_msg, success=False)
+        # Output error JSON
+        output = {"source": "Apple Notes", "new": 0, "updated": 0, "errors": 1, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         sys.exit(1)
 
     # Parse content
     new_section, synced_section, before_top = parse_note_content(content)
 
     if not new_section:
-        print("No new items to sync")
+        print("No new items to sync", file=sys.stderr)
         send_notification("Apple Notes Sync", "No new items", success=True)
+        # Output JSON
+        output = {"source": "Apple Notes", "new": 0, "updated": 0, "errors": 0, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         return
 
     # Split into individual items
     items = split_into_items(new_section)
 
     if not items:
-        print("No new items found (empty section)")
+        print("No new items found (empty section)", file=sys.stderr)
         send_notification("Apple Notes Sync", "No new items", success=True)
+        # Output JSON
+        output = {"source": "Apple Notes", "new": 0, "updated": 0, "errors": 0, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         return
 
-    print(f"Found {len(items)} item(s) to sync")
+    print(f"Found {len(items)} item(s) to sync", file=sys.stderr)
 
     # Save each item
     saved_count = 0
+    failed_count = 0
     for i, item in enumerate(items, 1):
-        print(f"Saving item {i}/{len(items)}...")
+        print(f"Saving item {i}/{len(items)}...", file=sys.stderr)
         if save_item_to_inbox(item, i):
             saved_count += 1
+            # Add to synced items
+            synced_items.append({
+                "content": item.strip()
+            })
         else:
-            print(f"  ⚠️  Failed to save item {i}")
+            print(f"  ⚠️  Failed to save item {i}", file=sys.stderr)
+            failed_count += 1
 
     # Update note - move synced items to bottom section
-    print("Updating Apple Notes...")
+    print("Updating Apple Notes...", file=sys.stderr)
     new_note_content = reconstruct_note(new_section, synced_section)
 
     if write_note_content(new_note_content):
-        print(f"✓ Note updated - {saved_count} items moved to synced section")
+        print(f"✓ Note updated - {saved_count} items moved to synced section", file=sys.stderr)
     else:
-        print("⚠️  Warning: Items saved to inbox/ but failed to update note")
+        print("⚠️  Warning: Items saved to inbox/ but failed to update note", file=sys.stderr)
 
     # Summary
-    print("\n=== Sync Complete ===")
-    print(f"Items synced: {saved_count}")
-    print(f"Saved to: {INBOX_DIR}/")
+    print("\n=== Sync Complete ===", file=sys.stderr)
+    print(f"Items synced: {saved_count}", file=sys.stderr)
+    print(f"Saved to: {INBOX_DIR}/", file=sys.stderr)
 
     # Notification
     send_notification(
@@ -315,6 +334,17 @@ def main():
         f"✓ Synced {saved_count} item(s) to inbox",
         success=True
     )
+
+    # Output JSON summary to stdout for cmd_sync to parse
+    output = {
+        "source": "Apple Notes",
+        "new": saved_count,
+        "updated": 0,
+        "errors": failed_count,
+        "warnings": 0,
+        "items": synced_items
+    }
+    print(json.dumps(output, indent=2))
 
 
 if __name__ == "__main__":

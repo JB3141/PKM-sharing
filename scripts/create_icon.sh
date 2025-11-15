@@ -2,7 +2,9 @@
 # Create a simple app icon for PKM Sync
 # Uses SF Symbols' arrow.triangle.2.circlepath (sync symbol) as inspiration
 
-RESOURCES_DIR="/Users/jonathan/Code/PKM/PKM Sync.app/Contents/Resources"
+# CONFIGURATION: Update this path to your PKM directory
+PKM_ROOT="$( cd "$( dirname "${BASH_SOURCE[0]}" )/.." && pwd )"
+RESOURCES_DIR="$PKM_ROOT/PKM Sync.app/Contents/Resources"
 TEMP_DIR="/tmp/pkmsync_icon"
 
 # Clean up and create temp directory

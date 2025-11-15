@@ -52,6 +52,7 @@ class SyncLogger:
         self.warnings = []
         self.new_bookmarks = 0
         self.updated_bookmarks = 0
+        self.synced_items = []  # Track detailed item info for summary
 
     def log(self, message, level="INFO"):
         """Log message to file and console."""
@@ -62,8 +63,8 @@ class SyncLogger:
         with open(self.log_file, "a") as f:
             f.write(log_line + "\n")
 
-        # Print to console
-        print(log_line)
+        # Print to console (stderr to keep stdout clean for JSON)
+        print(log_line, file=sys.stderr)
 
         # Track errors/warnings
         if level == "ERROR":
@@ -82,7 +83,8 @@ class SyncLogger:
             "new_bookmarks": self.new_bookmarks,
             "updated_bookmarks": self.updated_bookmarks,
             "errors": len(self.errors),
-            "warnings": len(self.warnings)
+            "warnings": len(self.warnings),
+            "items": self.synced_items
         }
 
 
@@ -292,11 +294,11 @@ def wrap_text(text, width=80, indent=2):
 
 
 def sync_raindrop(raindrop, url_map, logger):
-    """Sync a single raindrop."""
+    """Sync a single raindrop and return item details if successful."""
     url = raindrop.get("link", "")
     if not url:
         logger.log("Skipping raindrop with no URL", "WARNING")
-        return False
+        return None
 
     title = raindrop.get("title", "Untitled")
 
@@ -305,7 +307,7 @@ def sync_raindrop(raindrop, url_map, logger):
         existing_file = BOOKMARKS_DIR / url_map[url]
         if existing_file.exists():
             logger.log(f"Already synced: {title}", "INFO")
-            return False
+            return None
 
     # Generate filename
     filename = generate_filename(title, url)
@@ -333,10 +335,22 @@ def sync_raindrop(raindrop, url_map, logger):
         url_map[url] = filename
         logger.log(f"✓ Synced: {title}", "INFO")
         logger.new_bookmarks += 1
-        return True
+
+        # Collect highlight texts
+        highlight_texts = [h.get("text", "") for h in highlights if h.get("text")]
+
+        # Return item details for summary
+        return {
+            "title": title,
+            "url": url,
+            "domain": raindrop.get("domain", ""),
+            "tags": raindrop.get("tags", []),
+            "excerpt": raindrop.get("excerpt", ""),
+            "highlights": highlight_texts
+        }
     except Exception as e:
         logger.log(f"Failed to write '{filename}': {e}", "ERROR")
-        return False
+        return None
 
 
 def send_notification(title, message, success=True):
@@ -379,12 +393,17 @@ def main():
             logger.log("No raindrops found")
             summary = logger.finalize()
             send_notification("Raindrop Sync", "No bookmarks found", success=True)
+            # Output JSON summary
+            output = {"source": "Raindrop Bookmarks", "new": 0, "updated": 0, "errors": 0, "warnings": 0, "items": []}
+            print(json.dumps(output, indent=2))
             return
 
         # Sync each raindrop
         logger.log(f"Processing {len(raindrops)} raindrops...")
         for raindrop in raindrops:
-            sync_raindrop(raindrop, url_map, logger)
+            item_details = sync_raindrop(raindrop, url_map, logger)
+            if item_details:
+                logger.synced_items.append(item_details)
 
         # Save state
         save_url_map(url_map)
@@ -413,10 +432,24 @@ def main():
                 success=True
             )
 
+        # Output JSON summary to stdout for cmd_sync to parse
+        output = {
+            "source": "Raindrop Bookmarks",
+            "new": summary['new_bookmarks'],
+            "updated": summary.get('updated_bookmarks', 0),
+            "errors": summary['errors'],
+            "warnings": summary['warnings'],
+            "items": summary['items']
+        }
+        print(json.dumps(output, indent=2))
+
     except Exception as e:
         logger.log(f"Fatal error: {e}", "ERROR")
         logger.finalize()
         send_notification("Raindrop Sync Failed", str(e), success=False)
+        # Output error JSON
+        output = {"source": "Raindrop Bookmarks", "new": 0, "updated": 0, "errors": 1, "warnings": 0, "items": []}
+        print(json.dumps(output, indent=2))
         sys.exit(1)
 
 

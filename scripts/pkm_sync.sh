@@ -1,8 +1,11 @@
 #!/bin/bash
 # PKM Sync launcher - handles pkmsync:// URLs
 
+# CONFIGURATION: Update this path to your PKM directory
+PKM_DIR="$HOME/Code/PKM"
+
 # Launch iTerm2 and run sync scripts
-osascript <<'EOF'
+osascript <<EOF
 tell application "iTerm"
     activate
     delay 0.3
@@ -20,7 +23,7 @@ tell application "iTerm"
 
     delay 0.3
     tell current session of current window
-        write text "cd /Users/jonathan/Code/PKM"
+        write text "cd $PKM_DIR"
         delay 0.5
         write text "claude"
         delay 3.0

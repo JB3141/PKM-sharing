@@ -10,7 +10,8 @@ PKM_ROOT="$( cd "$( dirname "${BASH_SOURCE[0]}" )/.." && pwd )"
 APP_NAME="PKM Sync.app"
 APP_PATH="$PKM_ROOT/$APP_NAME"
 APPLESCRIPT="$PKM_ROOT/scripts/pkm_sync_handler.applescript"
-BUNDLE_ID="com.jonathan.pkmsync"
+# CONFIGURATION: Update this to your own bundle ID (reverse domain format)
+BUNDLE_ID="com.user.pkmsync"
 
 echo "🔨 Rebuilding PKM Sync.app..."
 

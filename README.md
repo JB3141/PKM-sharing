@@ -2,6 +2,30 @@
 
 A comprehensive PKM system that syncs content from Readwise Reader, Snipd podcasts, YouTube, Raindrop.io bookmarks, Twitter, Apple Notes, voice memos, and Kindle into organized markdown files.
 
+## Platform Support
+
+### Cross-Platform (Windows, macOS, Linux)
+✅ **Readwise Reader sync** - Articles with full HTML → markdown conversion
+✅ **Podcast sync** - Snipd highlights via Readwise API
+✅ **YouTube sync** - Video transcripts from playlists
+✅ **Raindrop.io sync** - Bookmark management
+✅ **Kindle import** - Highlights from My Clippings.txt
+✅ **pkm CLI tool** - Search and access your knowledge base
+
+### macOS-Only Features
+🍎 **Apple Notes sync** - Quick capture from Apple Notes (uses AppleScript)
+🍎 **Voice memos** - iOS Action Button → iCloud Drive → Whisper transcription
+🍎 **PKM Sync.app** - URL launcher with iTerm2 integration
+🍎 **Desktop notifications** - Native macOS notifications
+
+### Platform Alternatives
+- **Windows/Linux quick capture**: Use text files in `inbox/` or any markdown editor
+- **Windows/Linux voice transcription**: Use local Whisper CLI (free & unlimited)
+- **Windows/Linux sync launcher**: Create shell alias or batch script
+- **Windows/Linux notifications**: Use platform-specific notification tools
+
+See [docs/CONFIGURATION.md](docs/CONFIGURATION.md) for platform-specific setup instructions.
+
 ## Directory Structure
 
 ```
@@ -269,6 +293,22 @@ See `PROGRESS.md` for implementation roadmap:
 
 ## Troubleshooting
 
+### URL Handler Not Working
+If you see: "There is no application set to open the URL pkmsync://sync"
+
+**Quick fix:**
+```bash
+pkm fix-url-handler
+```
+
+This command:
+- ✅ Verifies PKM Sync.app configuration
+- ✅ Repairs URL scheme registration
+- ✅ Re-registers with macOS
+- ✅ Confirms it's working
+
+A LaunchAgent runs weekly to prevent this issue. See [docs/QUICK_FIX.md](docs/QUICK_FIX.md) or [docs/URL_HANDLER_MAINTENANCE.md](docs/URL_HANDLER_MAINTENANCE.md) for details.
+
 ### Kindle Import Issues
 - **Encoding errors:** Script now strips BOM characters automatically
 - **Duplicate files:** Fixed in latest version - run import again to clean up
@@ -281,12 +321,14 @@ See `PROGRESS.md` for implementation roadmap:
 
 ## Contributing
 
-This is a personal system, but feel free to adapt for your own use. Key principles:
+Contributions are welcome! This system is designed to be flexible and adaptable. Key principles:
 - One file per media item (book/article/podcast)
 - Markdown format for universal compatibility
 - Git-tracked for version history
 - Incremental sync to avoid re-downloading
 - Collision-proof filenames for stability
+
+See [docs/PLATFORM_SUPPORT.md](docs/PLATFORM_SUPPORT.md) and [docs/CONFIGURATION.md](docs/CONFIGURATION.md) for customization options.
 
 ## Links
 
