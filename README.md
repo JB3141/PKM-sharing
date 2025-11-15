@@ -2,6 +2,17 @@
 
 A comprehensive PKM system that syncs content from Readwise Reader, Snipd podcasts, YouTube, Raindrop.io bookmarks, Twitter, Apple Notes, voice memos, and Kindle into organized markdown files.
 
+## 🚀 New Here? Start Here!
+
+**[📖 QUICKSTART.md](QUICKSTART.md)** - Get running in 10 minutes
+Choose what you want to sync (articles, videos, bookmarks, etc.) and follow the step-by-step guide.
+
+**[📚 SETUP_GUIDE.md](SETUP_GUIDE.md)** - Detailed setup for all integrations
+Complete reference for every sync source with troubleshooting.
+
+**[⚙️ docs/CONFIGURATION.md](docs/CONFIGURATION.md)** - Customize paths and settings
+Platform-specific configuration and advanced options.
+
 ## Platform Support
 
 ### Cross-Platform (Windows, macOS, Linux)

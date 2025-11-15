@@ -1,240 +1,302 @@
-# Quick Start Guide
+# Quick Start - Get Running in 10 Minutes
 
-## Your Kindle highlights are already imported!
+Welcome! This guide will help you pick what you want to sync and get your first content flowing into your PKM system.
 
-You have **21 books** with highlights in the `books/` directory.
+## What Do You Want to Capture?
 
-## Setup (5 minutes)
+Pick ONE to start with (you can add more later):
 
-### 1. Install Dependencies
+### 📚 I read articles online
+→ **[Readwise Reader](#readwise-2-minutes)** - Sync highlighted articles
+→ **[Raindrop.io](#raindrop-2-minutes)** - Sync bookmarked links
 
-```bash
-pip3 install Flask flask-cors
-```
+### 🎥 I watch YouTube videos
+→ **[YouTube](#youtube-5-minutes)** - Get full transcripts of videos
 
-### 2. Start the Web Server
+### 📖 I read books on Kindle
+→ **[Kindle](#kindle-2-minutes)** - Import your highlights
 
-```bash
-./setup_service.sh
-```
+### 🐦 I bookmark tweets
+→ **[Twitter](#twitter-3-minutes)** - Save bookmarked tweets
 
-This will:
-- Install required packages
-- Configure the web server to auto-start on boot
-- Start the server immediately
+### 📝 I want quick capture from my phone
+→ **[Apple Notes](#apple-notes-1-minute)** (macOS only) - Quick inbox
 
-You should see:
-```
-✅ Web server is running!
-🌐 Access your PKM system at:
-   • Local: http://localhost:5000
-   • Reading Session: http://localhost:5000/session
-```
+### 🎙️ I prefer voice notes
+→ **[Voice Memos](#voice-memos-10-minutes)** (iOS/macOS) - Transcribed voice notes
 
-### 3. Test on Your iPhone
+---
 
-1. **Find your Mac's IP address** (shown by setup script, or run `ifconfig | grep "inet "`)
-2. **Open Safari on your iPhone**
-3. Go to: `http://YOUR-MAC-IP:5000`
-4. You should see your list of books!
-5. Tap a book to set it as current
-6. Tap **"Start Reading Session"**
-7. **Allow microphone access** when prompted
-8. You should see "LISTENING" with a pulsing mic icon
-
-### 4. Set Up Action Button (iPhone 15 Pro+) or Shortcut
-
-See **IOS_SHORTCUT_SETUP.md** for detailed instructions.
-
-**Quick version:**
-1. Open **Shortcuts** app
-2. Create new shortcut
-3. Add **URL** action: `http://YOUR-MAC-IP:5000/session`
-4. Add **Open URLs** action
-5. Assign to Action Button in Settings
-
-## Daily Usage
-
-### Start a Reading Session
-
-**Option 1: Action Button** (fastest)
-- Press Action Button → Browser opens → Starts listening
-
-**Option 2: Shortcut/Widget**
-- Tap shortcut icon → Starts listening
-
-**Option 3: Siri**
-- "Hey Siri, start reading" → Starts listening
-
-### During Your Reading Session
-
-1. Phone shows "LISTENING - [Your Book]"
-2. As you read, speak your notes naturally:
-   - "Page 47: This idea about democracy is interesting"
-   - "Underlining: The public has no program, only negation"
-   - "Chapter 3 really connects to what I read in Shantaram"
-3. System automatically saves each note (after 2 seconds of silence)
-4. Green checkmark confirms save
-5. Continue reading and speaking as needed
-6. Tap "End Session" when done
-
-### Your Notes
-
-All voice notes are saved to `inbox/YYYY-MM-DD/` with:
-- Timestamp
-- Book reference
-- Full transcription
-
-Process them into your book files:
-```bash
-python3 scripts/process_inbox.py
-```
-
-This merges inbox notes into the "Voice Notes" section of each book.
-
-## Weekly Kindle Sync
+## Step 1: Install (2 minutes)
 
 ```bash
-# 1. Connect Kindle
-# 2. Copy clippings file
+# Clone the repository
+git clone https://github.com/yourusername/PKM.git
+cd PKM
+
+# Install Python dependencies
+pip3 install -r requirements.txt
+```
+
+**That's it!** Python 3.8+ is the only requirement.
+
+---
+
+## Step 2: Choose Your First Integration
+
+### Readwise (2 minutes)
+
+**You'll need:** Readwise account (free trial available)
+
+**What you get:** Full-text articles + podcast highlights
+
+**Setup:**
+```bash
+# 1. Get your token from: https://readwise.io/access_token
+# 2. Save it:
+echo 'YOUR_TOKEN_HERE' > .metadata/readwise-token.txt
+
+# 3. Run your first sync:
+python3 scripts/sync_readwise.py
+```
+
+**What happens:** Articles appear in `articles/` with full text and highlights
+
+---
+
+### YouTube (5 minutes)
+
+**You'll need:** Google account (free)
+
+**What you get:** Full transcripts of videos from your playlists
+
+**Setup:**
+```bash
+# 1. Get YouTube API key:
+#    • Go to: https://console.cloud.google.com
+#    • Create new project
+#    • Enable "YouTube Data API v3"
+#    • Create API key
+
+# 2. Get your playlist ID:
+#    • Create a playlist on YouTube (or use Watch Later = "WL")
+#    • Copy the ID from the URL: youtube.com/playlist?list=YOUR_ID_HERE
+
+# 3. Save credentials:
+echo 'YOUR_API_KEY' > .metadata/youtube-api-key.txt
+echo 'YOUR_PLAYLIST_ID' > .metadata/youtube-playlist-id.txt
+
+# 4. Run your first sync:
+python3 scripts/sync_youtube.py
+```
+
+**What happens:** Video transcripts appear in `videos/` with timestamps
+
+**Need detailed help?** See [docs/YOUTUBE_SETUP.md](docs/YOUTUBE_SETUP.md)
+
+---
+
+### Raindrop (2 minutes)
+
+**You'll need:** Raindrop.io account (free)
+
+**What you get:** All bookmarks with tags and notes
+
+**Setup:**
+```bash
+# 1. Get your token:
+#    • Go to: https://app.raindrop.io/settings/integrations
+#    • Click "Create new app"
+#    • Copy the "Test token"
+
+# 2. Save it:
+echo 'YOUR_TOKEN_HERE' > .metadata/raindrop-token.txt
+
+# 3. Run your first sync:
+python3 scripts/sync_raindrop.py
+```
+
+**What happens:** Bookmarks appear in `bookmarks/` organized by collection
+
+---
+
+### Kindle (2 minutes)
+
+**You'll need:** Kindle device or app
+
+**What you get:** All your highlights and notes
+
+**Setup:**
+```bash
+# 1. Connect your Kindle via USB
+
+# 2. Copy the highlights file:
 cp /Volumes/Kindle/documents/My\ Clippings.txt imports/kindle/
+# On Windows: copy E:\documents\My Clippings.txt imports\kindle\
 
-# 3. Import (merges new highlights automatically)
+# 3. Run the import:
 python3 scripts/import_kindle.py
 ```
 
-## SNIPD Import (Podcasts)
+**What happens:** Books appear in `books/` with all your highlights
 
+**Repeat:** Weekly when you connect your Kindle
+
+---
+
+### Twitter (3 minutes)
+
+**You'll need:** Chrome browser, Twitter bookmarks
+
+**What you get:** All your bookmarked tweets
+
+**Setup:**
 ```bash
-# 1. Export from SNIPD app as markdown
-# 2. Place in imports/snipd/exports/
-# 3. Import:
-python3 scripts/import_snipd.py
+# 1. Install Chrome extension:
+#    https://chromewebstore.google.com/detail/twitter-bookmark-exporter/aggiedibmjnhcjlngcffegdhfdmfjodc
+
+# 2. Run the sync (it opens Chrome automatically):
+python3 scripts/sync_twitter_bookmarks.py
+
+# 3. Click "Export" button when Chrome opens
+# 4. Wait for import to complete
 ```
 
-## Tips
+**What happens:** Tweets appear in `bookmarks/twitter/` with full text
 
-### Voice Notes Best Practices
+---
 
-- **Speak clearly** but naturally - no need to shout
-- **Include page numbers**: "Page 47" or "Chapter 3"
-- **Pause between thoughts** - system auto-saves after 2 seconds
-- **Place phone nearby** - within 1-2 feet works best
-- **Keep screen on** - set Auto-Lock to "Never" while reading
+### Apple Notes (1 minute)
 
-### Search Your Notes
+**You'll need:** macOS + Apple Notes app
 
+**What you get:** Quick capture from any Apple device (iPhone, iPad, Mac)
+
+**Setup:**
 ```bash
-# Search all books
-grep -r "democracy" books/
+# 1. Open Apple Notes and create a note named "PKM Inbox"
 
-# Search specific book
-grep "consciousness" books/shantaram.md
+# 2. Add this structure to the note:
+#    === YOUR NOTE (add above this line) ===
+#
+#
+#    === SYNCED (don't edit below) ===
 
-# Use ripgrep (faster)
-rg "habit stacking" books/
+# 3. Run the sync:
+python3 scripts/sync_apple_notes.py
 ```
 
-### Manage Current Book
+**What happens:** Items from the note appear in `inbox/`
+
+**Daily use:** Add notes on any device, run sync to import
+
+---
+
+### Voice Memos (10 minutes)
+
+**You'll need:** iPhone + OpenAI API key (or local Whisper)
+
+**What you get:** Transcribed voice notes
+
+**Setup:** See [docs/VOICE_MEMOS_SETUP.md](docs/VOICE_MEMOS_SETUP.md)
+
+**Cost:** $0.006/minute (or free with local Whisper)
+
+---
+
+## Step 3: Browse Your Content
 
 ```bash
-# Show books and current book
-python3 scripts/set_current_book.py
+# See what you imported
+ls articles/
+ls videos/
+ls bookmarks/
+ls books/
 
-# Set by number
-python3 scripts/set_current_book.py 5
+# Read a file
+cat articles/your-first-article.md
 
-# Set by name
-python3 scripts/set_current_book.py "shantaram"
-
-# Clear current
-python3 scripts/set_current_book.py clear
+# Search all content
+grep -r "interesting topic" .
 ```
 
-## Your Books
+---
 
-Check out these files in `books/`:
+## What Just Happened?
 
-- **the-revolt-of-the-public-and-the-crisis-o.md** (142 highlights!)
-- the-habsburg-empire--a-new-history... (15 highlights)
-- monsoon--the-indian-ocean... (10 highlights)
-- shantaram.md (8 highlights)
-- the-honourable-company... (7 highlights)
-- adriatic--a-concert-of-civilizations... (7 highlights)
-- ...and 15 more!
+You now have:
+- ✅ **Markdown files** for every piece of content
+- ✅ **Full text** (not just links)
+- ✅ **Metadata** (dates, sources, tags)
+- ✅ **Highlights** preserved
+- ✅ **Searchable** with any tool
 
-Open any in your favorite markdown editor (VS Code, Obsidian, Typora, etc.)
+## Next Steps
+
+### Run Syncs Regularly
+
+```bash
+# Manual sync anytime
+python3 scripts/sync_readwise.py
+python3 scripts/sync_youtube.py
+```
+
+### Automate It (Optional)
+
+**macOS users:** Set up one-click sync
+```bash
+bash scripts/rebuild_pkm_sync_app.sh
+# Then use: open "pkmsync://sync"
+```
+
+### Add More Integrations
+
+Go back to [Step 2](#step-2-choose-your-first-integration) and pick another source.
+
+### Explore Advanced Features
+
+- **Search across everything:** [docs/QUERIES.md](docs/QUERIES.md)
+- **Configure paths:** [docs/CONFIGURATION.md](docs/CONFIGURATION.md)
+- **Platform support:** [docs/PLATFORM_SUPPORT.md](docs/PLATFORM_SUPPORT.md)
+- **Add new sources:** [CONTRIBUTING.md](CONTRIBUTING.md)
+
+---
 
 ## Troubleshooting
 
-### Can't connect from iPhone
-
-1. Check both devices on same WiFi
-2. Try: `http://YOUR-MAC-IP:5000` in Safari first
-3. Check Mac firewall (System Preferences > Security > Firewall)
-
-### Microphone not working
-
-1. Safari should prompt for microphone access - tap Allow
-2. If missed: Settings > Safari > Microphone > Allow
-3. Must use Safari (not Chrome/Firefox)
-
-### Server not starting
-
+### "ModuleNotFoundError"
 ```bash
-# Check if running
-curl http://localhost:5000
-
-# View logs
-tail -f logs/webserver.error.log
-
-# Restart service
-launchctl unload ~/Library/LaunchAgents/com.pkm.webserver.plist
-launchctl load ~/Library/LaunchAgents/com.pkm.webserver.plist
-
-# Or run manually for testing
-python3 scripts/web_server.py
+pip3 install -r requirements.txt
 ```
 
-### Notes not saving
-
-1. Check you set a current book first
-2. Check inbox folder: `ls inbox/*/`
-3. Check server logs: `tail -f logs/webserver.log`
-
-## Advanced
-
-### Work From Anywhere (Cloudflare Tunnel)
-
+### "Permission denied"
 ```bash
-# Install
-brew install cloudflared
-
-# Run tunnel
-cloudflared tunnel --url http://localhost:5000
-
-# Use provided URL in your shortcut
+chmod +x scripts/*.py scripts/*.sh
 ```
 
-Now works from anywhere with internet!
-
-### Auto-Process Inbox
-
-Add to crontab to auto-merge notes every hour:
-
+### "Token not found"
+Make sure you saved it to the right location:
 ```bash
-crontab -e
-
-# Add:
-0 * * * * cd /Users/jonathan/Code/PKM && python3 scripts/process_inbox.py
+ls -la .metadata/*-token.txt
 ```
 
-## Full Documentation
+### Still stuck?
+Check [SETUP_GUIDE.md](SETUP_GUIDE.md) for detailed instructions.
 
-- **IOS_SHORTCUT_SETUP.md** - Detailed iOS shortcut setup
-- **README.md** - Complete system documentation
-- **templates/** - Web interface files (can customize!)
+---
 
-## Questions?
+## Platform Notes
 
-Read the full `README.md` for detailed instructions and advanced features.
+### Windows Users
+- Use `python` instead of `python3`
+- Use backslashes: `scripts\sync_readwise.py`
+- Some features (Apple Notes, Voice Memos) are macOS-only
+
+### Linux Users
+- Install pip: `sudo apt install python3-pip`
+- All core features work
+- See [docs/PLATFORM_SUPPORT.md](docs/PLATFORM_SUPPORT.md)
+
+---
+
+**Questions?** Check out the full [SETUP_GUIDE.md](SETUP_GUIDE.md) or [README.md](README.md)
